@@ -1,0 +1,155 @@
+"""Pure topic 2 (continued): polynomials; graphs and transformations; functions and modulus; partial fractions (spec 2.6-2.11)."""
+from gen.model import Q, P, C
+
+QUESTIONS = [
+    # ------------------------------------------------------------------ polynomials
+    Q("POL-01", "polynomials", title="The factor theorem", calc=False, parts=[
+        P(r"$f(x)=2x^3-7x^2-7x+12$. Use the factor theorem to show that $(x-4)$ is a factor of $f(x)$.", 2,
+          [r"M1: Attempts $f(4)=128-112-28+12$", r"A1*: $f(4)=0$ so $(x-4)$ is a factor"], d=1),
+        P(r"Hence factorise $f(x)$ completely.", 3,
+          [r"M1: Divides or compares coefficients to get $(x-4)(2x^2+ax+b)$", r"A1: $(x-4)(2x^2+x-3)$", r"A1: $(x-4)(2x+3)(x-1)$"], d=2,
+          answer=r"$(x-4)(2x+3)(x-1)$"),
+        P(r"Write down all the solutions of $f(x)=0$", 1, [r"B1ft: $x=4$, $x=-\frac{3}{2}$, $x=1$"], d=1),
+    ]),
+    Q("POL-02", "polynomials", title="Finding unknown coefficients", calc=False, parts=[
+        P(r"$f(x)=x^3+ax^2+bx-6$, where $a$ and $b$ are constants. Given that $(x+1)$ and $(x-2)$ are both factors of $f(x)$, find the value of $a$ and the value of $b$.", 5,
+          [r"M1: Uses $f(-1)=0$: $-1+a-b-6=0$", r"M1: Uses $f(2)=0$: $8+4a+2b-6=0$", r"A1: Two correct simplified equations, e.g. $a-b=7$ and $2a+b=-1$",
+           r"dM1: Solves simultaneously", r"A1: $a=2$, $b=-5$"], d=3, answer=r"$a=2,\ b=-5$"),
+        P(r"Hence find the third linear factor of $f(x)$.", 2,
+          [r"M1: Divides $x^3+2x^2-5x-6$ by $x^2-x-2$ or uses the constant term", r"A1: $(x+3)$"], d=2),
+    ]),
+    Q("POL-03", "polynomials", title="Factorising, then an exponential equation", calc=False, also=["exp-log"], parts=[
+        P(r"$g(x)=6x^3+7x^2-9x+2$. Show that $(2x-1)$ is a factor of $g(x)$.", 2,
+          [r"M1: Attempts $g\left(\frac{1}{2}\right)=\frac{6}{8}+\frac{7}{4}-\frac{9}{2}+2$", r"A1*: $=0$ so $(2x-1)$ is a factor"], d=2),
+        P(r"Hence factorise $g(x)$ completely.", 3,
+          [r"M1: Obtains a quadratic factor $3x^2+bx+c$", r"A1: $(2x-1)(3x^2+5x-2)$", r"A1: $(2x-1)(3x-1)(x+2)$"], d=2),
+        P(r"Hence solve $6(8^y)+7(4^y)-9(2^y)+2=0$, giving your answers to 3 significant figures where appropriate.", 3,
+          [r"M1: Recognises $x=2^y$ so $2^y=\frac{1}{2}$, $\frac{1}{3}$ (or $-2$)", r"A1: $y=-1$", r"A1: $y=-1.58$ only, with $2^y=-2$ rejected"], d=4,
+          answer=r"$y=-1,\ y=-1.58$"),
+    ]),
+    Q("POL-04", "polynomials", title="Simplifying an algebraic fraction", calc=False, parts=[
+        P(r"Simplify fully $\dfrac{x^2-9}{2x^2+5x-3}$", 3,
+          [r"M1: Factorises the numerator: $(x-3)(x+3)$", r"M1: Factorises the denominator: $(2x-1)(x+3)$", r"A1: $\frac{x-3}{2x-1}$"], d=2, answer=r"$\frac{x-3}{2x-1}$"),
+        P(r"Hence solve $\dfrac{x^2-9}{2x^2+5x-3}=2$", 2, [r"M1: $x-3=2(2x-1)$", r"A1: $x=-\frac{1}{3}$"], d=2),
+    ]),
+    Q("POL-05", "polynomials", title="A cubic with a repeated root", also=["graphs-transformations"], calc=False, parts=[
+        P(r"Show that $x=-2$ is a root of $x^3-3x+2=0$", 1, [r"B1: $(-2)^3-3(-2)+2=-8+6+2=0$"], d=1),
+        P(r"Hence factorise $x^3-3x+2$ completely.", 3,
+          [r"M1: Divides by $(x+2)$ to obtain a quadratic factor", r"A1: $(x+2)(x^2-2x+1)$", r"A1: $(x+2)(x-1)^2$"], d=2),
+        P(r"Sketch the curve $y=x^3-3x+2$, showing the coordinates of the points where it meets the coordinate axes.", 3,
+          [r"B1: Positive cubic shape", r"B1: Crosses the $x$-axis at $(-2, 0)$ and touches it at $(1, 0)$", r"B1: Meets the $y$-axis at $(0, 2)$"], d=2, draw=8),
+    ]),
+    # ------------------------------------------------------------------ graphs and transformations
+    Q("GRF-01", "graphs-transformations", title="Sketching a cubic and translating it", calc=False, parts=[
+        P(r"The curve $C$ has equation $y=f(x)$ where $f(x)=(x+1)(x-3)^2$. Sketch $C$, showing the coordinates of the points where it meets the coordinate axes.", 3,
+          [r"B1: Positive cubic shape", r"B1: Crosses at $(-1, 0)$ and touches at $(3, 0)$", r"B1: $(0, 9)$"], d=2, draw=8),
+        P(r"The curve $y=f(x+2)$ meets the $x$-axis at two points. Write down their coordinates.", 2,
+          [r"M1: Translates $-2$ in the $x$-direction", r"A1: $(-3, 0)$ and $(1, 0)$"], d=2),
+        P(r"Write down the coordinates of the point where the curve $y=2f(x)$ meets the $y$-axis.", 1, [r"B1: $(0, 18)$"], d=1),
+    ]),
+    Q("GRF-02", "graphs-transformations", title="A reciprocal graph and a line", parts=[
+        P(r"The curve $C$ has equation $y=\dfrac{3}{x-1}+2$, $x \neq 1$. Write down the equations of the asymptotes of $C$.", 2, [r"B1: $x=1$", r"B1: $y=2$"], d=1),
+        P(r"Find the coordinates of the points where $C$ meets the coordinate axes.", 2,
+          [r"B1: $(0, -1)$", r"B1: $\left(-\frac{1}{2}, 0\right)$"], d=2),
+        P(r"Find the exact coordinates of the points where the line $y=x+2$ meets $C$.", 4,
+          [r"M1: Sets $\frac{3}{x-1}+2=x+2$ and rearranges to a quadratic", r"A1: $x^2-x-3=0$", r"M1: Solves using the formula", r"A1: $\left(\frac{1 \pm \sqrt{13}}{2}, \frac{5 \pm \sqrt{13}}{2}\right)$"],
+          d=3),
+    ]),
+    Q("GRF-03", "graphs-transformations", title="Images of a minimum point", parts=[
+        P(r"The curve $y=f(x)$ has a minimum point at $P(4, -3)$. Write down the coordinates of the image of $P$ on the curve with equation $y=f(x)+5$", 1, [r"B1: $(4, 2)$"], d=1),
+        P(r"$y=f(x-2)$", 1, [r"B1: $(6, -3)$"], d=1),
+        P(r"$y=3f(x)$", 1, [r"B1: $(4, -9)$"], d=1),
+        P(r"$y=f(2x)$", 1, [r"B1: $(2, -3)$"], d=2),
+        P(r"$y=-f(x)$, stating whether it is a maximum or a minimum point.", 2, [r"B1: $(4, 3)$", r"B1: maximum"], d=2),
+    ]),
+    Q("GRF-04", "graphs-transformations", title="Inverse square proportion", parts=[
+        P(r"The intensity of light $y$ at a distance $x$ metres from a lamp is inversely proportional to $x^2$. When $x=2$, $y=12$. Find an equation linking $y$ and $x$.", 2,
+          [r"M1: Uses $y=\frac{k}{x^2}$ with $x=2$, $y=12$", r"A1: $y=\frac{48}{x^2}$"], d=1),
+        P(r"Find the value of $y$ when $x=8$", 1, [r"B1ft: $y=0.75$"], d=1),
+        P(r"Find the distance from the lamp at which $y=3$", 2, [r"M1: $3=\frac{48}{x^2} \Rightarrow x^2=16$", r"A1: $x=4$ m"], d=1),
+    ]),
+    Q("GRF-05", "graphs-transformations", title="A modulus graph and a line", also=["functions"], parts=[
+        P(r"On the same axes, sketch the graphs of $y=|2x-3|$ and $y=5-x$, showing the coordinates of the points where each graph meets the coordinate axes.", 3,
+          [r"B1: V shape with vertex at $\left(\frac{3}{2}, 0\right)$", r"B1: V meets the $y$-axis at $(0, 3)$", r"B1: Line through $(0, 5)$ and $(5, 0)$"], d=2, draw=8),
+        P(r"Solve the equation $|2x-3|=5-x$", 4,
+          [r"M1: Solves $2x-3=5-x$", r"A1: $x=\frac{8}{3}$", r"M1: Solves $-(2x-3)=5-x$", r"A1: $x=-2$"], d=3),
+        P(r"Hence find the set of values of $x$ for which $|2x-3|<5-x$", 2, [r"M1: Chooses the region between their roots", r"A1: $-2<x<\frac{8}{3}$"], d=3),
+    ]),
+    # ------------------------------------------------------------------ functions
+    Q("FUN-01", "functions", title="Composite and inverse functions", calc=False, parts=[
+        P(r"The functions f and g are defined by $f(x)=3x-2$, $x \in \mathbb{R}$, and $g(x)=\dfrac{4}{x+1}$, $x \neq -1$. Find $fg(3)$", 2,
+          [r"M1: $g(3)=1$ then applies f", r"A1: $fg(3)=1$"], d=1),
+        P(r"Find $f^{-1}(x)$", 2, [r"M1: Rearranges $y=3x-2$ for $x$", r"A1: $f^{-1}(x)=\frac{x+2}{3}$"], d=1),
+        P(r"Solve $gf(x)=2$", 3, [r"M1: $gf(x)=\frac{4}{3x-1}$", r"M1: Sets equal to 2 and solves", r"A1: $x=1$"], d=2),
+    ]),
+    Q("FUN-02", "functions", title="An exponential function and its inverse", also=["exp-log"], parts=[
+        P(r"The function f is defined by $f(x)=\mathrm{e}^{2x}+3$, $x \in \mathbb{R}$. State the range of f.", 1, [r"B1: $f(x)>3$"], d=1),
+        P(r"Find $f^{-1}(x)$, stating its domain.", 3,
+          [r"M1: Rearranges $y=\mathrm{e}^{2x}+3$ to $\mathrm{e}^{2x}=y-3$", r"A1: $f^{-1}(x)=\frac{1}{2}\ln(x-3)$", r"B1ft: Domain $x>3$"], d=2),
+        P(r"The function g is defined by $g(x)=\ln(x+1)$, $x>-1$. Find $fg(x)$, giving your answer in its simplest form.", 2,
+          [r"M1: $\mathrm{e}^{2\ln(x+1)}+3$", r"A1: $(x+1)^2+3$"], d=3),
+        P(r"Solve $fg(x)=12$", 2, [r"M1: $(x+1)^2=9$", r"A1: $x=2$ only"], d=2),
+    ]),
+    Q("FUN-03", "functions", title="Modulus function equation", parts=[
+        P(r"The function f is defined by $f(x)=2|x+1|-3$, $x \in \mathbb{R}$. Sketch the graph of $y=f(x)$, giving the coordinates of the vertex and of the points where the graph meets the axes.", 3,
+          [r"B1: V shape with vertex $(-1, -3)$", r"B1: $(0, -1)$", r"B1: $\left(\frac{1}{2}, 0\right)$ and $\left(-\frac{5}{2}, 0\right)$"], d=2, draw=8),
+        P(r"State the range of f.", 1, [r"B1: $f(x) \geq -3$"], d=1),
+        P(r"Solve $f(x)=x$", 4,
+          [r"M1: Solves $2(x+1)-3=x$", r"A1: $x=1$", r"M1: Solves $-2(x+1)-3=x$", r"A1: $x=-\frac{5}{3}$"], d=3),
+    ]),
+    Q("FUN-04", "functions", title="Restricting a domain for an inverse", parts=[
+        P(r"The function f is defined by $f(x)=x^2-4x+1$, $x \geq k$. Find the least value of $k$ for which f has an inverse.", 2,
+          [r"M1: Completes the square or differentiates to find the vertex at $x=2$", r"A1: $k=2$"], d=2),
+        P(r"For this value of $k$, find $f^{-1}(x)$ and state its domain.", 4,
+          [r"M1: $y=(x-2)^2-3$", r"M1: Rearranges: $x=2 \pm \sqrt{y+3}$", r"A1: $f^{-1}(x)=2+\sqrt{x+3}$", r"B1: $x \geq -3$"], d=3),
+    ]),
+    Q("FUN-05", "functions", title="Modelling average cost", parts=[
+        P(r"A company makes $n$ printed T-shirts for an order. The total cost, £$C$, is modelled by $C=500+8n$. The average cost per T-shirt is £$A$, where $A=\frac{C}{n}$. Find the average cost when 50 T-shirts are made.", 1,
+          [r"B1: £18"], d=1),
+        P(r"Show that $A=8+\dfrac{500}{n}$", 1, [r"B1*: $\frac{500+8n}{n}=\frac{500}{n}+8$"], d=1),
+        P(r"Explain what happens to the average cost as $n$ becomes very large.", 2,
+          [r"M1: $\frac{500}{n} \to 0$", r"A1: $A$ approaches (but never reaches) £8"], d=2),
+        P(r"State one limitation of the model.", 1, [r"B1: e.g. bulk discounts on materials are not modelled; costs may not be linear; extra staff or machines may be needed for large orders"], d=1),
+    ]),
+    Q("FUN-06", "functions", title="Range and a composite", parts=[
+        P(r"The function g is defined by $g(x)=\dfrac{2x+3}{x-1}$, $x>1$. Show that $g(x)=2+\dfrac{5}{x-1}$ and hence find the range of g.", 3,
+          [r"M1: Writes $2x+3=2(x-1)+5$", r"A1*: $g(x)=2+\frac{5}{x-1}$", r"B1: $g(x)>2$"], d=3),
+        P(r"Find $g^{-1}(x)$, stating its domain.", 3,
+          [r"M1: Rearranges $y=2+\frac{5}{x-1}$ to make $x$ the subject", r"A1: $g^{-1}(x)=1+\frac{5}{x-2}$ or $\frac{x+3}{x-2}$", r"B1ft: $x>2$"], d=3),
+        P(r"Solve $gg(x)=x$, explaining your answer.", 2,
+          [r"M1: Forms $gg(x)=2+\frac{5(x-1)}{x+4}$ (or uses $g(x)=x$) and reaches $x^2-3x-3=0$", r"A1: $x=\frac{3+\sqrt{21}}{2}$ only, since $x>1$"], d=5),
+    ]),
+    # ------------------------------------------------------------------ partial fractions
+    Q("PFR-01", "partial-fractions", title="Partial fractions then integrate", also=["int-techniques"], parts=[
+        P(r"Express $\dfrac{5x+1}{(x-1)(x+2)}$ in partial fractions.", 3,
+          [r"M1: Writes $5x+1=A(x+2)+B(x-1)$", r"A1: $A=2$", r"A1: $B=3$"], d=2, answer=r"$\frac{2}{x-1}+\frac{3}{x+2}$"),
+        P(r"Hence find the exact value of $\displaystyle\int_2^4 \frac{5x+1}{(x-1)(x+2)}\,\mathrm{d}x$, giving your answer in the form $\ln k$", 4,
+          [r"M1: Integrates to $p\ln(x-1)+q\ln(x+2)$", r"A1ft: $2\ln(x-1)+3\ln(x+2)$", r"M1: Applies limits 4 and 2 and uses log laws", r"A1: $\ln\frac{243}{8}$"], d=3),
+    ]),
+    Q("PFR-02", "partial-fractions", title="A repeated factor", also=["int-techniques"], parts=[
+        P(r"Express $\dfrac{3x^2+2}{x(x-1)^2}$ in partial fractions.", 4,
+          [r"M1: Correct form $\frac{A}{x}+\frac{B}{x-1}+\frac{C}{(x-1)^2}$", r"M1: $3x^2+2=A(x-1)^2+Bx(x-1)+Cx$ and substitutes values or compares coefficients",
+           r"A1: Two of $A=2$, $B=1$, $C=5$", r"A1: All three correct"], d=3, answer=r"$\frac{2}{x}+\frac{1}{x-1}+\frac{5}{(x-1)^2}$"),
+        P(r"Hence find $\displaystyle\int \frac{3x^2+2}{x(x-1)^2}\,\mathrm{d}x$, for $x>1$", 3,
+          [r"M1: Logarithm terms from the first two fractions", r"M1: $\int 5(x-1)^{-2}\,\mathrm{d}x=-5(x-1)^{-1}$", r"A1: $2\ln x+\ln(x-1)-\frac{5}{x-1}+c$"], d=3),
+    ]),
+    Q("PFR-03", "partial-fractions", title="An improper fraction", parts=[
+        P(r"Show that $\dfrac{2x^2+3x-4}{(x-1)(x+2)}$ can be written in the form $A+\dfrac{B}{x-1}+\dfrac{C}{x+2}$, where $A$, $B$ and $C$ are constants to be found.", 5,
+          [r"M1: Divides or sets $2x^2+3x-4=A(x-1)(x+2)+B(x+2)+C(x-1)$", r"A1: $A=2$", r"M1: Substitutes $x=1$ and $x=-2$", r"A1: $B=\frac{1}{3}$",
+           r"A1: $C=\frac{2}{3}$"], d=4, answer=r"$2+\frac{1}{3(x-1)}+\frac{2}{3(x+2)}$"),
+    ]),
+    Q("PFR-04", "partial-fractions", title="Partial fractions and a binomial expansion", also=["binomial"], parts=[
+        P(r"$f(x)=\dfrac{4-5x}{(1+x)(2-x)}$. Express $f(x)$ in partial fractions.", 3,
+          [r"M1: $4-5x=A(2-x)+B(1+x)$", r"A1: $A=3$", r"A1: $B=-2$"], d=2, answer=r"$\frac{3}{1+x}-\frac{2}{2-x}$"),
+        P(r"Hence find the series expansion of $f(x)$, in ascending powers of $x$, up to and including the term in $x^2$. Simplify each term.", 5,
+          [r"M1: Expands $(1+x)^{-1}=1-x+x^2$", r"M1: Writes $(2-x)^{-1}=\frac{1}{2}\left(1-\frac{x}{2}\right)^{-1}$", r"A1: $\frac{1}{2}\left(1+\frac{x}{2}+\frac{x^2}{4}\right)$",
+           r"M1: Combines $3(\ldots)-2(\ldots)$", r"A1: $2-\frac{7}{2}x+\frac{11}{4}x^2$"], d=4),
+        P(r"State the range of values of $x$ for which your expansion is valid.", 1, [r"B1: $|x|<1$"], d=3),
+    ]),
+    Q("PFR-05", "partial-fractions", title="Partial fractions and a decreasing function", also=["diff-techniques"], parts=[
+        P(r"Express $\dfrac{8x}{(x-3)(x+1)}$ in partial fractions.", 3, [r"M1: $8x=A(x+1)+B(x-3)$", r"A1: $A=6$", r"A1: $B=2$"], d=2,
+          answer=r"$\frac{6}{x-3}+\frac{2}{x+1}$"),
+        P(r"Hence show that $y=\dfrac{8x}{(x-3)(x+1)}$ is a decreasing function for $x>3$", 3,
+          [r"M1: Differentiates to $-\frac{6}{(x-3)^2}-\frac{2}{(x+1)^2}$", r"M1: Notes both squared terms are positive", r"A1: So $\frac{dy}{dx}<0$ for $x>3$: decreasing"], d=3),
+    ]),
+]

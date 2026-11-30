@@ -1,0 +1,165 @@
+"""Pure topics 1-2: proof; indices and surds; quadratics; equations and inequalities (spec 1.1, 2.1-2.5)."""
+from gen.model import Q, P
+
+QUESTIONS = [
+    # ------------------------------------------------------------------ proof
+    Q("PRF-01", "proof", title="Proof by deduction and counter-example", parts=[
+        P(r"Prove that, for all integers $n$, $n^2+n$ is even.", 3,
+          [r"M1: Factorises $n^2+n=n(n+1)$ or considers $n$ even and $n$ odd separately", r"M1: Argues one of $n$, $n+1$ is even, or for $n=2k$: $2k(2k+1)$ and for $n=2k+1$: $(2k+1)(2k+2)$",
+           r"A1: Fully correct proof with conclusion, e.g. each case is $2 \times$ an integer, so $n^2+n$ is even for all $n$",
+           r"Note: Expansions $4k^2+2k=2(2k^2+k)$ and $4k^2+6k+2=2(2k^2+3k+1)$ are needed for the cases method"], d=2),
+        P(r"Show, by means of a counter-example, that the statement “$n^2+n+41$ is prime for all positive integers $n$” is not true.", 2,
+          [r"M1: Chooses a suitable $n$, e.g. $n=40$ or $n=41$, and evaluates $n^2+n+41$", r"A1: $40^2+40+41=1681=41^2$ (or $41^2+41+41=41 \times 43$) so not prime"], d=2),
+    ]),
+    Q("PRF-02", "proof", title="Proof by contradiction: √2 is irrational", parts=[
+        P(r"Prove by contradiction that, if $n^2$ is even, then $n$ is even.", 3,
+          [r"M1: Assumes $n^2$ is even and $n$ is odd (the negation)", r"M1: Writes $n=2k+1$ and squares: $n^2=4k^2+4k+1=2(2k^2+2k)+1$",
+           r"A1: States $n^2$ is odd, which contradicts $n^2$ even, so $n$ must be even"], d=3),
+        P(r"Hence prove by contradiction that $\sqrt{2}$ is irrational.", 4,
+          [r"M1: Assumes $\sqrt{2}=\frac{a}{b}$ with $a$, $b$ integers having no common factor", r"M1: Squares to get $a^2=2b^2$ and deduces $a^2$ even so $a$ even (using part (a))",
+           r"M1: Writes $a=2c$ to get $4c^2=2b^2 \Rightarrow b^2=2c^2$ so $b$ is even",
+           r"A1: Contradiction: $a$ and $b$ have a common factor 2, so $\sqrt{2}$ is irrational"], d=4),
+    ]),
+    Q("PRF-03", "proof", title="Proof by exhaustion with remainders", parts=[
+        P(r"Prove that the square of any integer leaves a remainder of 0 or 1 when divided by 4", 4,
+          [r"M1: Considers $n$ even and $n$ odd, e.g. $n=2k$ and $n=2k+1$", r"M1: Squares both: $(2k)^2=4k^2$ and $(2k+1)^2=4k^2+4k+1$",
+           r"A1: $4k^2$ leaves remainder 0 and $4(k^2+k)+1$ leaves remainder 1", r"A1: Concludes that every integer is covered so the result holds for all integers"], d=3),
+        P(r"Hence prove that no integer of the form $4m+3$, where $m$ is an integer, can be written as the sum of two square numbers.", 2,
+          [r"M1: Uses (a): the sum of two squares leaves remainder $0+0$, $0+1$ or $1+1$, i.e. 0, 1 or 2 on division by 4",
+           r"A1: So never remainder 3, hence $4m+3$ cannot be the sum of two squares"], d=4),
+    ]),
+    Q("PRF-04", "proof", title="Deduction: consecutive cubes", parts=[
+        P(r"Prove that $x^2-6x+10>0$ for all real values of $x$.", 3,
+          [r"M1: Completes the square: $(x-3)^2+1$", r"M1: States $(x-3)^2 \geq 0$ for all real $x$", r"A1: So $(x-3)^2+1 \geq 1>0$ for all real $x$"], d=2),
+        P(r"Prove that the difference between the cubes of any two consecutive integers is always odd.", 3,
+          [r"M1: Uses $n$ and $n+1$ and expands $(n+1)^3-n^3=3n^2+3n+1$", r"M1: Writes $3n(n+1)+1$ and notes $n(n+1)$ is even (product of consecutive integers)",
+           r"A1: So $3n(n+1)$ is even and the difference is even $+1$, i.e. odd"], d=3),
+    ]),
+    Q("PRF-05", "proof", title="Infinitely many primes", parts=[
+        P(r"Prove by contradiction that there are infinitely many prime numbers.", 4,
+          [r"M1: Assumes there are finitely many primes $p_1, p_2, \ldots, p_n$", r"M1: Considers $N=p_1p_2\cdots p_n+1$",
+           r"M1: Notes $N$ leaves remainder 1 when divided by every $p_i$, so no $p_i$ divides $N$",
+           r"A1: So $N$ is prime or has a prime factor not in the list – a contradiction; hence infinitely many primes"], d=4),
+        P(r"Disprove the statement: “If $x^2>4$ then $x>2$.”", 1, [r"B1: A correct counter-example with working, e.g. $x=-3$: $x^2=9>4$ but $-3<2$"], d=1),
+    ]),
+    Q("PRF-06", "proof", title="Rational and irrational", parts=[
+        P(r"Prove that the sum of a rational number and an irrational number is irrational.", 4,
+          [r"M1: Assumes $\frac{a}{b}+x=\frac{c}{d}$ where $x$ is irrational and $a, b, c, d$ are integers", r"M1: Rearranges $x=\frac{c}{d}-\frac{a}{b}$",
+           r"M1: Writes $x=\frac{bc-ad}{bd}$, a ratio of integers", r"A1: So $x$ is rational, a contradiction; hence the sum is irrational"], d=4),
+        P(r"Give an example to show that the sum of two irrational numbers can be rational.", 1, [r"B1: e.g. $\sqrt{2}+(-\sqrt{2})=0$ or $(1+\sqrt{3})+(1-\sqrt{3})=2$"], d=2),
+    ]),
+    # ------------------------------------------------------------------ indices and surds
+    Q("ALG-01", "indices-surds", title="Expanding and rationalising surds", calc=False, parts=[
+        P(r"Expand and simplify $(2\sqrt{5}-3)^2$, giving your answer in the form $a+b\sqrt{5}$, where $a$ and $b$ are integers.", 2,
+          [r"M1: Attempts to expand with at least 3 correct terms from $20-6\sqrt{5}-6\sqrt{5}+9$", r"A1: $29-12\sqrt{5}$"], d=1, answer=r"$29-12\sqrt{5}$"),
+        P(r"Express $\dfrac{3+\sqrt{5}}{3-\sqrt{5}}$ in the form $p+q\sqrt{5}$, where $p$ and $q$ are rational numbers.", 3,
+          [r"M1: Multiplies numerator and denominator by $3+\sqrt{5}$", r"A1: Denominator $9-5=4$ and numerator $14+6\sqrt{5}$", r"A1: $\frac{7}{2}+\frac{3}{2}\sqrt{5}$"], d=2,
+          answer=r"$\frac{7}{2}+\frac{3}{2}\sqrt{5}$"),
+    ]),
+    Q("ALG-02", "indices-surds", title="Equations with indices", calc=False, parts=[
+        P(r"Solve $4^{x+1}=8^{2x-3}$", 3,
+          [r"M1: Writes both sides as powers of 2: $2^{2x+2}=2^{6x-9}$", r"M1: Equates indices: $2x+2=6x-9$", r"A1: $x=\frac{11}{4}$"], d=2, answer=r"$x=\frac{11}{4}$"),
+        P(r"Write $\dfrac{x^2\sqrt{x}}{x^{-1}}$ in the form $x^n$, where $n$ is a rational number.", 2,
+          [r"M1: Uses $\sqrt{x}=x^{\frac{1}{2}}$ and adds or subtracts indices correctly at least once", r"A1: $x^{\frac{7}{2}}$"], d=1, answer=r"$x^{\frac{7}{2}}$"),
+    ]),
+    Q("ALG-03", "indices-surds", title="A hidden quadratic in powers of 2", also=["exp-log"], parts=[
+        P(r"Given that $y=2^x$, show that $4^x-2^{x+3}$ can be written as $y^2-8y$", 2,
+          [r"M1: Uses $4^x=(2^x)^2=y^2$ or $2^{x+3}=2^x \times 2^3$", r"A1*: Both seen with no errors to give $y^2-8y$"], d=2),
+        P(r"Hence solve $4^x-2^{x+3}+12=0$, giving any non-integer answer to 3 significant figures.", 4,
+          [r"M1: Solves $y^2-8y+12=0$: $(y-2)(y-6)=0$", r"A1: $y=2$ or $y=6$", r"M1: Solves $2^x=6$ using logarithms, e.g. $x=\frac{\ln 6}{\ln 2}$",
+           r"A1: $x=1$ and $x=2.58$"], d=3, answer=r"$x=1,\ x=2.58$"),
+    ]),
+    Q("ALG-04", "indices-surds", title="Surds in a geometry problem", calc=False, parts=[
+        P(r"A rectangle has sides of length $(2+\sqrt{3})$ cm and $(4-\sqrt{3})$ cm. Find the area of the rectangle in the form $a+b\sqrt{3}$, where $a$ and $b$ are integers.", 2,
+          [r"M1: Expands $(2+\sqrt{3})(4-\sqrt{3})=8-2\sqrt{3}+4\sqrt{3}-3$", r"A1: $5+2\sqrt{3}$ cm$^2$"], d=1, answer=r"$5+2\sqrt{3}$"),
+        P(r"A square has area $(28-10\sqrt{3})$ cm$^2$. Find the exact length of a side of the square in the form $p-q\sqrt{3}$, where $p$ and $q$ are positive integers.", 3,
+          [r"M1: Sets $(p-q\sqrt{3})^2=p^2+3q^2-2pq\sqrt{3}$", r"M1: Forms $p^2+3q^2=28$ and $pq=5$ and solves", r"A1: $5-\sqrt{3}$ cm"], d=4, answer=r"$5-\sqrt{3}$"),
+    ]),
+    Q("ALG-05", "indices-surds", title="Rationalising with two surds", calc=False, parts=[
+        P(r"Show that $\dfrac{2}{\sqrt{7}-\sqrt{5}}=\sqrt{7}+\sqrt{5}$", 2,
+          [r"M1: Multiplies numerator and denominator by $\sqrt{7}+\sqrt{5}$", r"A1*: Denominator $7-5=2$, cancels to $\sqrt{7}+\sqrt{5}$"], d=2),
+        P(r"Hence solve the equation $x(\sqrt{7}-\sqrt{5})=2\sqrt{5}$, giving your answer in the form $a+\sqrt{b}$, where $a$ and $b$ are integers.", 2,
+          [r"M1: $x=\frac{2\sqrt{5}}{\sqrt{7}-\sqrt{5}}=\sqrt{5}(\sqrt{7}+\sqrt{5})$", r"A1: $x=5+\sqrt{35}$"], d=3, answer=r"$5+\sqrt{35}$"),
+    ]),
+    # ------------------------------------------------------------------ quadratics
+    Q("QUA-01", "quadratics", title="Completing the square", calc=False, parts=[
+        P(r"Write $2x^2-12x+23$ in the form $a(x+b)^2+c$, where $a$, $b$ and $c$ are integers to be found.", 3,
+          [r"M1: Takes out the factor 2 and attempts $(x-3)^2$: $2[(x-3)^2-9]+23$", r"A1: Two of $a=2$, $b=-3$, $c=5$ correct", r"A1: $2(x-3)^2+5$"], d=2,
+          answer=r"$2(x-3)^2+5$"),
+        P(r"Hence write down the coordinates of the turning point of the curve $y=2x^2-12x+23$", 1, [r"B1ft: $(3, 5)$ (follow through their $-b$ and $c$)"], d=1),
+        P(r"Find the maximum value of $\dfrac{10}{2x^2-12x+23}$", 2,
+          [r"M1: Uses the minimum value of the denominator, $5$", r"A1: Maximum value $2$"], d=3, answer=r"$2$"),
+    ]),
+    Q("QUA-02", "quadratics", title="The discriminant: real roots for all k", parts=[
+        P(r"The equation $kx^2+(k+3)x+1=0$, where $k$ is a non-zero constant, is a quadratic in $x$. Show that the discriminant of the equation is $k^2+2k+9$", 2,
+          [r"M1: Uses $b^2-4ac$ with $a=k$, $b=k+3$, $c=1$: $(k+3)^2-4k$", r"A1*: $k^2+6k+9-4k=k^2+2k+9$"], d=2),
+        P(r"Prove that the equation has two distinct real roots for all non-zero values of $k$.", 3,
+          [r"M1: Completes the square: $k^2+2k+9=(k+1)^2+8$", r"M1: States $(k+1)^2 \geq 0$ so the discriminant $\geq 8$",
+           r"A1: Discriminant $>0$ for all $k$, so two distinct real roots"], d=3),
+    ]),
+    Q("QUA-03", "quadratics", title="No real roots", also=["equations-inequalities"], parts=[
+        P(r"The equation $x^2+2px+(3p+4)=0$, where $p$ is a constant, has no real roots. Find the range of possible values of $p$.", 4,
+          [r"M1: Uses $b^2-4ac<0$: $4p^2-4(3p+4)<0$", r"A1: $p^2-3p-4<0$", r"M1: Finds critical values $(p-4)(p+1)=0$, $p=4$, $p=-1$ and chooses the inside region",
+           r"A1: $-1<p<4$"], d=3, answer=r"$-1<p<4$"),
+        P(r"Given instead that $p=4$, find the repeated root of the equation.", 2,
+          [r"M1: Substitutes $p=4$: $x^2+8x+16=0$", r"A1: $x=-4$"], d=2, answer=r"$x=-4$"),
+    ]),
+    Q("QUA-04", "quadratics", title="A quadratic in disguise", calc=False, parts=[
+        P(r"Solve $2x^{\frac{2}{3}}-5x^{\frac{1}{3}}+2=0$", 4,
+          [r"M1: Uses a substitution such as $u=x^{\frac{1}{3}}$ to get $2u^2-5u+2=0$", r"M1: Solves the quadratic: $(2u-1)(u-2)=0$", r"A1: $u=\frac{1}{2}$ or $u=2$",
+           r"A1: $x=\frac{1}{8}$ and $x=8$"], d=3, answer=r"$x=\frac{1}{8},\ 8$"),
+    ]),
+    Q("QUA-05", "quadratics", title="Modelling profit with a quadratic", parts=[
+        P(r"A company's monthly profit, $P$ thousand pounds, is modelled by $P=-2x^2+36x-100$, where $x$ pounds is the selling price of each item. Write $P$ in the form $A-B(x-C)^2$, where $A$, $B$ and $C$ are constants.", 3,
+          [r"M1: $-2(x^2-18x)-100$ or $-2(x-9)^2+\ldots$", r"A1: $B=2$ and $C=9$", r"A1: $62-2(x-9)^2$"], d=2, answer=r"$62-2(x-9)^2$"),
+        P(r"State the maximum monthly profit and the selling price that gives it.", 2, [r"B1ft: £62 000", r"B1ft: £9"], d=1),
+        P(r"Find the range of selling prices for which the model predicts a profit. Give your answers to the nearest penny.", 3,
+          [r"M1: Sets $62-2(x-9)^2>0$ or $=0$: $(x-9)^2=31$", r"M1: $x=9 \pm \sqrt{31}$", r"A1: $£3.43<x<£14.57$"], d=3, answer=r"$3.43<x<14.57$"),
+    ]),
+    Q("QUA-06", "quadratics", title="Roots and a parameter", parts=[
+        P(r"$f(x)=x^2-(k+2)x+2k$. Show that $x=2$ is a root of $f(x)=0$ for all values of $k$.", 2,
+          [r"M1: Substitutes $x=2$: $4-2(k+2)+2k$", r"A1*: $=4-2k-4+2k=0$ for all $k$"], d=2),
+        P(r"Find the value of $k$ for which $f(x)=0$ has equal roots.", 2,
+          [r"M1: Factorises $f(x)=(x-2)(x-k)$ or uses $(k+2)^2-8k=0$", r"A1: $k=2$"], d=3, answer=r"$k=2$"),
+        P(r"Given that $k=5$, sketch the graph of $y=f(x)$, showing the coordinates of the points where the curve meets the coordinate axes and of its turning point.", 4,
+          [r"B1: U-shaped parabola", r"B1: Crosses the $x$-axis at $(2,0)$ and $(5,0)$", r"B1: Meets the $y$-axis at $(0, 10)$",
+           r"B1: Minimum at $(3.5, -2.25)$"], d=3, draw=8),
+    ]),
+    # ------------------------------------------------------------------ equations and inequalities
+    Q("EQN-01", "equations-inequalities", title="A line and a circle", calc=False, also=["circles"], parts=[
+        P(r"Solve the simultaneous equations<br>$y=2x-3$<br>$x^2+y^2=18$", 5,
+          [r"M1: Substitutes for $y$: $x^2+(2x-3)^2=18$", r"A1: $5x^2-12x-9=0$", r"M1: Solves their quadratic: $(5x+3)(x-3)=0$",
+           r"A1: $x=3$ and $x=-\frac{3}{5}$", r"A1: $y=3$ and $y=-\frac{21}{5}$, correctly paired"], d=2, answer=r"$(3, 3)$ and $\left(-\frac{3}{5}, -\frac{21}{5}\right)$"),
+    ]),
+    Q("EQN-02", "equations-inequalities", title="Linear and quadratic inequalities", calc=False, parts=[
+        P(r"Find the set of values of $x$ for which $4x-7<2x+3$", 1, [r"B1: $x<5$"], d=1),
+        P(r"Find the set of values of $x$ for which $x^2-3x-10 \leq 0$", 3,
+          [r"M1: Finds critical values: $(x-5)(x+2)=0$", r"A1: $x=5$, $x=-2$", r"A1: $-2 \leq x \leq 5$"], d=2),
+        P(r"Hence, using set notation, write down the set of values of $x$ for which both inequalities are true.", 1, [r"B1ft: $\{x: -2 \leq x<5\}$"], d=2),
+    ]),
+    Q("EQN-03", "equations-inequalities", title="A tangent line", also=["quadratics"], parts=[
+        P(r"The line $y=kx-2$ is a tangent to the curve $y=x^2+2x+2$. Find the possible values of the constant $k$.", 4,
+          [r"M1: Equates and rearranges: $x^2+(2-k)x+4=0$", r"M1: Uses $b^2-4ac=0$: $(2-k)^2-16=0$", r"dM1: Solves for $k$: $2-k=\pm 4$",
+           r"A1: $k=-2$ and $k=6$"], d=3, answer=r"$k=-2,\ 6$"),
+        P(r"For the positive value of $k$, find the coordinates of the point where the line touches the curve.", 2,
+          [r"M1: $x^2-4x+4=0 \Rightarrow x=2$", r"A1: $(2, 10)$"], d=2),
+    ]),
+    Q("EQN-04", "equations-inequalities", title="Regions bounded by a curve and a line", parts=[
+        P(r"The region $R$ is defined by the inequalities $y \geq x^2-4$ and $y \leq x+2$. Find the coordinates of the points where the curve $y=x^2-4$ meets the line $y=x+2$.", 3,
+          [r"M1: Equates: $x^2-x-6=0$", r"A1: $x=3$, $x=-2$", r"A1: $(3, 5)$ and $(-2, 0)$"], d=2),
+        P(r"Determine whether the point $(1, 1)$ lies in $R$, giving a reason for your answer.", 2,
+          [r"M1: Tests both inequalities at $(1, 1)$: $1 \geq -3$ and $1 \leq 3$", r"A1: Both true so $(1,1)$ lies in $R$"], d=1),
+    ]),
+    Q("EQN-05", "equations-inequalities", title="An inequality with x in the denominator", calc=False, parts=[
+        P(r"Find the set of values of $x$ for which $\dfrac{2}{x-1}>1$", 4,
+          [r"M1: Multiplies both sides by $(x-1)^2$: $2(x-1)>(x-1)^2$", r"M1: Rearranges and factorises: $(x-1)(3-x)>0$", r"A1: Critical values $x=1$ and $x=3$",
+           r"A1: $1<x<3$", r"Note: Multiplying by $(x-1)$ without considering its sign scores at most M0M1A1A0"], d=4, answer=r"$1<x<3$"),
+    ]),
+    Q("EQN-06", "equations-inequalities", title="Simultaneous equations with a product", parts=[
+        P(r"Solve the simultaneous equations<br>$x+2y=7$<br>$xy=6$", 5,
+          [r"M1: Substitutes $x=7-2y$ into $xy=6$", r"A1: $2y^2-7y+6=0$", r"M1: Solves: $(2y-3)(y-2)=0$", r"A1: $y=\frac{3}{2}$, $y=2$",
+           r"A1: $x=4$, $x=3$, correctly paired"], d=2, answer=r"$x=4, y=\frac{3}{2}$ and $x=3, y=2$"),
+        P(r"Explain, with reference to graphs, what the solutions in part (a) represent.", 1,
+          [r"B1: The points of intersection of the line $x+2y=7$ and the curve $y=\frac{6}{x}$"], d=2),
+    ]),
+]
