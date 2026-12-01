@@ -284,7 +284,10 @@ class Doc(BaseDocTemplate):
 
 
 def cover(title, sub, minutes, total, paper=None):
-    hrs = f"{minutes // 60} hour{'s' if minutes >= 120 else ''}" + (f" {minutes % 60} minutes" if minutes % 60 else "")
+    if not minutes:                                   # topic papers: suggest Edexcel's rate of 1.2 minutes per mark
+        minutes = max(5, round(total * 1.2 / 5) * 5)
+    h, mi = divmod(minutes, 60)
+    hrs = " ".join(x for x in (f"{h} hour{'s' if h > 1 else ''}" if h else "", f"{mi} minutes" if mi else "") if x)
     out = [Spacer(1, 0.3 * cm), para("A Level", "h2"), para("Mathematics", "h1"), Spacer(1, 6), para(title, "h2"), Spacer(1, 4), para(sub),
            Spacer(1, 0.7 * cm)]
     boxes = Table([[para("<b>You must have:</b><br/>Mathematical Formulae and Statistical Tables (Green), calculator"),
