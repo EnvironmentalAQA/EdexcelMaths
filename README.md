@@ -25,3 +25,21 @@ Preview: the `edxmaths-site` launch configuration (port 8796). Open `site/index.
   Hand fixes go in `bank/past_overrides.py` (`OVERRIDES = {"1-JUN23-05": ["functions"]}`).
 - `gen/mocks.py` – mock papers: Papers 1 and 2 exactly 100 marks of Pure; Paper 3 exactly 50 Statistics + 50 Mechanics.
 - `gen/builder_js.py` – the Build-a-paper page and its in-browser PDF export (real questions from `past/pdfdata`, bank questions rendered by `gen/qimages.py`).
+
+## Old-specification papers
+
+Questions from the Edexcel GCE Mathematics (C1-C4, S1-S2, M1-M2) papers that still test the current specification sit beside the current ones:
+on the topic pages, in an "Older specification papers" section of past.html with one page per paper in `site/old/`,
+and in the paper builder (its old-specification select: current papers first, old ones fill gaps, by default).
+The old PDFs are linked at their source, not copied.
+
+```
+python tools/fetch_legacy.py              # download the old papers + mark schemes listed in bank/legacy_spec.py (official-papers/legacy/)
+python tools/legacy.py                    # split them into questions -> data/legacy_raw.json
+python tools/legacy.py --crops --pdfdata  # question / mark-scheme crops + print data
+python build.py                           # gen/legacy.py matches each question to the current topics
+```
+
+`bank/legacy_spec.py` holds the sources, OFFSPEC patterns (content no longer on the specification, always left out)
+and keyword tweaks; a question is kept only when most of its marks match a current topic. Papers whose marks do not
+add up, or whose mark scheme cannot be matched, are skipped.
