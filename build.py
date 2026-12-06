@@ -15,7 +15,7 @@ sys.path.insert(0, ROOT)
 sys.stdout.reconfigure(encoding="utf-8")
 import bank
 from bank.topics import TOPICS, BY_SLUG, PAPERS
-from gen import site, pdf, mocks, pastidx, markup
+from gen import legacy, site, pdf, mocks, pastidx, markup
 from gen.model import Q, M, P, Note, CODE, GUIDE, code_marks
 
 SITE = os.path.join(ROOT, "site")
@@ -166,6 +166,15 @@ def main():
     for it in past:
         for t in it["topics"]:
             past_by_topic[t].append(it)
+    old, old_papers = legacy.build()
+    for it in old:
+        for t in it["topics"]:
+            past_by_topic[t].append(it)
+    print(f"Old-specification questions kept: {len(old)} of {sum(len(p['items']) for p in old_papers)}")
+    keep_img = {n for it in old for n in (it.get("img"), it.get("ms_img")) if n}
+    for n in os.listdir(os.path.join(SITE, "past")):
+        if n.startswith("L-") and n not in keep_img:
+            os.remove(os.path.join(SITE, "past", n))
     print(f"Real Edexcel questions: {len(past)}")
 
     # ---- topic pages + topic PDFs
@@ -238,6 +247,10 @@ def main():
             open(path, "w", encoding="utf-8").write(js)
             nwrote += 1
     srcdir = os.path.join(ROOT, "past", "pdfdata")
+    for it in old:
+        f = os.path.join(srcdir, it["id"] + ".json")
+        if os.path.exists(f):
+            put(it["id"], open(f, encoding="utf-8").read().strip())
     for it in past:
         f = os.path.join(srcdir, it["id"] + ".json")
         if os.path.exists(f):
@@ -262,13 +275,22 @@ def main():
         items.append({"id": it["id"], "k": "past", "np": 0 if (it["id"] + ".js") in has_pdf else 1, "p": PAPER_NUM[it["paper"]], "t": it["topics"], "d": it["diff"],
                       "n": site.past_label(it), "u": f"paper/{it['paper']}-{it['series']}.html#{it['id']}", "s": it["text"].lower()[:700],
                       "h": site.past_html(it, ""), "m": it["marks"], "tm": past_topic_marks(it)})
+    have_pd = set(os.listdir(pdir))
+    for it in old:
+        items.append({"id": it["id"], "k": "past", "np": 0 if it["id"] + ".js" in have_pd else 1, "p": it["papers"] or [1], "t": it["topics"], "d": it["diff"],
+                      "n": site.past_label(it), "u": f"{legacy.page_name(it)}#{it['id']}", "s": it["text"].lower()[:700], "h": site.past_html(it, ""),
+                      "m": it["marks"], "tm": legacy.topic_marks(it), "o": 1})
     open(os.path.join(SITE, "data.js"), "w", encoding="utf-8").write(site.data_js(items))
 
     # ---- top-level pages
-    counts = {"q": len(qs), "m": len(ms), "past": len(past), "mocks": len(mk_all)}
+    counts = {"q": len(qs), "m": len(ms), "past": len(past), "old": len(old), "mocks": len(mk_all)}
     pages = {"index.html": site.index_page(counts, per_topic), "past.html": site.past_page(counts_series, files),
              "mocks.html": site.mocks_page(mk_all), "spec.html": site.spec_page(per_topic), "formulae.html": site.formulae_page(formulae),
              "practice.html": site.practice_page(), "search.html": site.search_page(), "builder.html": site.builder_page(per_topic)}
+    pages["past.html"] = legacy.inject(pages["past.html"], legacy.past_section(old_papers))
+    os.makedirs(os.path.join(SITE, "old"), exist_ok=True)
+    for p in old_papers:
+        open(os.path.join(SITE, legacy.page_name(p)), "w", encoding="utf-8").write(legacy.paper_page(site, p))
     for name, html in pages.items():
         open(os.path.join(SITE, name), "w", encoding="utf-8").write(html)
     print(f"Done -> {os.path.join(SITE, 'index.html')}")

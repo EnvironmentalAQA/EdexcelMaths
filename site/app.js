@@ -198,30 +198,30 @@ function builder(){
   const syncSec=b=>{const all=[...b.querySelectorAll('input')];const sc=form.querySelector(`.secall[data-sec="${b.dataset.sec}"]`);sc.checked=all.every(x=>x.checked);sc.indeterminate=!sc.checked&&all.some(x=>x.checked)};
   form.querySelectorAll('.secall').forEach(c=>c.onchange=()=>{form.querySelectorAll(`.btopics[data-sec="${c.dataset.sec}"] input`).forEach(i=>i.checked=c.checked);upd()});
   boxes.forEach(i=>i.onchange=()=>{syncSec(i.closest('.btopics'));upd()});
-  ['btotal','bsplit','bdmin','bdmax','bstrict','bsecure','bfresh'].forEach(id=>$(id).addEventListener('input',upd));
+  ['btotal','bsplit','bdmin','bdmax','bstrict','bsecure','bfresh','bold'].forEach(id=>$(id).addEventListener('input',upd));
   function cfg(){return{t:boxes.filter(i=>i.checked).map(i=>i.value),total:Math.max(1,Math.min(250,Math.round(+$('btotal').value)||60)),split:+$('bsplit').value,
-    dmin:+$('bdmin').value,dmax:+$('bdmax').value,strict:$('bstrict').checked,secure:$('bsecure').checked,fresh:$('bfresh').checked}}
+    dmin:+$('bdmin').value,dmax:+$('bdmax').value,strict:$('bstrict').checked,secure:$('bsecure').checked,fresh:$('bfresh').checked,old:$('bold')?+$('bold').value:1}}
   function pools(c){const sel=new Set(c.t);
     const ok=it=>it.d>=c.dmin&&it.d<=c.dmax&&!(c.secure&&LS.get('st:'+it.id,0)===2);
     const onTopic=it=>{const tm=it.tm||{};let on=0,any=false;for(const k in tm)if(sel.has(k)){on+=tm[k];any=true}
       return c.strict?(on*2>=it.m||(sel.has(it.t[0])&&on>0)):any};
-    return{real:D.filter(it=>it.k==='past'&&!it.np&&ok(it)&&onTopic(it)),gen:D.filter(it=>it.k==='q'&&ok(it)&&(c.strict?sel.has(it.t[0]):it.t.some(k=>sel.has(k))))}}
+    return{real:D.filter(it=>it.k==='past'&&!it.np&&ok(it)&&onTopic(it)&&(c.old===0?!it.o:c.old===3?!!it.o:true)),gen:D.filter(it=>it.k==='q'&&ok(it)&&(c.strict?sel.has(it.t[0]):it.t.some(k=>sel.has(k))))}}
   const targets=c=>{const a=Math.round(c.total*c.split);return{a,b:c.total-a}};
   function upd(){const c=cfg();const{real,gen}=pools(c);const tg=targets(c);
     $('bsel').textContent=c.t.length?`${c.t.length} topic${c.t.length>1?'s':''} chosen: `+c.t.map(t=>names[t]).join(', '):'No topics chosen yet.';
     $('bsplitout').textContent=`Section A (real Edexcel) ${tg.a} marks · Section B (generated) ${tg.b} marks`;
     const rm=real.reduce((s,x)=>s+x.m,0),gm=gen.reduce((s,x)=>s+x.m,0);
     $('bpool').textContent=c.t.length?`Available with these settings: ${real.length} real Edexcel questions (${rm} marks) · ${gen.length} generated questions (${gm} marks)`:''}
-  function enc(c,seed){return'#'+new URLSearchParams({t:c.t.join(','),n:c.total,s:c.split,d:c.dmin+'-'+c.dmax,x:`${+c.strict}${+c.secure}${+c.fresh}`,seed}).toString()}
+  function enc(c,seed){return'#'+new URLSearchParams({t:c.t.join(','),n:c.total,s:c.split,d:c.dmin+'-'+c.dmax,x:`${+c.strict}${+c.secure}${+c.fresh}`,o:c.old,seed}).toString()}
   function dec(){const h=new URLSearchParams(location.hash.slice(1));if(!h.get('t'))return 0;const ts=h.get('t').split(',');
     boxes.forEach(i=>i.checked=ts.includes(i.value));form.querySelectorAll('.btopics').forEach(syncSec);
     $('btotal').value=h.get('n')||60;if(h.get('s')!==null)$('bsplit').value=h.get('s');const d=(h.get('d')||'1-5').split('-');$('bdmin').value=d[0];$('bdmax').value=d[1];
-    const x=h.get('x')||'100';$('bstrict').checked=x[0]==='1';$('bsecure').checked=x[1]==='1';$('bfresh').checked=x[2]==='1';return +h.get('seed')||1}
+    const x=h.get('x')||'100';$('bstrict').checked=x[0]==='1';$('bsecure').checked=x[1]==='1';$('bfresh').checked=x[2]==='1';if($('bold')&&h.get('o')!==null)$('bold').value=h.get('o');return +h.get('seed')||1}
   function build(seed){const c=cfg();const out=$('bpaper');
     if(!c.t.length){out.innerHTML='<p class="note" style="margin-top:14px">Choose at least one topic first.</p>';return}
     if(c.dmin>c.dmax){out.innerHTML='<p class="note" style="margin-top:14px">The lowest difficulty is set above the highest.</p>';return}
     const{real,gen}=pools(c);const tg=targets(c);const rng=rngFrom(seed);
-    const pri=it=>c.fresh?(LS.get('st:'+it.id,0)||0):0;real.forEach(it=>it._pri=pri(it));gen.forEach(it=>it._pri=pri(it));
+    const pri=it=>(c.fresh?(LS.get('st:'+it.id,0)||0):0)+(c.old===1&&it.o?0.5:0);real.forEach(it=>it._pri=pri(it));gen.forEach(it=>it._pri=pri(it));
     let A=pickExact(real,tg.a,rng),B=pickExact(gen,tg.b,rng);
     if(c.split>0&&c.split<1){   // one section short: the other section makes up the difference
       if(A.sum<tg.a)B=pickExact(gen,tg.b+tg.a-A.sum,rng);else if(B.sum<tg.b)A=pickExact(real,tg.a+tg.b-B.sum,rng)}

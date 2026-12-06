@@ -162,7 +162,14 @@ def mcq_html(m: M, label, r):
 
 
 # ----------------------------------------------------------------------------- real Edexcel questions
+def _doc(r, n):
+    """Link to an official PDF: copied ones live in official/, old-specification ones link to their source."""
+    return n if str(n).startswith("http") else f"{r}official/{n}"
+
+
 def past_label(it):
+    if it.get("legacy"):
+        return it["legacy"]
     return f"{series_name(it['series'])} · {PAPER_NAME[it['paper']]} · Question {it['q']}"
 
 
@@ -172,7 +179,7 @@ def past_html(it, r, show_topics=True):
     pt = [(s["part"], s.get("topic")) for s in it["subs"] if s.get("part")]
     if pt and show_topics:
         parts = '<div class="partlist">' + " · ".join(f"({p}) {BY_SLUG[t]['code'] if t else '–'}" for p, t in pt) + "</div>"
-    ms_link = f'<a class="btn ghost sm" href="{r}official/{it["ms"]}#page={it.get("ms_page") or 1}" target="_blank">MS PDF p.{it.get("ms_page") or 1}</a>' if it.get("ms") else ""
+    ms_link = f'<a class="btn ghost sm" href="{_doc(r, it["ms"])}#page={it.get("ms_page") or 1}" target="_blank">MS PDF p.{it.get("ms_page") or 1}</a>' if it.get("ms") else ""
     er_link = f'<a class="btn ghost sm" href="{r}official/{it["er"]}" target="_blank">Examiners\' report</a>' if it.get("er") else ""
     msb = '<button class="btn sm showms-btn">Mark scheme</button>' if it.get("ms_img") else ""
     msimg = f'<div class="msimg crop"><img data-src="{r}past/{it["ms_img"]}" alt="mark scheme"></div>' if it.get("ms_img") else ""
@@ -181,7 +188,7 @@ def past_html(it, r, show_topics=True):
             f'<div class="qh"><div><span class="num">{esc(past_label(it))}</span> <span class="meta">{it["marks"]} marks</span></div>'
             f'<div class="right">{diff(it["diff"])}<span class="stbtns"><button data-v="1">Needs work</button><button data-v="2">Secure</button></span></div></div>'
             f'{tags and f"<div>{tags}</div>"}{parts}{img}<div class="acts">{msb}'
-            f'<a class="btn ghost sm" href="{r}official/{it["qp"]}#page={it["page"]}" target="_blank">Question paper p.{it["page"]}</a>{ms_link}{er_link}</div>{msimg}</article>')
+            f'<a class="btn ghost sm" href="{_doc(r, it["qp"])}#page={it["page"]}" target="_blank">Question paper p.{it["page"]}</a>{ms_link}{er_link}</div>{msimg}</article>')
 
 
 # ----------------------------------------------------------------------------- shared bits
@@ -239,7 +246,7 @@ def index_page(counts, per_topic):
              'questions with Edexcel-style mark schemes, every real Edexcel question sorted by topic with its mark scheme, and full mock papers built to the '
              'structure of Papers 1, 2 and 3. Every question carries a 1–5 difficulty rating.</p>'
              f'<span class="pill">{counts["q"]} practice questions</span><span class="pill">{counts["m"]} quick checks</span>'
-             f'<span class="pill">{counts["past"]} real Edexcel questions</span><span class="pill">{counts["mocks"]} mock papers</span></div></section>')
+             f'<span class="pill">{counts["past"]} real Edexcel questions</span>' + (f'<span class="pill">{counts["old"]} old-spec questions</span>' if counts.get("old") else '') + f'<span class="pill">{counts["mocks"]} mock papers</span></div></section>')
     cards = []
     for p, info in PAPERS.items():
         cards.append(f'<div class="card"><span class="ppill p{p}">Paper {p}</span><h3 style="margin-top:6px">{info["code"]} · {esc(info["long"])}</h3>'
@@ -414,6 +421,7 @@ def builder_page(per_topic):
 <div class="brow"><label>Difficulty from <select id="bdmin">{"".join(f'<option value="{d}">{d} – {DL[d]}</option>' for d in range(1, 6))}</select></label>
 <label>to <select id="bdmax">{"".join(f'<option value="{d}"{" selected" if d == 5 else ""}>{d} – {DL[d]}</option>' for d in range(1, 6))}</select></label></div>
 <div class="brow"><label><input type="checkbox" id="bstrict" checked> Real questions must be mostly on my topics (at least half their marks)</label></div>
+<div class="brow"><label>Old-specification questions <select id="bold"><option value="1">Current papers first, old ones fill the gaps</option><option value="2">Mix old and current papers freely</option><option value="0">Leave old-specification questions out</option><option value="3">Old-specification questions only</option></select></label></div>
 <div class="brow"><label><input type="checkbox" id="bsecure"> Leave out questions I have marked <i>Secure</i></label>
 <label><input type="checkbox" id="bfresh"> Prefer questions I have not tried yet</label></div>
 <div class="brow"><button class="btn" id="bgo">Build my paper</button><span class="small muted" id="bpool"></span></div>
