@@ -9,8 +9,8 @@ from .pdf import split_ms, ms_line
 
 DL = {1: "Foundation", 2: "Core", 3: "Standard", 4: "Hard", 5: "Stretch"}
 DG = {1: "grade E–D", 2: "grade C", 3: "grade B", 4: "grade A", 5: "grade A*"}
-LOGO = ('<svg viewBox="0 0 32 32" fill="none" stroke="#ffd166" stroke-width="2.2" stroke-linecap="round"><path d="M19 4c-3-1-5 1-5 4v16c0 3-2 5-5 4"/>'
-        '<path d="M8 16h4M18 12l7 8M25 12l-7 8" stroke="#fff" stroke-width="1.8"/></svg>')
+FAVICON = '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%233949ab%22/%3E%3Cg transform=%22translate(4 4)%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M3.5 8.5C4.5 6.5 6 5.5 8 5.5h12.5%22/%3E%3Cpath d=%22M9 5.5c0 5-1 10-3 14%22/%3E%3Cpath d=%22M15.5 5.5v10.5c0 2 .8 3.2 2.6 3.2 1 0 1.8-.5 2.4-1.4%22/%3E%3C/g%3E%3C/svg%3E">'
+LOGO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5C4.5 6.5 6 5.5 8 5.5h12.5"/><path d="M9 5.5c0 5-1 10-3 14"/><path d="M15.5 5.5v10.5c0 2 .8 3.2 2.6 3.2 1 0 1.8-.5 2.4-1.4"/></svg>'  # subject icon, shared with the Stanley Studying Section hub
 SERIES_ORDER = ["JUN25", "JUN24", "JUN23", "JUN22", "OCT21", "OCT20", "JUN19", "JUN18"]
 PAPER_NAME = {"1": "Paper 1 (Pure 1)", "2": "Paper 2 (Pure 2)", "S": "Paper 3 Statistics", "M": "Paper 3 Mechanics"}
 KATEX = ('<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">'
@@ -45,7 +45,7 @@ def page(title, body, depth=0, active="", hero="", extra_head=""):
            ("builder.html", "Build a paper", "builder"), ("formulae.html", "Formulae", "formulae"), ("practice.html", "Quick-fire", "practice"),
            ("search.html", "Search", "search"), ("spec.html", "Specification", "spec")]
     links = "".join(f'<a href="{r}{u}" class="{"on" if k == active else ""}">{t}</a>' for u, t, k in nav)
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">{FAVICON}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} · Edexcel A level Maths</title><link rel="stylesheet" href="{r}style.css">{KATEX}{extra_head}<script src="{r}app.js"></script><script src="/StanleyStudyingSection/account.js" defer></script></head>
 <body><header class="top"><div class="wrap"><a class="brand" href="{r}index.html">{LOGO}<span>Edexcel Maths · 9MA0</span></a>
 <nav class="main">{links}<button class="tbtn" id="themebtn" title="Light / dark">◐</button></nav></div></header>
