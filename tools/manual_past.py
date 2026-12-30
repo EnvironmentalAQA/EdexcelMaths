@@ -9,13 +9,13 @@ def Q(q, total, page, regs, stem, parts):
 
 
 S19 = [
-    Q(1, 8, 1, [(1, 85, 340)], "Three bags, A, B and C, each contain 1 red marble and some green marbles. Bag A contains 1 red marble and 9 green marbles only. "
+    Q(1, 8, 1, [(1, 85, 388)], "Three bags, A, B and C, each contain 1 red marble and some green marbles. Bag A contains 1 red marble and 9 green marbles only. "
       "Bag B contains 1 red marble and 4 green marbles only. Bag C contains 1 red marble and 2 green marbles only. Sasha selects at random one marble from bag A. "
       "If he selects a red marble, he stops selecting. If the marble is green, he continues by selecting at random one marble from bag B, and so on to bag C.",
       [("a", 2, "Draw a tree diagram to represent this information."), ("b", 2, "Find the probability that Sasha selects 3 green marbles."),
        ("c", 2, "Find the probability that Sasha selects at least 1 marble of each colour."),
        ("d", 2, "Given that Sasha selects a red marble, find the probability that he selects it from bag B. conditional probability")]),
-    Q(2, 11, 5, [(5, 45, 645)], "The partially completed box plot in Figure 1 shows the distribution of daily mean air temperatures using the data from the large data set for "
+    Q(2, 11, 5, [(5, 45, 718)], "The partially completed box plot in Figure 1 shows the distribution of daily mean air temperatures using the data from the large data set for "
       "Beijing in 2015. An outlier is defined as a value more than 1.5 x IQR below Q1 or more than 1.5 x IQR above Q3. The three lowest air temperatures are 7.6, 8.1 and 9.1; "
       "the highest is 32.5.",
       [("a", 4, "Complete the box plot in Figure 1 showing clearly any outliers."),
@@ -23,7 +23,7 @@ S19 = [
        ("c", 1, "Simon produced summary statistics n = 184, sum x = 4153.6, Sxx = 4952.906. Show that, to 3 significant figures, the standard deviation is 5.19"),
        ("d", 3, "Simon models the air temperatures with T ~ N(22.6, 5.19^2). Using Simon's model, calculate the 10th to 90th interpercentile range. normal distribution"),
        ("e", 2, "State two variables from the large data set for Beijing that are not suitable to be modelled by a normal distribution. Give a reason for each answer.")]),
-    Q(3, 9, 9, [(9, 45, 400)], "Barbara is investigating the relationship between average income (GDP per capita), x US dollars, and average annual carbon dioxide emissions, "
+    Q(3, 9, 9, [(9, 45, 348)], "Barbara is investigating the relationship between average income (GDP per capita), x US dollars, and average annual carbon dioxide emissions, "
       "y tonnes, for different countries. She takes a random sample of 24 countries and finds the product moment correlation coefficient to be 0.446",
       [("a", 3, "Stating your hypotheses clearly, test, at the 5% level of significance, whether or not the product moment correlation coefficient for all countries is greater than zero."),
        ("b", 1, "She codes the data using m = log10 x and c = log10 y and obtains the model c = -1.82 + 0.89m. The product moment correlation coefficient between c and m is 0.882. "
@@ -46,26 +46,26 @@ S19 = [
 ]
 
 M19 = [
-    Q(1, 6, 1, [(1, 85, 300)], "In this question position vectors are given relative to a fixed origin O. At time t seconds, where t >= 0, a particle P moves so that its "
+    Q(1, 6, 1, [(1, 85, 285)], "In this question position vectors are given relative to a fixed origin O. At time t seconds, where t >= 0, a particle P moves so that its "
       "velocity v m s^-1 is given by v = 6t i - 5t^(3/2) j. When t = 0, the position vector of P is (-20i + 20j) m.",
       [("a", 3, "Find the acceleration of P when t = 4 differentiate velocity"), ("b", 3, "Find the position vector of P when t = 4 integrate velocity")]),
-    Q(2, 8, 3, [(3, 45, 265)], "A particle P moves with constant acceleration (2i - 3j) m s^-2. At time t = 0, the particle is at the point A and is moving with velocity "
+    Q(2, 8, 3, [(3, 45, 232)], "A particle P moves with constant acceleration (2i - 3j) m s^-2. At time t = 0, the particle is at the point A and is moving with velocity "
       "(-i + 4j) m s^-1. At time t = T seconds, P is moving in the direction of vector (3i - 4j).",
       [("a", 4, "Find the value of T. constant acceleration vectors suvat"), ("b", 4, "At time t = 4 seconds, P is at the point B. Find the distance AB.")]),
-    Q(3, 12, 5, [(5, 45, 620)], "Two blocks, A and B, of masses 2m and 3m respectively, are attached to the ends of a light string. Initially A is held at rest on a fixed rough "
+    Q(3, 12, 5, [(5, 45, 652)], "Two blocks, A and B, of masses 2m and 3m respectively, are attached to the ends of a light string. Initially A is held at rest on a fixed rough "
       "plane inclined at angle alpha to the horizontal, where tan alpha = 5/12. The string passes over a small smooth pulley P fixed at the top of the plane; B hangs freely. "
       "The coefficient of friction between A and the plane is 2/3. The blocks are released from rest with the string taut and A moves up the plane.",
       [("a", 8, "Show that the tension T = 12mg/5 friction inclined plane pulley connected particles"),
        ("b", 2, "After B reaches the ground, A continues to move up the plane until it comes to rest before reaching P. Determine whether A will remain at rest, carefully justifying your answer. limiting friction"),
        ("c", 2, "Suggest two refinements to the model that would make it more realistic.")]),
-    Q(4, 11, 9, [(9, 45, 585)], "A ramp AB, of length 8 m and mass 20 kg, rests in equilibrium with the end A on rough horizontal ground. The ramp rests on a smooth solid "
+    Q(4, 11, 9, [(9, 45, 630)], "A ramp AB, of length 8 m and mass 20 kg, rests in equilibrium with the end A on rough horizontal ground. The ramp rests on a smooth solid "
       "cylindrical drum which is partly under the ground, at C where AC = 5 m. The ramp is at an angle theta to the horizontal, where tan theta = 7/24. "
       "The ramp is modelled as a uniform rod.",
       [("a", 1, "Explain why the reaction from the drum on the ramp at point C acts in a direction which is perpendicular to the ramp."),
        ("b", 9, "Find the magnitude of the resultant force acting on the ramp at A. moments friction normal reaction"),
        ("c", 1, "The ramp is not now modelled as uniform; the centre of mass is closer to A than to B. State how this would affect the magnitude of the normal reaction "
                 "between the ramp and the drum at C.")]),
-    Q(5, 13, 13, [(13, 45, 470)], "The points A and B lie 50 m apart on horizontal ground. At time t = 0 two small balls, P and Q, are projected in the vertical plane containing AB. "
+    Q(5, 13, 13, [(13, 45, 492)], "The points A and B lie 50 m apart on horizontal ground. At time t = 0 two small balls, P and Q, are projected in the vertical plane containing AB. "
       "Ball P is projected from A with speed 20 m s^-1 at 30 degrees to AB. Ball Q is projected from B with speed u m s^-1 at angle theta to BA. At time t = 2 seconds, "
       "P and Q collide. Until they collide, the balls are modelled as particles moving freely under gravity. projectile",
       [("a", 6, "Find the velocity of P at the instant before it collides with Q."), ("b", 6, "Find (i) the size of angle theta, (ii) the value of u."),
