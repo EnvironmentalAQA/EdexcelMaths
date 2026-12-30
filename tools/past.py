@@ -455,7 +455,7 @@ def main():
                     "src": pp}
             if crops and regs:
                 item["img"] = f"{item['id']}.png"
-                item["size"] = render(doc, regs, os.path.join(IMG, item["img"]), blank=not manual)
+                item["size"] = render(doc, regs, os.path.join(IMG, item["img"]), x1=560 if manual else X1, blank=not manual)
             pq, pms = [], []
             if pdfdata and regs and not manual:
                 pq = print_regions_qp(doc, regs, qn_print)
