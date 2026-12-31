@@ -295,6 +295,37 @@ def dotted_blanks(page, y0, y1):
     return out
 
 
+def cut_line(page, y):
+    """Where to cut above a question whose label is at y: normally y - 5, higher when a tall matrix, fraction or diagram
+    beside the label rises above it."""
+    H, W = page.rect.height, page.rect.width
+    top = max(38, y - 70)
+    if y - top < 8:
+        return y - 5
+    pix = page.get_pixmap(clip=pymupdf.Rect(W * 0.085, top, W * 0.87, y), matrix=pymupdf.Matrix(2, 2), colorspace=pymupdf.csGRAY)
+    a = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.stride)[:, :pix.width] < 150
+    a = a[:, a.mean(axis=0) < 0.6]
+    ink = a.any(axis=1) & (a.mean(axis=1) < 0.7)        # a page-frame rule is not part of the question
+    k = max(0, min(len(ink) - 1, int((y - 5 - top) * 2)))
+    if not ink[k:].any():
+        return y - 5
+    for j in range(k, len(ink) - 2):        # the line above only just overlaps: cut lower
+        if ink[k] and not ink[j:j + 3].any():
+            return y - 5 + (j + 1 - k) / 2
+    rows = [l for l in lines_of(page) if top - 12 < l["y"] < y - 5 and l["x"] < W * 0.87]
+    ink = np.concatenate([np.zeros(12, bool), ink]); k += 12; top -= 6
+    for gap in (12, 3):
+        run = 0
+        for i in range(k, -1, -1):
+            run = 0 if ink[i] else run + 1
+            if run == gap:
+                c = top + (i + gap - 3) / 2
+                if not any(l["y1"] > c + 3 and (len(l["t"]) > 25 or re.search(r"\(\d+\)$|[Tt]otal|continued|blank|^Q\d|_{4}", l["t"])) for l in rows):
+                    return c
+                break
+    return y - 5
+
+
 def regions(doc, q):
     out = regions(doc, q["ctx"]) if q.get("ctx") else []
     p0, y0 = q["start"]
@@ -304,9 +335,9 @@ def regions(doc, q):
         H = page.rect.height
         if pn not in q["pages"] and pn != p1:
             continue
-        ys = (y0 - 5) if pn == p0 else H * 0.058
+        ys = cut_line(page, y0) if pn == p0 else H * 0.058
         if pn == p1 and y1 is not None:
-            ye = y1 - 5
+            ye = cut_line(page, y1)
         else:
             last = max((l["y1"] for l in body(page, lines_of(page)) if l["y"] >= ys), default=None)
             drw = [d["rect"].y1 for d in page.get_drawings() if d["rect"].y0 >= ys and d["rect"].y1 < H * 0.94 and d["rect"].width < page.rect.width * 0.85]
