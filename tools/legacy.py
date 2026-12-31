@@ -325,9 +325,6 @@ def cut_line(page, y):
     k = max(0, min(len(ink) - 1, int((y - 5 - top) * 2)))
     if not ink[k:].any():
         return y - 5
-    for j in range(k, len(ink) - 2):        # the line above only just overlaps: cut lower
-        if ink[k] and not ink[j:j + 3].any():
-            return y - 5 + (j + 1 - k) / 2
     rows = [l for l in lines_of(page) if top - 12 < l["y"] < y - 5 and l["x"] < W * 0.87]
     ink = np.concatenate([np.zeros(12, bool), ink]); k += 12; top -= 6
     for gap in (12, 3):
