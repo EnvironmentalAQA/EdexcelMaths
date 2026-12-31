@@ -149,7 +149,7 @@ QUESTIONS = [
     Q("NUM-22", "numerical", title="Trapezium rule", parts=[
         P(r"Use the trapezium rule with four strips to estimate $\displaystyle\int_0^2 \sqrt{1+x^3}\,dx$, giving your answer to 3 decimal places.", 4,
           [r"B1: $y$ values $1$, $1.0607$, $1.4142$, $2.0917$, $3$", r"M1: $\frac{0.5}{2}\{1+3+2(1.0607+1.4142+2.0917)\}$", r"A1ft: Correct structure", r"A1: $3.283$"], d=2),
-        P(r"State, with a reason, whether your answer is an overestimate or an underestimate.", 1, [r"B1: Overestimate, as the curve is convex (concave up) on most of the interval, so trapezia lie above the curve"], d=3),
+        P(r"State, with a reason, whether your answer is an overestimate or an underestimate.", 1, [r"B1: Overestimate, as the curve is convex on the interval, so the trapezia lie above the curve"], d=3),
         P(r"Show that $\mathrm{e}^x=3x$ has a root between 1.5 and 1.6.", 2, [r"M1: $\mathrm{e}^x-3x$ at 1.5 and 1.6: $-0.0183$ and $0.153$", r"A1: Sign change, continuous, so root"], d=1),
     ]),
     Q("NUM-23", "numerical", title="Failure of numerical methods", calc=False, parts=[
