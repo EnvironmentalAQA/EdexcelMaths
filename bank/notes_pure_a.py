@@ -124,7 +124,7 @@ NOTES = [
                               r"Use small $x$ to approximate, e.g. $\sqrt{0.98}$ with $x=0.01$ in $(1-2x)^{\frac{1}{2}}$."]),
     ], keys=[(r"$(1+x)^{-1}$", r"$1-x+x^2-x^3+\cdots$"), (r"$(1-x)^{-1}$", r"$1+x+x^2+\cdots$")],
          examples=[(r"Expand $(4-x)^{\frac{1}{2}}$ up to $x^2$.", [r"$2\left(1-\frac{x}{4}\right)^{\frac{1}{2}}$.", r"$2\left(1-\frac{x}{8}-\frac{x^2}{128}\right)$.", r"$2-\frac{x}{4}-\frac{x^2}{64}$, valid for $|x|<4$."])],
-         mistakes=[r"Writing $(1-2x)^2$ as $1-2x^2$ inside a term – it is $4x^2$.", r"Forgetting to multiply by $a^n$ after taking it out."]),
+         mistakes=[r"Writing $(-2x)^2$ as $-2x^2$ – it is $4x^2$.", r"Forgetting to multiply by $a^n$ after taking it out."]),
     Note("sequences-series", [
         ("Arithmetic", [r"$u_n=a+(n-1)d$; $\ S_n=\frac{n}{2}(2a+(n-1)d)=\frac{n}{2}(a+l)$."]),
         ("Geometric", [r"$u_n=ar^{n-1}$; $\ S_n=\frac{a(1-r^n)}{1-r}$; $\ S_\infty=\frac{a}{1-r}$ only if $|r|<1$ (convergent).",
@@ -146,7 +146,7 @@ MCQS = [
       r"Three consecutive integers include a multiple of 2 and a multiple of 3."),
     M("C-ALG-1", "indices-surds", r"$\frac{8}{\sqrt{2}}$ simplifies to", [r"$4$", r"$4\sqrt{2}$", r"$2\sqrt{2}$", r"$8\sqrt{2}$"], "B", 1, r"$\frac{8\sqrt{2}}{2}=4\sqrt{2}$."),
     M("C-ALG-2", "indices-surds", r"$27^{-\frac{2}{3}}$ equals", [r"$-9$", r"$\frac{1}{9}$", r"$-18$", r"$\frac{1}{18}$"], "B", 1, r"$27^{\frac{1}{3}}=3$, squared is 9, negative power gives $\frac{1}{9}$."),
-    M("C-ALG-3", "indices-surds", r"Which is equal to $\sqrt{75}-\sqrt{12}$?", [r"$\sqrt{63}$", r"$3\sqrt{3}$", r"$7\sqrt{3}$", r"$3\sqrt{7}$"], "B", 2, r"$5\sqrt{3}-2\sqrt{3}=3\sqrt{3}$."),
+    M("C-ALG-3", "indices-surds", r"Which is equal to $\sqrt{75}-\sqrt{12}$?", [r"$\sqrt{63}$", r"$3\sqrt{3}$", r"$7\sqrt{3}$", r"$10\sqrt{3}$"], "B", 2, r"$5\sqrt{3}-2\sqrt{3}=3\sqrt{3}$."),
     M("C-QUA-1", "quadratics", r"The equation $x^2+6x+k=0$ has no real roots when", [r"$k<9$", r"$k>9$", r"$k=9$", r"$k>-9$"], "B", 2, r"$36-4k<0 \Rightarrow k>9$."),
     M("C-QUA-2", "quadratics", r"The minimum point of $y=(x-3)^2-7$ is", [r"$(3, -7)$", r"$(-3, -7)$", r"$(3, 7)$", r"$(-3, 7)$"], "A", 1, r"Completed-square form $(x-a)^2+b$ has vertex $(a, b)$."),
     M("C-QUA-3", "quadratics", r"$x^2-8x+3$ written as $(x+p)^2+q$ has", [r"$p=-4, q=-13$", r"$p=4, q=-13$", r"$p=-4, q=19$", r"$p=-8, q=3$"], "A", 2, r"$(x-4)^2-16+3$."),
