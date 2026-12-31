@@ -14701,7 +14701,7 @@
   "qp": "LEG-C2-QP-JAN13.pdf",
   "ms": "LEG-C2-MS-JAN13.pdf",
   "ins": null,
-  "total": 66,
+  "total": 75,
   "items": [
    {
     "id": "L-C2-JAN13-01",
@@ -14956,7 +14956,7 @@
    {
     "id": "L-C2-JAN13-08",
     "q": 8,
-    "marks": 12,
+    "marks": 9,
     "stem": "The curve C has equation y = − x − 3 , x ≠ 0 x",
     "subs": [
      {
@@ -14977,8 +14977,33 @@
      {
       "part": "d",
       "marks": 3,
-      "text": "Hence or otherwise, state with justification, the nature of each of these turning points P and Q . blank Question 8 continued blank 9. y R O (1,0) (4,0) x Figure 2 The finite region R , as shown in Figure 2, is bounded by the x- axis and the curve with equation y = − x − √ x − , x > x The curve crosses the x -axis at the points (1, 0) and (4, 0)."
-     },
+      "text": "Hence or otherwise, state with justification, the nature of each of these turning points P and Q . blank Question 8 continued blank"
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12
+    ],
+    "img": "L-C2-JAN13-08.png",
+    "size": [
+     794,
+     365
+    ],
+    "ms_page": 13,
+    "ms_img": "L-C2-JAN13-08-ms.png",
+    "ms_size": [
+     707,
+     815
+    ]
+   },
+   {
+    "id": "L-C2-JAN13-09",
+    "q": 9,
+    "marks": 12,
+    "stem": "y R O (1,0) (4,0) x Figure 2 The finite region R , as shown in Figure 2, is bounded by the x- axis and the curve with equation y = − x − √ x − , x > x The curve crosses the x -axis at the points (1, 0) and (4, 0).",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -14996,23 +15021,21 @@
      }
     ],
     "shared": false,
-    "page": 11,
+    "page": 13,
     "pages": [
-     11,
-     12,
      13,
      14
     ],
-    "img": "L-C2-JAN13-08.png",
+    "img": "L-C2-JAN13-09.png",
     "size": [
      794,
-     1438
+     1048
     ],
-    "ms_page": 13,
-    "ms_img": "L-C2-JAN13-08-ms.png",
+    "ms_page": 14,
+    "ms_img": "L-C2-JAN13-09-ms.png",
     "ms_size": [
      707,
-     815
+     661
     ]
    }
   ]
@@ -31083,8 +31106,27 @@
      {
       "part": "c",
       "marks": 0,
-      "text": "Find, in m to one decimal place, the distance OC. (4 marks) 5 . Two small balls A and B have masses 0.6 kg and 0.2 kg respectively. They are moving towards each other in opposite directions on a horizontal table when they collide directly. Immediately before the collision, the speed of A is 4.5 m s − 1 and the speed of B is 3 m s − 1 . Immediately after the collision, A and B move in the same direction and the speed of B is twice the speed of A. By modelling the balls as particles, find"
-     },
+      "text": "Find, in m to one decimal place, the distance OC. (4 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-M1-JAN01-04.png",
+    "size": [
+     819,
+     288
+    ]
+   },
+   {
+    "id": "L-M1-JAN01-05",
+    "q": 5,
+    "marks": 0,
+    "stem": "Two small balls A and B have masses 0.6 kg and 0.2 kg respectively. They are moving towards each other in opposite directions on a horizontal table when they collide directly. Immediately before the collision, the speed of A is 4.5 m s − 1 and the speed of B is 3 m s − 1 . Immediately after the collision, A and B move in the same direction and the speed of B is twice the speed of A. By modelling the balls as particles, find",
+    "subs": [
      {
       "part": "a",
       "marks": 0,
@@ -31098,8 +31140,26 @@
      {
       "part": "c",
       "marks": 0,
-      "text": "Find the coefficient of friction between B and the table. (6 marks) 6. A parachutist drops from a helicopter H and falls vertically from rest towards the ground. Her parachute opens 2 s after she leaves H and her speed then reduces to 4 m s − 1 . For the first 2 s her motion is modelled as that of a particle falling freely under gravity. For the next 5 s the model is motion with constant deceleration, so that her speed is 4 m s − 1 at the end of this period. For the rest of the time before she reaches the ground, the model is motion with constant speed of 4 m s − 1 ."
-     },
+      "text": "Find the coefficient of friction between B and the table. (6 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-M1-JAN01-05.png",
+    "size": [
+     819,
+     361
+    ]
+   },
+   {
+    "id": "L-M1-JAN01-06",
+    "q": 6,
+    "marks": 0,
+    "stem": "A parachutist drops from a helicopter H and falls vertically from rest towards the ground. Her parachute opens 2 s after she leaves H and her speed then reduces to 4 m s − 1 . For the first 2 s her motion is modelled as that of a particle falling freely under gravity. For the next 5 s the model is motion with constant deceleration, so that her speed is 4 m s − 1 at the end of this period. For the rest of the time before she reaches the ground, the model is motion with constant speed of 4 m s − 1 .",
+    "subs": [
      {
       "part": "a",
       "marks": 0,
@@ -31123,8 +31183,27 @@
      {
       "part": "e",
       "marks": 0,
-      "text": "State one way in which the model could be refined to make it more realistic. (1 mark) 7. A sledge of mass 78 kg is pulled up a slope by means of a rope. The slope is modelled as a rough plane inclined at an angle α to the horizontal, where tan α = 12 5 . The rope is modelled as light and inextensible and is in a line of greatest slope of the plane. The coefficient of friction between the sledge and the slope is 0.25. Given that the sledge is accelerating up the slope with acceleration 0.5 m s − 2 ,"
-     },
+      "text": "State one way in which the model could be refined to make it more realistic. (1 mark)"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-M1-JAN01-06.png",
+    "size": [
+     819,
+     560
+    ]
+   },
+   {
+    "id": "L-M1-JAN01-07",
+    "q": 7,
+    "marks": 0,
+    "stem": "A sledge of mass 78 kg is pulled up a slope by means of a rope. The slope is modelled as a rough plane inclined at an angle α to the horizontal, where tan α = 12 5 . The rope is modelled as light and inextensible and is in a line of greatest slope of the plane. The coefficient of friction between the sledge and the slope is 0.25. Given that the sledge is accelerating up the slope with acceleration 0.5 m s − 2 ,",
+    "subs": [
      {
       "part": "a",
       "marks": 0,
@@ -31137,16 +31216,14 @@
      }
     ],
     "shared": false,
-    "page": 3,
+    "page": 5,
     "pages": [
-     3,
-     4,
      5
     ],
-    "img": "L-M1-JAN01-04.png",
+    "img": "L-M1-JAN01-07.png",
     "size": [
      819,
-     1566
+     355
     ]
    }
   ]
@@ -31253,7 +31330,7 @@
    {
     "id": "L-M1-JUN01-04",
     "q": 4,
-    "marks": 52,
+    "marks": 11,
     "stem": "Figure 3 30 N 30 ° A small parcel of mass 3 kg is held in equilibrium on a rough plane by the action of a horizontal force of magnitude 30 N acting in a vertical plane through a line of greatest slope. The plane is inclined at an angle of 30 ° to the horizontal, as shown in Fig. 3. The parcel is modelled as a particle. The parcel is on the point of moving up the slope.",
     "subs": [
      {
@@ -31269,8 +31346,27 @@
      {
       "part": "c",
       "marks": 5,
-      "text": "Find the coefficient of friction between the parcel and the plane. 5 . Figure 4 A C D B 1 m 1 m 6 m A large log AB is 6 m long. It rests in a horizontal position on two smooth supports C and D , where AC = 1 m and BD = 1 m, as shown in Figure 4. David needs an estimate of the weight of the log, but the log is too heavy to lift off both supports. When David applies a force of magnitude 1500 N vertically upwards to the log at A , the log is about to tilt about D ."
-     },
+      "text": "Find the coefficient of friction between the parcel and the plane."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-M1-JUN01-04.png",
+    "size": [
+     819,
+     484
+    ]
+   },
+   {
+    "id": "L-M1-JUN01-05",
+    "q": 5,
+    "marks": 13,
+    "stem": "Figure 4 A C D B 1 m 1 m 6 m A large log AB is 6 m long. It rests in a horizontal position on two smooth supports C and D , where AC = 1 m and BD = 1 m, as shown in Figure 4. David needs an estimate of the weight of the log, but the log is too heavy to lift off both supports. When David applies a force of magnitude 1500 N vertically upwards to the log at A , the log is about to tilt about D .",
+    "subs": [
      {
       "part": "a",
       "marks": 1,
@@ -31294,8 +31390,27 @@
      {
       "part": "e",
       "marks": 1,
-      "text": "State how you have used the modeling assumption that the log is a rod. 6. A breakdown van of mass 2000 kg is towing a car of mass 1200 kg along a straight horizontal road. The two vehicles are joined by a tow bar which remains parallel to the road. The van and the car experience constant resistances to motion of magnitudes 800 N and 240 N respectively. There is a constant driving force acting on the van of 2320 N. Find"
-     },
+      "text": "State how you have used the modeling assumption that the log is a rod."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-M1-JUN01-05.png",
+    "size": [
+     819,
+     736
+    ]
+   },
+   {
+    "id": "L-M1-JUN01-06",
+    "q": 6,
+    "marks": 13,
+    "stem": "A breakdown van of mass 2000 kg is towing a car of mass 1200 kg along a straight horizontal road. The two vehicles are joined by a tow bar which remains parallel to the road. The van and the car experience constant resistances to motion of magnitudes 800 N and 240 N respectively. There is a constant driving force acting on the van of 2320 N. Find",
+    "subs": [
      {
       "part": "a",
       "marks": 3,
@@ -31309,8 +31424,27 @@
      {
       "part": "c",
       "marks": 6,
-      "text": "Find the magnitude of the acceleration of the van and the car as they move up the hill and state whether their speed increases or decreases. 7. [ In this question, the horizontal unit vectors i and j are directed due east and north respectively ] A mountain rescue post O receives a distress call via a mobile phone from a walker who has broken a leg and cannot move. The walker says he is by a pipeline and he can also see a radio mast which he believes to be south-west of him. The pipeline is known to run north-south for a long distance through the point with position vector 6 i km, relative to O . The radio mast is known to be at the point with position vector 2 j km, relative to O ."
-     },
+      "text": "Find the magnitude of the acceleration of the van and the car as they move up the hill and state whether their speed increases or decreases."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "L-M1-JUN01-06.png",
+    "size": [
+     819,
+     376
+    ]
+   },
+   {
+    "id": "L-M1-JUN01-07",
+    "q": 7,
+    "marks": 15,
+    "stem": "[ In this question, the horizontal unit vectors i and j are directed due east and north respectively ] A mountain rescue post O receives a distress call via a mobile phone from a walker who has broken a leg and cannot move. The walker says he is by a pipeline and he can also see a radio mast which he believes to be south-west of him. The pipeline is known to run north-south for a long distance through the point with position vector 6 i km, relative to O . The radio mast is known to be at the point with position vector 2 j km, relative to O .",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -31333,17 +31467,14 @@
      }
     ],
     "shared": false,
-    "page": 4,
+    "page": 7,
     "pages": [
-     4,
-     5,
-     6,
      7
     ],
-    "img": "L-M1-JUN01-04.png",
+    "img": "L-M1-JUN01-07.png",
     "size": [
      819,
-     2318
+     721
     ]
    }
   ]
@@ -31746,7 +31877,7 @@
    {
     "id": "L-M1-JUN02-04",
     "q": 4,
-    "marks": 54,
+    "marks": 12,
     "stem": "Figure 2 P N 30 ° A box of mass 6 kg lies on a rough plane inclined at an angle of 30 ° to the horizontal. The box is held in equilibrium by means of a horizontal force of magnitude P newtons, as shown in Fig. 2. The line of action of the force is in the same vertical plane as a line of greatest slope of the plane. The coefficient of friction between the box and the plane is 0.4. The box is modelled as a particle. Given that the box is in limiting equilibrium and on the point of moving up the plane, find,",
     "subs": [
      {
@@ -31762,8 +31893,32 @@
      {
       "part": "c",
       "marks": 5,
-      "text": "Show that the box will now start to move down the plane. 5 . A particle P of mass 2 kg moves in a plane under the action of a single constant force F newtons. At time t seconds, the velocity of P is v m s − 1 . When t = 0, v = ( − 5 i + 7 j ) and when t = 3, v = ( i − 2 j )."
-     },
+      "text": "Show that the box will now start to move down the plane."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-M1-JUN02-04.png",
+    "size": [
+     819,
+     560
+    ],
+    "ms_page": 2,
+    "ms_img": "L-M1-JUN02-04-ms.png",
+    "ms_size": [
+     701,
+     471
+    ]
+   },
+   {
+    "id": "L-M1-JUN02-05",
+    "q": 5,
+    "marks": 13,
+    "stem": "A particle P of mass 2 kg moves in a plane under the action of a single constant force F newtons. At time t seconds, the velocity of P is v m s − 1 . When t = 0, v = ( − 5 i + 7 j ) and when t = 3, v = ( i − 2 j ).",
+    "subs": [
      {
       "part": "a",
       "marks": 3,
@@ -31787,8 +31942,33 @@
      {
       "part": "e",
       "marks": 3,
-      "text": "Find the time at which P is moving parallel to the vector i + j . 6. A man travels in a lift to the top of a tall office block. The lift starts from rest on the ground floor and moves vertically. It comes to rest again at the top floor, having moved a vertical distance of 27 m. The lift initially accelerates with a constant acceleration of 2 m s − 1 until it reaches a speed of 3 m s − 1 . It then moves with a constant speed of 3 m s − 1 for T seconds. Finally it decelerates with a constant deceleration for 2.5 s before coming to rest at the top floor."
-     },
+      "text": "Find the time at which P is moving parallel to the vector i + j ."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-M1-JUN02-05.png",
+    "size": [
+     819,
+     354
+    ],
+    "ms_page": 2,
+    "ms_img": "L-M1-JUN02-05-ms.png",
+    "ms_size": [
+     701,
+     401
+    ]
+   },
+   {
+    "id": "L-M1-JUN02-06",
+    "q": 6,
+    "marks": 14,
+    "stem": "A man travels in a lift to the top of a tall office block. The lift starts from rest on the ground floor and moves vertically. It comes to rest again at the top floor, having moved a vertical distance of 27 m. The lift initially accelerates with a constant acceleration of 2 m s − 1 until it reaches a speed of 3 m s − 1 . It then moves with a constant speed of 3 m s − 1 for T seconds. Finally it decelerates with a constant deceleration for 2.5 s before coming to rest at the top floor.",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -31812,8 +31992,33 @@
      {
       "part": "e",
       "marks": 3,
-      "text": "the magnitude of the force exerted by the lift on the man during the last 2.5 s of the motion. 7. Figure 3 A (2 m ) B ( m ) 30 ° Particles A and B , of mass 2 m and m respectively, are attached to the ends of a light inextensible string. The string passes over a small smooth pulley fixed at the edge of a rough horizontal table. Particle A is held on the table, while B rests on a smooth plane inclined at 30 ° to the horizontal, as shown in Fig. 3. The string is in the same vertical plane as a line of greatest slope of the inclined plane. The coefficient of friction between A and the table is µ . The particle A is released from rest and begins to move. By writing down an equation of motion for each particle,"
-     },
+      "text": "the magnitude of the force exerted by the lift on the man during the last 2.5 s of the motion."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-M1-JUN02-06.png",
+    "size": [
+     819,
+     518
+    ],
+    "ms_page": 3,
+    "ms_img": "L-M1-JUN02-06-ms.png",
+    "ms_size": [
+     701,
+     596
+    ]
+   },
+   {
+    "id": "L-M1-JUN02-07",
+    "q": 7,
+    "marks": 15,
+    "stem": "Figure 3 A (2 m ) B ( m ) 30 ° Particles A and B , of mass 2 m and m respectively, are attached to the ends of a light inextensible string. The string passes over a small smooth pulley fixed at the edge of a rough horizontal table. Particle A is held on the table, while B rests on a smooth plane inclined at 30 ° to the horizontal, as shown in Fig. 3. The string is in the same vertical plane as a line of greatest slope of the inclined plane. The coefficient of friction between A and the table is µ . The particle A is released from rest and begins to move. By writing down an equation of motion for each particle,",
+    "subs": [
      {
       "part": "a",
       "marks": 7,
@@ -31831,22 +32036,20 @@
      }
     ],
     "shared": false,
-    "page": 4,
+    "page": 6,
     "pages": [
-     4,
-     5,
      6
     ],
-    "img": "L-M1-JUN02-04.png",
+    "img": "L-M1-JUN02-07.png",
     "size": [
      819,
-     2211
+     777
     ],
-    "ms_page": 2,
-    "ms_img": "L-M1-JUN02-04-ms.png",
+    "ms_page": 4,
+    "ms_img": "L-M1-JUN02-07-ms.png",
     "ms_size": [
      701,
-     871
+     698
     ]
    }
   ]
@@ -32599,8 +32802,37 @@
    {
     "id": "L-M1-JUN03-04",
     "q": 4,
-    "marks": 54,
-    "stem": "Figure 2 20 N α A parcel of mass 5 kg lies on a rough plane inclined at an angle α to the horizontal, where 3 .The parcel is held in equilibrium by the action of a horizontal force of magnitude tan α = 4 20 N, as shown in Fig. 2. The force acts in a vertical plane through a line of greatest slope of the plane. The parcel is on the point of sliding down the plane. Find the coefficient of friction between the parcel and the plane. 5 . A particle P moves with constant acceleration (2 i – 3 j ) m s − 2 . At time t seconds, its velocity is v m s − 1 . When t = 0, v = − 2 i + 7 j .",
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Figure 2 20 N α A parcel of mass 5 kg lies on a rough plane inclined at an angle α to the horizontal, where 3 .The parcel is held in equilibrium by the action of a horizontal force of magnitude tan α = 4 20 N, as shown in Fig. 2. The force acts in a vertical plane through a line of greatest slope of the plane. The parcel is on the point of sliding down the plane. Find the coefficient of friction between the parcel and the plane."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-M1-JUN03-04.png",
+    "size": [
+     794,
+     346
+    ],
+    "ms_page": 1,
+    "ms_img": "L-M1-JUN03-04-ms.png",
+    "ms_size": [
+     701,
+     250
+    ]
+   },
+   {
+    "id": "L-M1-JUN03-05",
+    "q": 5,
+    "marks": 10,
+    "stem": "A particle P moves with constant acceleration (2 i – 3 j ) m s − 2 . At time t seconds, its velocity is v m s − 1 . When t = 0, v = − 2 i + 7 j .",
     "subs": [
      {
       "part": "a",
@@ -32615,8 +32847,33 @@
      {
       "part": "c",
       "marks": 3,
-      "text": "Find the angle between the vector j and the direction of motion of P when t = 3. 6. A particle P of mass 3 kg is projected up a line of greatest slope of a rough plane inclined at an angle of 30 ° to the horizontal. The coefficient of friction between P and the plane is 0.4. The initial speed of P is 6 m s − 1 . Find"
-     },
+      "text": "Find the angle between the vector j and the direction of motion of P when t = 3."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-M1-JUN03-05.png",
+    "size": [
+     794,
+     249
+    ],
+    "ms_page": 2,
+    "ms_img": "L-M1-JUN03-05-ms.png",
+    "ms_size": [
+     701,
+     281
+    ]
+   },
+   {
+    "id": "L-M1-JUN03-06",
+    "q": 6,
+    "marks": 11,
+    "stem": "A particle P of mass 3 kg is projected up a line of greatest slope of a rough plane inclined at an angle of 30 ° to the horizontal. The coefficient of friction between P and the plane is 0.4. The initial speed of P is 6 m s − 1 . Find",
+    "subs": [
      {
       "part": "a",
       "marks": 4,
@@ -32625,8 +32882,32 @@
      {
       "part": "b",
       "marks": 7,
-      "text": "the distance moved by P up the plane before P comes to instantaneous rest. 7. Two trains A and B run on parallel straight tracks. Initially both are at rest in a station and level with each other. At time t = 0, A starts to move. It moves with constant acceleration for 12 s up to a speed of 30 m s − 1 , and then moves at a constant speed of 30 m s − 1 . Train B starts to move in the same direction as A when t = 40, where t is measured in seconds. It accelerates with the same initial acceleration as A , up to a speed of 60 m s − 1 . It then moves at a constant speed of 60 m s − 1 . Train B overtakes A after both trains have reached their maximum speed. Train B overtakes A when t = T ."
-     },
+      "text": "the distance moved by P up the plane before P comes to instantaneous rest."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-M1-JUN03-06.png",
+    "size": [
+     794,
+     197
+    ],
+    "ms_page": 2,
+    "ms_img": "L-M1-JUN03-06-ms.png",
+    "ms_size": [
+     701,
+     225
+    ]
+   },
+   {
+    "id": "L-M1-JUN03-07",
+    "q": 7,
+    "marks": 12,
+    "stem": "Two trains A and B run on parallel straight tracks. Initially both are at rest in a station and level with each other. At time t = 0, A starts to move. It moves with constant acceleration for 12 s up to a speed of 30 m s − 1 , and then moves at a constant speed of 30 m s − 1 . Train B starts to move in the same direction as A when t = 40, where t is measured in seconds. It accelerates with the same initial acceleration as A , up to a speed of 60 m s − 1 . It then moves at a constant speed of 60 m s − 1 . Train B overtakes A after both trains have reached their maximum speed. Train B overtakes A when t = T .",
+    "subs": [
      {
       "part": "a",
       "marks": 3,
@@ -32635,8 +32916,32 @@
      {
       "part": "b",
       "marks": 9,
-      "text": "Find the value of T . 8. A car which has run out of petrol is being towed by a breakdown truck along a straight horizontal road. The truck has mass 1200 kg and the car has mass 800 kg. The truck is connected to the car by a horizontal rope which is modelled as light and inextensible. The truck’s engine provides a constant driving force of 2400 N. The resistances to motion of the truck and the car are modelled as constant and of magnitude 600 N and 400 N respectively. Find"
-     },
+      "text": "Find the value of T ."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-M1-JUN03-07.png",
+    "size": [
+     794,
+     276
+    ],
+    "ms_page": 2,
+    "ms_img": "L-M1-JUN03-07-ms.png",
+    "ms_size": [
+     701,
+     407
+    ]
+   },
+   {
+    "id": "L-M1-JUN03-08",
+    "q": 8,
+    "marks": 13,
+    "stem": "A car which has run out of petrol is being towed by a breakdown truck along a straight horizontal road. The truck has mass 1200 kg and the car has mass 800 kg. The truck is connected to the car by a horizontal rope which is modelled as light and inextensible. The truck’s engine provides a constant driving force of 2400 N. The resistances to motion of the truck and the car are modelled as constant and of magnitude 600 N and 400 N respectively. Find",
+    "subs": [
      {
       "part": "a",
       "marks": 3,
@@ -32654,21 +32959,20 @@
      }
     ],
     "shared": false,
-    "page": 3,
+    "page": 4,
     "pages": [
-     3,
      4
     ],
-    "img": "L-M1-JUN03-04.png",
+    "img": "L-M1-JUN03-08.png",
     "size": [
      794,
-     1531
+     456
     ],
-    "ms_page": 1,
-    "ms_img": "L-M1-JUN03-04-ms.png",
+    "ms_page": 3,
+    "ms_img": "L-M1-JUN03-08-ms.png",
     "ms_size": [
      701,
-     250
+     441
     ]
    }
   ]
@@ -32787,7 +33091,7 @@
    {
     "id": "L-M1-NOV03-04",
     "q": 4,
-    "marks": 52,
+    "marks": 12,
     "stem": "A car starts from rest at a point S on a straight racetrack. The car moves with constant acceleration for 20 s, reaching a speed of 25 m s –1 . The car then travels at a constant speed of 25 m s –1 for 120 s. Finally it moves with constant deceleration, coming to rest at a point F .",
     "subs": [
      {
@@ -32808,8 +33112,32 @@
      {
       "part": "d",
       "marks": 2,
-      "text": "the speed of the motorcycle at P . 5 . A particle P of mass 3 kg is moving under the action of a constant force F newtons. At t = 0, P has velocity (3 i – 5 j ) m s –1 . At t = 4 s, the velocity of P is (–5 i + 11 j ) m s –1 . Find"
-     },
+      "text": "the speed of the motorcycle at P ."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-M1-NOV03-04.png",
+    "size": [
+     794,
+     457
+    ],
+    "ms_page": 3,
+    "ms_img": "L-M1-NOV03-04-ms.png",
+    "ms_size": [
+     689,
+     733
+    ]
+   },
+   {
+    "id": "L-M1-NOV03-05",
+    "q": 5,
+    "marks": 12,
+    "stem": "A particle P of mass 3 kg is moving under the action of a constant force F newtons. At t = 0, P has velocity (3 i – 5 j ) m s –1 . At t = 4 s, the velocity of P is (–5 i + 11 j ) m s –1 . Find",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -32823,8 +33151,33 @@
      {
       "part": "c",
       "marks": 6,
-      "text": "Calculate the distance of B from O . 6. Figure 2 1.5 m 1 m A B C D 5 m A non-uniform rod AB has length 5 m and weight 200 N. The rod rests horizontally in equilibrium on two smooth supports C and D , where AC = 1.5 m and DB = 1 m, as shown in Fig. 2. The centre of mass of AB is x metres from A . A particle of weight W newtons is placed on the rod at A . The rod remains in equilibrium and the magnitude of the reaction of C on the rod is 160 N."
-     },
+      "text": "Calculate the distance of B from O ."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-M1-NOV03-05.png",
+    "size": [
+     794,
+     339
+    ],
+    "ms_page": 3,
+    "ms_img": "L-M1-NOV03-05-ms.png",
+    "ms_size": [
+     689,
+     280
+    ]
+   },
+   {
+    "id": "L-M1-NOV03-06",
+    "q": 6,
+    "marks": 12,
+    "stem": "Figure 2 1.5 m 1 m A B C D 5 m A non-uniform rod AB has length 5 m and weight 200 N. The rod rests horizontally in equilibrium on two smooth supports C and D , where AC = 1.5 m and DB = 1 m, as shown in Fig. 2. The centre of mass of AB is x metres from A . A particle of weight W newtons is placed on the rod at A . The rod remains in equilibrium and the magnitude of the reaction of C on the rod is 160 N.",
+    "subs": [
      {
       "part": "a",
       "marks": 5,
@@ -32838,8 +33191,33 @@
      {
       "part": "c",
       "marks": 4,
-      "text": "Calculate the value of x and the value of W . 7. Figure 3 P 1.4 m B (0.4 kg) A ( m kg) 1 m 30 ° Figure 3 shows two particles A and B , of mass m kg and 0.4 kg respectively, connected by a light inextensible string. Initially A is held at rest on a fixed smooth plane inclined at 30 ° to the horizontal. The string passes over a small light smooth pulley P fixed at the top of the plane. The section of the string from A to P is parallel to a line of greatest slope of the plane. The particle B hangs freely below P . The system is released from rest with the string taut and 1 g . B descends with acceleration 5"
-     },
+      "text": "Calculate the value of x and the value of W ."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-M1-NOV03-06.png",
+    "size": [
+     794,
+     558
+    ],
+    "ms_page": 5,
+    "ms_img": "L-M1-NOV03-06-ms.png",
+    "ms_size": [
+     689,
+     328
+    ]
+   },
+   {
+    "id": "L-M1-NOV03-07",
+    "q": 7,
+    "marks": 16,
+    "stem": "Figure 3 P 1.4 m B (0.4 kg) A ( m kg) 1 m 30 ° Figure 3 shows two particles A and B , of mass m kg and 0.4 kg respectively, connected by a light inextensible string. Initially A is held at rest on a fixed smooth plane inclined at 30 ° to the horizontal. The string passes over a small light smooth pulley P fixed at the top of the plane. The section of the string from A to P is parallel to a line of greatest slope of the plane. The particle B hangs freely below P . The system is released from rest with the string taut and 1 g . B descends with acceleration 5",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -32872,22 +33250,20 @@
      }
     ],
     "shared": false,
-    "page": 3,
+    "page": 5,
     "pages": [
-     3,
-     4,
      5
     ],
-    "img": "L-M1-NOV03-04.png",
+    "img": "L-M1-NOV03-07.png",
     "size": [
      794,
-     2312
+     954
     ],
-    "ms_page": 3,
-    "ms_img": "L-M1-NOV03-04-ms.png",
+    "ms_page": 5,
+    "ms_img": "L-M1-NOV03-07-ms.png",
     "ms_size": [
      689,
-     902
+     560
     ]
    }
   ]
@@ -33293,7 +33669,7 @@
    {
     "id": "L-M1-JUN04-04",
     "q": 4,
-    "marks": 53,
+    "marks": 11,
     "stem": "Figure 2 A B D E C 1 m 2 m 6m A plank AE , of length 6 m and mass 10 kg, rests in a horizontal position on supports at B and D , where AB = 1 m and DE = 2 m. A child of mass 20 kg stands at C , the mid-point of BD , as shown in Fig. 2. The child is modelled as a particle and the plank as a uniform rod. The child and the plank are in equilibrium. Calculate",
     "subs": [
      {
@@ -33309,8 +33685,33 @@
      {
       "part": "c",
       "marks": 4,
-      "text": "Calculate the distance DF . 5 . Figure 3 B 50 m 15 ° Figure 3 shows a boat B of mass 400 kg held at rest on a slipway by a rope. The boat is modelled as a particle and the slipway as a rough plane inclined at 15 ° to the horizontal. The coefficient of friction between B and the slipway is 0.2. The rope is modelled as a light, inextensible string, parallel to a line of greatest slope of the plane. The boat is in equilibrium and on the point of sliding down the slipway."
-     },
+      "text": "Calculate the distance DF ."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-M1-JUN04-04.png",
+    "size": [
+     819,
+     573
+    ],
+    "ms_page": 4,
+    "ms_img": "L-M1-JUN04-04-ms.png",
+    "ms_size": [
+     724,
+     669
+    ]
+   },
+   {
+    "id": "L-M1-JUN04-05",
+    "q": 5,
+    "marks": 12,
+    "stem": "Figure 3 B 50 m 15 ° Figure 3 shows a boat B of mass 400 kg held at rest on a slipway by a rope. The boat is modelled as a particle and the slipway as a rough plane inclined at 15 ° to the horizontal. The coefficient of friction between B and the slipway is 0.2. The rope is modelled as a light, inextensible string, parallel to a line of greatest slope of the plane. The boat is in equilibrium and on the point of sliding down the slipway.",
+    "subs": [
      {
       "part": "a",
       "marks": 6,
@@ -33319,8 +33720,32 @@
      {
       "part": "b",
       "marks": 6,
-      "text": "Calculate the time taken for the boat to slide to the bottom of the slipway. 6. A small boat S , drifting in the sea, is modelled as a particle moving in a straight line at constant speed. When first sighted at 0900, S is at a point with position vector (4 i – 6 j ) km relative to a fixed origin O , where i and j are unit vectors due east and due north respectively. At 0945, S is at the point with position vector (7 i – 7.5 j ) km. At time t hours after 0900, S is at the point with position vector s km."
-     },
+      "text": "Calculate the time taken for the boat to slide to the bottom of the slipway."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-M1-JUN04-05.png",
+    "size": [
+     819,
+     545
+    ],
+    "ms_page": 5,
+    "ms_img": "L-M1-JUN04-05-ms.png",
+    "ms_size": [
+     727,
+     542
+    ]
+   },
+   {
+    "id": "L-M1-JUN04-06",
+    "q": 6,
+    "marks": 13,
+    "stem": "A small boat S , drifting in the sea, is modelled as a particle moving in a straight line at constant speed. When first sighted at 0900, S is at a point with position vector (4 i – 6 j ) km relative to a fixed origin O , where i and j are unit vectors due east and due north respectively. At 0945, S is at the point with position vector (7 i – 7.5 j ) km. At time t hours after 0900, S is at the point with position vector s km.",
+    "subs": [
      {
       "part": "a",
       "marks": 4,
@@ -33334,8 +33759,33 @@
      {
       "part": "c",
       "marks": 6,
-      "text": "calculate the value of p and the value of q . 7. Figure 4 P (4 kg) Q (6 kg) 40 N Two particles P and Q , of mass 4 kg and 6 kg respectively, are joined by a light inextensible string. Initially the particles are at rest on a rough horizontal plane with the string taut. The 2 . A constant force of magnitude coefficient of friction between each particle and the plane is 7 40 N is then applied to Q in the direction PQ , as shown in Fig. 4."
-     },
+      "text": "calculate the value of p and the value of q ."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-M1-JUN04-06.png",
+    "size": [
+     819,
+     382
+    ],
+    "ms_page": 6,
+    "ms_img": "L-M1-JUN04-06-ms.png",
+    "ms_size": [
+     724,
+     604
+    ]
+   },
+   {
+    "id": "L-M1-JUN04-07",
+    "q": 7,
+    "marks": 17,
+    "stem": "Figure 4 P (4 kg) Q (6 kg) 40 N Two particles P and Q , of mass 4 kg and 6 kg respectively, are joined by a light inextensible string. Initially the particles are at rest on a rough horizontal plane with the string taut. The 2 . A constant force of magnitude coefficient of friction between each particle and the plane is 7 40 N is then applied to Q in the direction PQ , as shown in Fig. 4.",
+    "subs": [
      {
       "part": "a",
       "marks": 4,
@@ -33363,22 +33813,20 @@
      }
     ],
     "shared": false,
-    "page": 3,
+    "page": 5,
     "pages": [
-     3,
-     4,
      5
     ],
-    "img": "L-M1-JUN04-04.png",
+    "img": "L-M1-JUN04-07.png",
     "size": [
      819,
-     2142
+     628
     ],
-    "ms_page": 4,
-    "ms_img": "L-M1-JUN04-04-ms.png",
+    "ms_page": 7,
+    "ms_img": "L-M1-JUN04-07-ms.png",
     "ms_size": [
      724,
-     669
+     709
     ]
    }
   ]
@@ -40410,7 +40858,7 @@
    {
     "id": "L-M2-JUN01-04",
     "q": 4,
-    "marks": 52,
+    "marks": 10,
     "stem": "The unit vectors i and j lie in a vertical plane, i being horizontal and j vertical. A ball of mass 0.1 kg is hit by a bat which gives it an impulse of (3.5 i + 3 j ) Ns. The velocity of the ball immediately after being hit is (10 i + 25 j ) m s − 1 .",
     "subs": [
      {
@@ -40426,8 +40874,26 @@
      {
       "part": "c",
       "marks": 4,
-      "text": "Find the distance from the point where the ball is hit to the point where it is caught. 5 . A child is playing with a small model of a fire-engine of mass 0.5 kg and a straight, rigid plank. The plank is inclined at an angle α to the horizontal. The fire-engine is projected up the plank along a line of greatest slope. The non-gravitational resistance to the motion of the fire-engine is constant and has magnitude R newtons. When α = 20 ° the fire-engine is projected with an initial speed of 5 m s − 1 and first comes to rest after travelling 2 m."
-     },
+      "text": "Find the distance from the point where the ball is hit to the point where it is caught."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-M2-JUN01-04.png",
+    "size": [
+     819,
+     368
+    ]
+   },
+   {
+    "id": "L-M2-JUN01-05",
+    "q": 5,
+    "marks": 10,
+    "stem": "A child is playing with a small model of a fire-engine of mass 0.5 kg and a straight, rigid plank. The plank is inclined at an angle α to the horizontal. The fire-engine is projected up the plank along a line of greatest slope. The non-gravitational resistance to the motion of the fire-engine is constant and has magnitude R newtons. When α = 20 ° the fire-engine is projected with an initial speed of 5 m s − 1 and first comes to rest after travelling 2 m.",
+    "subs": [
      {
       "part": "a",
       "marks": 7,
@@ -40436,8 +40902,27 @@
      {
       "part": "b",
       "marks": 3,
-      "text": "Find how far the fire-engine travels before first coming to rest. N6993 6. A particle A of mass 2 m is moving with speed 2 u on a smooth horizontal table. The particle collides directly with a particle B of mass 4 m moving with speed u in the same direction as A . The coefficient of restitution between A and B is 2 1 ."
-     },
+      "text": "Find how far the fire-engine travels before first coming to rest. N6993"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-M2-JUN01-05.png",
+    "size": [
+     819,
+     351
+    ]
+   },
+   {
+    "id": "L-M2-JUN01-06",
+    "q": 6,
+    "marks": 16,
+    "stem": "A particle A of mass 2 m is moving with speed 2 u on a smooth horizontal table. The particle collides directly with a particle B of mass 4 m moving with speed u in the same direction as A . The coefficient of restitution between A and B is 2 1 .",
+    "subs": [
      {
       "part": "a",
       "marks": 6,
@@ -40451,8 +40936,27 @@
      {
       "part": "c",
       "marks": 8,
-      "text": "find the range of possible values for e . N6891 7. Figure 2 23.75 m s − 1 B α 2.4 m A C At time t = 0 a small package is projected from a point B which is 2.4 m above a point A on horizontal ground. The package is projected with speed 23.75 m s − 1 at an angle α to the horizontal, where tan α = 3 4 . The package strikes the ground at the point C , as shown in Fig. 2. The package is modelled as a particle moving freely under gravity."
-     },
+      "text": "find the range of possible values for e . N6891"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-M2-JUN01-06.png",
+    "size": [
+     819,
+     350
+    ]
+   },
+   {
+    "id": "L-M2-JUN01-07",
+    "q": 7,
+    "marks": 16,
+    "stem": "Figure 2 23.75 m s − 1 B α 2.4 m A C At time t = 0 a small package is projected from a point B which is 2.4 m above a point A on horizontal ground. The package is projected with speed 23.75 m s − 1 at an angle α to the horizontal, where tan α = 3 4 . The package strikes the ground at the point C , as shown in Fig. 2. The package is modelled as a particle moving freely under gravity.",
+    "subs": [
      {
       "part": "a",
       "marks": 5,
@@ -40475,16 +40979,14 @@
      }
     ],
     "shared": false,
-    "page": 3,
+    "page": 5,
     "pages": [
-     3,
-     4,
      5
     ],
-    "img": "L-M2-JUN01-04.png",
+    "img": "L-M2-JUN01-07.png",
     "size": [
      819,
-     1893
+     814
     ]
    }
   ]
@@ -40585,7 +41087,7 @@
    {
     "id": "L-M2-JAN02-04",
     "q": 4,
-    "marks": 52,
+    "marks": 11,
     "stem": "Figure 1 A W Z 2 a 12 a N • • O C X Y B 8 a Figure 1 shows a template made by removing a square WXYZ from a uniform triangular lamina ABC . The lamina is isosceles with CA = CB and AB = 12 a . The mid-point of AB is N and NC = 8 a . The centre O of the square lies on NC and ON = 2 a . The sides WX and ZY are parallel to AB and WZ = 2 a . The centre of mass of the template is at G .",
     "subs": [
      {
@@ -40596,8 +41098,27 @@
      {
       "part": "b",
       "marks": 4,
-      "text": "calculate the value of k . N6993 5 . Figure 2 D C θ A • B x 2 a Figure 2 shows a horizontal uniform pole AB , of weight W and length 2 a . The end A of the pole rests against a rough vertical wall. One end of a light inextensible string BD is attached to the pole at B and the other end is attached to the wall at D . A particle of weight 2 W is attached to the pole at C , where BC = x . The pole is in equilibrium in a vertical plane perpendicular to the wall. The string BD is inclined at an angle θ to the horizontal, where sin θ = 5 3 . The pole is modelled as a uniform rod. ( a − x )"
-     },
+      "text": "calculate the value of k . N6993"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-M2-JAN02-04.png",
+    "size": [
+     819,
+     848
+    ]
+   },
+   {
+    "id": "L-M2-JAN02-05",
+    "q": 5,
+    "marks": 12,
+    "stem": "Figure 2 D C θ A • B x 2 a Figure 2 shows a horizontal uniform pole AB , of weight W and length 2 a . The end A of the pole rests against a rough vertical wall. One end of a light inextensible string BD is attached to the pole at B and the other end is attached to the wall at D . A particle of weight 2 W is attached to the pole at C , where BC = x . The pole is in equilibrium in a vertical plane perpendicular to the wall. The string BD is inclined at an angle θ to the horizontal, where sin θ = 5 3 . The pole is modelled as a uniform rod. ( a − x )",
+    "subs": [
      {
       "part": "a",
       "marks": 5,
@@ -40611,8 +41132,27 @@
      {
       "part": "c",
       "marks": 4,
-      "text": "the horizontal component, in terms of W , of the force exerted by the wall on the pole. N6891 6. A smooth sphere P of mass m is moving in a straight line with speed u on a smooth horizontal table. Another smooth sphere Q of mass 2 m is at rest on the table. The sphere P collides directly with Q . After the collision the direction of motion of P is unchanged. The spheres have the same radii and the coefficient of restitution between P and Q is e . By modelling the spheres as particles, 1 (1 + e ) u ,"
-     },
+      "text": "the horizontal component, in terms of W , of the force exerted by the wall on the pole. N6891"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-M2-JAN02-05.png",
+    "size": [
+     819,
+     856
+    ]
+   },
+   {
+    "id": "L-M2-JAN02-06",
+    "q": 6,
+    "marks": 14,
+    "stem": "A smooth sphere P of mass m is moving in a straight line with speed u on a smooth horizontal table. Another smooth sphere Q of mass 2 m is at rest on the table. The sphere P collides directly with Q . After the collision the direction of motion of P is unchanged. The spheres have the same radii and the coefficient of restitution between P and Q is e . By modelling the spheres as particles, 1 (1 + e ) u ,",
+    "subs": [
      {
       "part": "a",
       "marks": 5,
@@ -40631,8 +41171,27 @@
      {
       "part": "d",
       "marks": 1,
-      "text": "Give one possible form of energy into which the lost kinetic energy has been transformed. N6993 7. Figure 3 B P 80 m s − 1 Q 60 ° A 20 m O C A rocket R of mass 100 kg is projected from a point A with speed 80 m s − 1 at an angle of elevation of 60 ° , as shown in Fig. 3. The point A is 20 m vertically above a point O which is on horizontal ground. The rocket R moves freely under gravity. At B the velocity of R is horizontal. By modelling R as a particle, find"
-     },
+      "text": "Give one possible form of energy into which the lost kinetic energy has been transformed. N6993"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-M2-JAN02-06.png",
+    "size": [
+     819,
+     468
+    ]
+   },
+   {
+    "id": "L-M2-JAN02-07",
+    "q": 7,
+    "marks": 15,
+    "stem": "Figure 3 B P 80 m s − 1 Q 60 ° A 20 m O C A rocket R of mass 100 kg is projected from a point A with speed 80 m s − 1 at an angle of elevation of 60 ° , as shown in Fig. 3. The point A is 20 m vertically above a point O which is on horizontal ground. The rocket R moves freely under gravity. At B the velocity of R is horizontal. By modelling R as a particle, find",
+    "subs": [
      {
       "part": "a",
       "marks": 4,
@@ -40655,17 +41214,14 @@
      }
     ],
     "shared": false,
-    "page": 3,
+    "page": 6,
     "pages": [
-     3,
-     4,
-     5,
      6
     ],
-    "img": "L-M2-JAN02-04.png",
+    "img": "L-M2-JAN02-07.png",
     "size": [
      819,
-     3088
+     907
     ]
    }
   ]
@@ -40785,7 +41341,7 @@
    {
     "id": "L-M2-JUN02-04",
     "q": 4,
-    "marks": 50,
+    "marks": 11,
     "stem": "Figure 2 A B : 10 cm L D 10 cm C A uniform lamina L is formed by taking a uniform square sheet of material ABCD , of side 10 cm, and removing the semi-circle with diameter AB from the square, as shown in Fig. 2.",
     "subs": [
      {
@@ -40796,8 +41352,33 @@
      {
       "part": "b",
       "marks": 4,
-      "text": "Find, in degrees to one decimal place, the angle between CD and the vertical. N10597 5 . A particle is projected from a point with speed u at an angle of elevation α above the horizontal and moves freely under gravity. When it has moved a horizontal distance x , its height above the point of projection is y ."
-     },
+      "text": "Find, in degrees to one decimal place, the angle between CD and the vertical. N10597"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-M2-JUN02-04.png",
+    "size": [
+     819,
+     728
+    ],
+    "ms_page": 2,
+    "ms_img": "L-M2-JUN02-04-ms.png",
+    "ms_size": [
+     701,
+     470
+    ]
+   },
+   {
+    "id": "L-M2-JUN02-05",
+    "q": 5,
+    "marks": 12,
+    "stem": "A particle is projected from a point with speed u at an angle of elevation α above the horizontal and moves freely under gravity. When it has moved a horizontal distance x , its height above the point of projection is y .",
+    "subs": [
      {
       "part": "a",
       "marks": 5,
@@ -40811,8 +41392,32 @@
      {
       "part": "c",
       "marks": 2,
-      "text": "find, to 2 significant figures, the time taken by the shot in moving from A to reach the ground. 6. A small smooth ball A of mass m is moving on a horizontal table with speed u when it collides directly with another small smooth ball B of mass 3 m which is at rest on the table. The balls have the same radius and the coefficient of restitution between the balls is e. The direction of motion of A is reversed as a result of the collision."
-     },
+      "text": "find, to 2 significant figures, the time taken by the shot in moving from A to reach the ground."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-M2-JUN02-05.png",
+    "size": [
+     819,
+     443
+    ],
+    "ms_page": 2,
+    "ms_img": "L-M2-JUN02-05-ms.png",
+    "ms_size": [
+     701,
+     449
+    ]
+   },
+   {
+    "id": "L-M2-JUN02-06",
+    "q": 6,
+    "marks": 13,
+    "stem": "A small smooth ball A of mass m is moving on a horizontal table with speed u when it collides directly with another small smooth ball B of mass 3 m which is at rest on the table. The balls have the same radius and the coefficient of restitution between the balls is e. The direction of motion of A is reversed as a result of the collision.",
+    "subs": [
      {
       "part": "a",
       "marks": 7,
@@ -40821,8 +41426,33 @@
      {
       "part": "b",
       "marks": 6,
-      "text": "find the range of values of e for which the motion described is possible. N10597 7. Figure 3 B β A α A straight log AB has weight W and length 2 a . A cable is attached to one end B of the log. The cable lifts the end B off the ground. The end A remains in contact with the ground, which is rough and horizontal. The log is in limiting equilibrium. The log makes an angle α to the horizontal, where tan α = 12 5 . The cable makes an angle β to the horizontal, as shown in Fig. 3. The coefficient of friction between the log and the ground is 0.6. The log is modelled as a uniform rod and the cable as light. 2 W."
-     },
+      "text": "find the range of values of e for which the motion described is possible. N10597"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-M2-JUN02-06.png",
+    "size": [
+     819,
+     410
+    ],
+    "ms_page": 3,
+    "ms_img": "L-M2-JUN02-06-ms.png",
+    "ms_size": [
+     701,
+     454
+    ]
+   },
+   {
+    "id": "L-M2-JUN02-07",
+    "q": 7,
+    "marks": 14,
+    "stem": "Figure 3 B β A α A straight log AB has weight W and length 2 a . A cable is attached to one end B of the log. The cable lifts the end B off the ground. The end A remains in contact with the ground, which is rough and horizontal. The log is in limiting equilibrium. The log makes an angle α to the horizontal, where tan α = 12 5 . The cable makes an angle β to the horizontal, as shown in Fig. 3. The coefficient of friction between the log and the ground is 0.6. The log is modelled as a uniform rod and the cable as light. 2 W.",
+    "subs": [
      {
       "part": "a",
       "marks": 6,
@@ -40840,22 +41470,20 @@
      }
     ],
     "shared": false,
-    "page": 4,
+    "page": 6,
     "pages": [
-     4,
-     5,
      6
     ],
-    "img": "L-M2-JUN02-04.png",
+    "img": "L-M2-JUN02-07.png",
     "size": [
      819,
-     2206
+     618
     ],
-    "ms_page": 2,
-    "ms_img": "L-M2-JUN02-04-ms.png",
+    "ms_page": 3,
+    "ms_img": "L-M2-JUN02-07-ms.png",
     "ms_size": [
      701,
-     918
+     480
     ]
    }
   ]
@@ -40975,7 +41603,7 @@
    {
     "id": "L-M2-JAN03-04",
     "q": 4,
-    "marks": 51,
+    "marks": 9,
     "stem": "Figure 2 A 8 a B 6 a G X C • • 4 a E D Figure 2 shows a uniform lamina ABCDE such that ABDE is a rectangle, BC = CD , AB = 8 a and AE = 6 a . The point X is the mid-point of BD and XC = 4 a . The centre of mass of the lamina is at G .",
     "subs": [
      {
@@ -40986,8 +41614,32 @@
      {
       "part": "b",
       "marks": 3,
-      "text": "Find the value of λ . 5 . A particle P moves on the x -axis. The acceleration of P at time t seconds is (4 t – 8) m s − 2 , measured in the direction of x increasing. The velocity of P at time t seconds is v m s − 1 . Given that v = 6 when t = 0, find"
-     },
+      "text": "Find the value of λ ."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-M2-JAN03-04.png",
+    "size": [
+     819,
+     585
+    ],
+    "ms_page": 2,
+    "ms_img": "L-M2-JAN03-04-ms.png",
+    "ms_size": [
+     717,
+     351
+    ]
+   },
+   {
+    "id": "L-M2-JAN03-05",
+    "q": 5,
+    "marks": 11,
+    "stem": "A particle P moves on the x -axis. The acceleration of P at time t seconds is (4 t – 8) m s − 2 , measured in the direction of x increasing. The velocity of P at time t seconds is v m s − 1 . Given that v = 6 when t = 0, find",
+    "subs": [
      {
       "part": "a",
       "marks": 4,
@@ -40996,8 +41648,33 @@
      {
       "part": "b",
       "marks": 7,
-      "text": "the distance between the two points where P is instantaneously at rest. N6891 6. A smooth sphere P of mass 2 m is moving in a straight line with speed u on a smooth horizontal table. Another smooth sphere Q of mass m is at rest on the table. The sphere P collides directly 1 . The spheres are modelled as with Q . The coefficient of restitution between P and Q is 3 particles. 5 u and 8 u"
-     },
+      "text": "the distance between the two points where P is instantaneously at rest. N6891"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-M2-JAN03-05.png",
+    "size": [
+     819,
+     251
+    ],
+    "ms_page": 3,
+    "ms_img": "L-M2-JAN03-05-ms.png",
+    "ms_size": [
+     717,
+     296
+    ]
+   },
+   {
+    "id": "L-M2-JAN03-06",
+    "q": 6,
+    "marks": 15,
+    "stem": "A smooth sphere P of mass 2 m is moving in a straight line with speed u on a smooth horizontal table. Another smooth sphere Q of mass m is at rest on the table. The sphere P collides directly 1 . The spheres are modelled as with Q . The coefficient of restitution between P and Q is 3 particles. 5 u and 8 u",
+    "subs": [
      {
       "part": "a",
       "marks": 7,
@@ -41011,8 +41688,33 @@
      {
       "part": "c",
       "marks": 1,
-      "text": "Explain why there must be a third collision between P and Q . N10605A 7. Figure 3 (15 i + 16 j ) m s − 1 O ( − 20 i + 40 j ) m s − 1 1.2 m A A ball B of mass 0.4 kg is struck by a bat at a point O which is 1.2 m above horizontal ground. The unit vectors i and j are respectively horizontal and vertical. Immediately before being struck, B has velocity ( − 20 i + 4 j ) m s − 1 . Immediately after being struck it has velocity (15 i + 16 j ) m s − 1 . After B has been struck, it moves freely under gravity and strikes the ground at the point A , as shown in Fig. 3. The ball is modelled as a particle."
-     },
+      "text": "Explain why there must be a third collision between P and Q . N10605A"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-M2-JAN03-06.png",
+    "size": [
+     819,
+     488
+    ],
+    "ms_page": 3,
+    "ms_img": "L-M2-JAN03-06-ms.png",
+    "ms_size": [
+     717,
+     436
+    ]
+   },
+   {
+    "id": "L-M2-JAN03-07",
+    "q": 7,
+    "marks": 16,
+    "stem": "Figure 3 (15 i + 16 j ) m s − 1 O ( − 20 i + 40 j ) m s − 1 1.2 m A A ball B of mass 0.4 kg is struck by a bat at a point O which is 1.2 m above horizontal ground. The unit vectors i and j are respectively horizontal and vertical. Immediately before being struck, B has velocity ( − 20 i + 4 j ) m s − 1 . Immediately after being struck it has velocity (15 i + 16 j ) m s − 1 . After B has been struck, it moves freely under gravity and strikes the ground at the point A , as shown in Fig. 3. The ball is modelled as a particle.",
+    "subs": [
      {
       "part": "a",
       "marks": 4,
@@ -41035,22 +41737,20 @@
      }
     ],
     "shared": false,
-    "page": 4,
+    "page": 6,
     "pages": [
-     4,
-     5,
      6
     ],
-    "img": "L-M2-JAN03-04.png",
+    "img": "L-M2-JAN03-07.png",
     "size": [
      819,
-     2139
+     806
     ],
-    "ms_page": 2,
-    "ms_img": "L-M2-JAN03-04-ms.png",
+    "ms_page": 4,
+    "ms_img": "L-M2-JAN03-07-ms.png",
     "ms_size": [
      717,
-     351
+     785
     ]
    }
   ]
@@ -41209,7 +41909,7 @@
    {
     "id": "L-M2-JUN03-05",
     "q": 5,
-    "marks": 41,
+    "marks": 12,
     "stem": "Figure 3 u m s − α 4 m 8 m A ball is thrown from a point 4 m above horizontal ground. The ball is projected at an angle α above the horizontal, where tan α = . The ball hits the ground at a point which is a horizontal distance 8 m from its point of projection, as shown in Fig. 3. The initial speed of the ball is u m s − and the time of flight is T seconds.",
     "subs": [
      {
@@ -41225,8 +41925,33 @@
      {
       "part": "c",
       "marks": 5,
-      "text": "Find tan φ . N13422A 6 . A girl and her bicycle have a combined mass of 64 kg. She cycles up a straight stretch of road which is inclined at an angle α to the horizontal, where sin α = . She cycles at a constant speed of 5 m s − 1 . When she is cycling at this speed, the resistance to motion from non-gravitational forces has magnitude 20 N."
-     },
+      "text": "Find tan φ . N13422A"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-M2-JUN03-05.png",
+    "size": [
+     794,
+     736
+    ],
+    "ms_page": 2,
+    "ms_img": "L-M2-JUN03-05-ms.png",
+    "ms_size": [
+     701,
+     434
+    ]
+   },
+   {
+    "id": "L-M2-JUN03-06",
+    "q": 6,
+    "marks": 14,
+    "stem": "A girl and her bicycle have a combined mass of 64 kg. She cycles up a straight stretch of road which is inclined at an angle α to the horizontal, where sin α = . She cycles at a constant speed of 5 m s − 1 . When she is cycling at this speed, the resistance to motion from non-gravitational forces has magnitude 20 N.",
+    "subs": [
      {
       "part": "a",
       "marks": 4,
@@ -41245,8 +41970,32 @@
      {
       "part": "d",
       "marks": 4,
-      "text": "Find the magnitude of her acceleration when her speed is 8 m s − . 7 . A uniform sphere A of mass m is moving with speed u on a smooth horizontal table when it collides directly with another uniform sphere B of mass 2 m which is at rest on the table. The spheres are of equal radius and the coefficient of restitution between them is e. The direction of motion of A is unchanged by the collision."
-     },
+      "text": "Find the magnitude of her acceleration when her speed is 8 m s − ."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-M2-JUN03-06.png",
+    "size": [
+     794,
+     554
+    ],
+    "ms_page": 3,
+    "ms_img": "L-M2-JUN03-06-ms.png",
+    "ms_size": [
+     701,
+     463
+    ]
+   },
+   {
+    "id": "L-M2-JUN03-07",
+    "q": 7,
+    "marks": 15,
+    "stem": "A uniform sphere A of mass m is moving with speed u on a smooth horizontal table when it collides directly with another uniform sphere B of mass 2 m which is at rest on the table. The spheres are of equal radius and the coefficient of restitution between them is e. The direction of motion of A is unchanged by the collision.",
+    "subs": [
      {
       "part": "a",
       "marks": 7,
@@ -41264,21 +42013,20 @@
      }
     ],
     "shared": false,
-    "page": 4,
+    "page": 5,
     "pages": [
-     4,
      5
     ],
-    "img": "L-M2-JUN03-05.png",
+    "img": "L-M2-JUN03-07.png",
     "size": [
      794,
-     1725
+     437
     ],
-    "ms_page": 2,
-    "ms_img": "L-M2-JUN03-05-ms.png",
+    "ms_page": 4,
+    "ms_img": "L-M2-JUN03-07-ms.png",
     "ms_size": [
      701,
-     434
+     574
     ]
    }
   ]
@@ -47475,8 +48223,27 @@
      {
       "part": "e",
       "marks": 0,
-      "text": "Find the probability that this employee is in production. (3 marks) 5 . The following grouped frequency distribution summarises the number of minutes, to the nearest minute, that a random sample of 200 motorists were delayed by roadworks on a stretch of motorway. Delay (mins) Number of motorists 4—6 7—8 11—12 13—15 16—20"
-     },
+      "text": "Find the probability that this employee is in production. (3 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-S1-JAN01-04.png",
+    "size": [
+     819,
+     618
+    ]
+   },
+   {
+    "id": "L-S1-JAN01-05",
+    "q": 5,
+    "marks": 0,
+    "stem": "The following grouped frequency distribution summarises the number of minutes, to the nearest minute, that a random sample of 200 motorists were delayed by roadworks on a stretch of motorway. Delay (mins) Number of motorists 4—6 7—8 11—12 13—15 16—20",
+    "subs": [
      {
       "part": "a",
       "marks": 0,
@@ -47505,8 +48272,27 @@
      {
       "part": "f",
       "marks": 0,
-      "text": "Explain why the normal distribution may not be suitable to model the number of minutes that motorists are delayed by these roadworks. (2 marks) N6894 6. A local authority is investigating the cost of reconditioning its incinerators. Data from 10 randomly chosen incinerators were collected. The variables monitored were the operating time x (in thousands of hours) since last reconditioning and the reconditioning cost y (in £1000). None of the incinerators had been used for more than 3000 hours since last reconditioning. The data are summarised below, Σ x = 25.0, Σ x 2 = 65.68, Σ y = 50.0, Σ y 2 = 260.48, Σ xy = 130.64."
-     },
+      "text": "Explain why the normal distribution may not be suitable to model the number of minutes that motorists are delayed by these roadworks. (2 marks) N6894"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-S1-JAN01-05.png",
+    "size": [
+     819,
+     753
+    ]
+   },
+   {
+    "id": "L-S1-JAN01-06",
+    "q": 6,
+    "marks": 0,
+    "stem": "A local authority is investigating the cost of reconditioning its incinerators. Data from 10 randomly chosen incinerators were collected. The variables monitored were the operating time x (in thousands of hours) since last reconditioning and the reconditioning cost y (in £1000). None of the incinerators had been used for more than 3000 hours since last reconditioning. The data are summarised below, Σ x = 25.0, Σ x 2 = 65.68, Σ y = 50.0, Σ y 2 = 260.48, Σ xy = 130.64.",
+    "subs": [
      {
       "part": "a",
       "marks": 0,
@@ -47544,16 +48330,14 @@
      }
     ],
     "shared": false,
-    "page": 3,
+    "page": 5,
     "pages": [
-     3,
-     4,
      5
     ],
-    "img": "L-S1-JAN01-04.png",
+    "img": "L-S1-JAN01-06.png",
     "size": [
      819,
-     2120
+     743
     ]
    }
   ]
@@ -47659,7 +48443,7 @@
    {
     "id": "L-S1-JUN01-04",
     "q": 4,
-    "marks": 57,
+    "marks": 12,
     "stem": "The discrete random variable X has the probability function shown in the table below. x − 2 − 1 P( X = x ) 0.1 α 0.3 0.2 0.1 0.1 Find",
     "subs": [
      {
@@ -47685,8 +48469,26 @@
      {
       "part": "e",
       "marks": 4,
-      "text": "Var(2 X + 3). 5 . A market researcher asked 100 adults which of the three newspapers A , B , C they read. The results showed that 30 read A , 26 read B , 21 read C , 5 read both A and B , 7 read both B and C , 6 read both C and A and 2 read all three."
-     },
+      "text": "Var(2 X + 3)."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-S1-JUN01-04.png",
+    "size": [
+     819,
+     394
+    ]
+   },
+   {
+    "id": "L-S1-JUN01-05",
+    "q": 5,
+    "marks": 13,
+    "stem": "A market researcher asked 100 adults which of the three newspapers A , B , C they read. The results showed that 30 read A , 26 read B , 21 read C , 5 read both A and B , 7 read both B and C , 6 read both C and A and 2 read all three.",
+    "subs": [
      {
       "part": "a",
       "marks": 6,
@@ -47710,8 +48512,27 @@
      {
       "part": "e",
       "marks": 2,
-      "text": "A given that she reads only one newspaper. N6994 6. Three swimmers Alan, Diane and Gopal record the number of lengths of the swimming pool they swim during each practice session over several weeks. The stem and leaf diagram below shows the results for Alan. Lengths 2  0 means 20 0 1 2 2 (4) 5 5 6 7 7 8 9 (7) 0 1 2 2 4 (5) 5 6 6 7 9 (5) 0 1 3 3 3 3 3 4 4 4 (10) 5 5 6 6 6 7 7 8 8 9 9 9 (12) 0 0 0 (3)"
-     },
+      "text": "A given that she reads only one newspaper. N6994"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-S1-JUN01-05.png",
+    "size": [
+     819,
+     456
+    ]
+   },
+   {
+    "id": "L-S1-JUN01-06",
+    "q": 6,
+    "marks": 16,
+    "stem": "Three swimmers Alan, Diane and Gopal record the number of lengths of the swimming pool they swim during each practice session over several weeks. The stem and leaf diagram below shows the results for Alan. Lengths 2  0 means 20 0 1 2 2 (4) 5 5 6 7 7 8 9 (7) 0 1 2 2 4 (5) 5 6 6 7 9 (5) 0 1 3 3 3 3 3 4 4 4 (10) 5 5 6 6 6 7 7 8 8 9 9 9 (12) 0 0 0 (3)",
+    "subs": [
      {
       "part": "a",
       "marks": 4,
@@ -47725,8 +48546,26 @@
      {
       "part": "c",
       "marks": 4,
-      "text": "Compare and contrast the three box plots. 7. A music teacher monitored the sight-reading ability of one of her pupils over a 10 week period. At the end of each week, the pupil was given a new piece to sight-read and the teacher noted the number of errors y . She also recorded the N6894 number of hours x that the pupil had practised each week. The data are shown in the table below. x y"
-     },
+      "text": "Compare and contrast the three box plots."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-S1-JUN01-06.png",
+    "size": [
+     819,
+     625
+    ]
+   },
+   {
+    "id": "L-S1-JUN01-07",
+    "q": 7,
+    "marks": 16,
+    "stem": "A music teacher monitored the sight-reading ability of one of her pupils over a 10 week period. At the end of each week, the pupil was given a new piece to sight-read and the teacher noted the number of errors y . She also recorded the N6894 number of hours x that the pupil had practised each week. The data are shown in the table below. x y",
+    "subs": [
      {
       "part": "a",
       "marks": 3,
@@ -47749,16 +48588,15 @@
      }
     ],
     "shared": false,
-    "page": 3,
+    "page": 4,
     "pages": [
-     3,
      4,
      5
     ],
-    "img": "L-S1-JUN01-04.png",
+    "img": "L-S1-JUN01-07.png",
     "size": [
      819,
-     2179
+     694
     ]
    }
   ]
@@ -47864,7 +48702,7 @@
    {
     "id": "L-S1-JAN02-04",
     "q": 4,
-    "marks": 57,
+    "marks": 10,
     "stem": "A contractor bids for two building projects. He estimates that the probability of winning the first project is 0.5, the probability of winning the second is 0.3 and the probability of winning both projects is 0.2.",
     "subs": [
      {
@@ -47885,8 +48723,26 @@
      {
       "part": "d",
       "marks": 3,
-      "text": "By calculation, determine whether or not winning the first contract and winning the second contract are independent events. 5 . The duration of the pregnancy of a certain breed of cow is normally distributed with mean µ days and standard deviation σ days. Only 2.5% of all pregnancies are shorter than 235 days and 15% are longer than 286 days."
-     },
+      "text": "By calculation, determine whether or not winning the first contract and winning the second contract are independent events."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-S1-JAN02-04.png",
+    "size": [
+     819,
+     307
+    ]
+   },
+   {
+    "id": "L-S1-JAN02-05",
+    "q": 5,
+    "marks": 11,
+    "stem": "The duration of the pregnancy of a certain breed of cow is normally distributed with mean µ days and standard deviation σ days. Only 2.5% of all pregnancies are shorter than 235 days and 15% are longer than 286 days.",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -47905,8 +48761,27 @@
      {
       "part": "d",
       "marks": 2,
-      "text": "Find the values between which the middle 68.3% of pregnancies lie. N6994 6. Hospital records show the number of babies born in a year. The number of babies delivered by 15 male doctors is summarised by the stem and leaf diagram below. Babies (4  5 means 45) Totals (0) (1) 1 6 7 7 (4) 2 2 3 4 8 (5) (1) (1) (1) (0) 6 7 (2)"
-     },
+      "text": "Find the values between which the middle 68.3% of pregnancies lie. N6994"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-S1-JAN02-05.png",
+    "size": [
+     819,
+     338
+    ]
+   },
+   {
+    "id": "L-S1-JAN02-06",
+    "q": 6,
+    "marks": 17,
+    "stem": "Hospital records show the number of babies born in a year. The number of babies delivered by 15 male doctors is summarised by the stem and leaf diagram below. Babies (4  5 means 45) Totals (0) (1) 1 6 7 7 (4) 2 2 3 4 8 (5) (1) (1) (1) (0) 6 7 (2)",
+    "subs": [
      {
       "part": "a",
       "marks": 3,
@@ -47930,8 +48805,26 @@
      {
       "part": "e",
       "marks": 2,
-      "text": "Compare and contrast the box plots for the data for male and female doctors. 7. A number of people were asked to guess the calorific content of 10 foods. The N6894 mean s of the guesses for each food and the true calorific content t are given in the table below. Food t s Packet of biscuits 170 420 1 potato 160 1 apple 110 Crisp breads Chocolate bar 260 360 1 slice white bread 135 1 slice brown bread 115 Portion of beef curry 270 350 Portion of rice pudding 165 390 Half a pint of milk 160 200 [You may assume that Σ t = 1340, Σ s = 2310, Σ ts = 396 775, Σ t 2 = 246 050, Σ s 2 = 694 650.]"
-     },
+      "text": "Compare and contrast the box plots for the data for male and female doctors."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-S1-JAN02-06.png",
+    "size": [
+     819,
+     854
+    ]
+   },
+   {
+    "id": "L-S1-JAN02-07",
+    "q": 7,
+    "marks": 19,
+    "stem": "A number of people were asked to guess the calorific content of 10 foods. The N6894 mean s of the guesses for each food and the true calorific content t are given in the table below. Food t s Packet of biscuits 170 420 1 potato 160 1 apple 110 Crisp breads Chocolate bar 260 360 1 slice white bread 135 1 slice brown bread 115 Portion of beef curry 270 350 Portion of rice pudding 165 390 Half a pint of milk 160 200 [You may assume that Σ t = 1340, Σ s = 2310, Σ ts = 396 775, Σ t 2 = 246 050, Σ s 2 = 694 650.]",
+    "subs": [
      {
       "part": "a",
       "marks": 3,
@@ -47964,16 +48857,15 @@
      }
     ],
     "shared": false,
-    "page": 3,
+    "page": 4,
     "pages": [
-     3,
      4,
      5
     ],
-    "img": "L-S1-JAN02-04.png",
+    "img": "L-S1-JAN02-07.png",
     "size": [
      819,
-     2542
+     1033
     ]
    }
   ]
@@ -48023,8 +48915,37 @@
    {
     "id": "L-S1-JUN02-02",
     "q": 2,
-    "marks": 64,
-    "stem": "Statistical models can be used to describe real world problems. Explain the process involved in the formulation of a statistical model. 3. For the events A and B ,",
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Statistical models can be used to describe real world problems. Explain the process involved in the formulation of a statistical model."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-S1-JUN02-02.png",
+    "size": [
+     819,
+     79
+    ],
+    "ms_page": 1,
+    "ms_img": "L-S1-JUN02-02-ms.png",
+    "ms_size": [
+     702,
+     98
+    ]
+   },
+   {
+    "id": "L-S1-JUN02-03",
+    "q": 3,
+    "marks": 8,
+    "stem": "For the events A and B ,",
     "subs": [
      {
       "part": "a",
@@ -48049,8 +48970,34 @@
      {
       "part": "e",
       "marks": 2,
-      "text": "Find the probability that Jean catches a bus that is more than 5 minutes late. N6994 4. A discrete random variable X takes only positive integer values. It has a cumulative distribution function F( x ) = P ( X ≤ x ) defined in the table below. X F( x ) 0.1 0.2 0.25 0.4 0.5 0.6 0.75"
-     },
+      "text": "Find the probability that Jean catches a bus that is more than 5 minutes late. N6994"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4
+    ],
+    "img": "L-S1-JUN02-03.png",
+    "size": [
+     819,
+     670
+    ],
+    "ms_page": 1,
+    "ms_img": "L-S1-JUN02-03-ms.png",
+    "ms_size": [
+     702,
+     479
+    ]
+   },
+   {
+    "id": "L-S1-JUN02-04",
+    "q": 4,
+    "marks": 12,
+    "stem": "A discrete random variable X takes only positive integer values. It has a cumulative distribution function F( x ) = P ( X ≤ x ) defined in the table below. X F( x ) 0.1 0.2 0.25 0.4 0.5 0.6 0.75",
+    "subs": [
      {
       "part": "a",
       "marks": 3,
@@ -48064,8 +49011,32 @@
      {
       "part": "c",
       "marks": 3,
-      "text": "Given that Y = 2 X + 3, find the mean and variance of Y . 5. A random variable X has a normal distribution ."
-     },
+      "text": "Given that Y = 2 X + 3, find the mean and variance of Y ."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-S1-JUN02-04.png",
+    "size": [
+     819,
+     331
+    ],
+    "ms_page": 2,
+    "ms_img": "L-S1-JUN02-04-ms.png",
+    "ms_size": [
+     702,
+     300
+    ]
+   },
+   {
+    "id": "L-S1-JUN02-05",
+    "q": 5,
+    "marks": 12,
+    "stem": "A random variable X has a normal distribution .",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -48079,8 +49050,33 @@
      {
       "part": "c",
       "marks": 4,
-      "text": "Find the proportion of components that the company can expect to replace under the warranty. N6894 6. The labelling on bags of garden compost indicates that the bags weigh 20 kg. The weights of a random sample of 50 bags are summarised in the table below. Weight in kg Frequency 14.6 – 14.8 14.8 – 18.0 18.0 – 18.5 18.5 – 20.0 20.0 – 20.2 20.2 – 20.4 20.4 – 21.0"
-     },
+      "text": "Find the proportion of components that the company can expect to replace under the warranty. N6894"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-S1-JUN02-05.png",
+    "size": [
+     819,
+     398
+    ],
+    "ms_page": 2,
+    "ms_img": "L-S1-JUN02-05-ms.png",
+    "ms_size": [
+     702,
+     362
+    ]
+   },
+   {
+    "id": "L-S1-JUN02-06",
+    "q": 6,
+    "marks": 14,
+    "stem": "The labelling on bags of garden compost indicates that the bags weigh 20 kg. The weights of a random sample of 50 bags are summarised in the table below. Weight in kg Frequency 14.6 – 14.8 14.8 – 18.0 18.0 – 18.5 18.5 – 20.0 20.0 – 20.2 20.2 – 20.4 20.4 – 21.0",
+    "subs": [
      {
       "part": "a",
       "marks": 4,
@@ -48099,8 +49095,33 @@
      {
       "part": "d",
       "marks": 2,
-      "text": "Write down which of these averages you would recommend the company to use. Give a reason for your answer. N6994 7. An ice cream seller believes that there is a relationship between the temperature on a summer day and the number of ice creams sold. Over a period of 10 days he records the temperature at 1p.m., t ° C, and the number of ice creams sold, c , in the next hour. The data he collects is summarised in the table below. t c [Use Σ t 2 = 3 025, Σ c 2 = 14 245, Σ ct = 6 526.]"
-     },
+      "text": "Write down which of these averages you would recommend the company to use. Give a reason for your answer. N6994"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-S1-JUN02-06.png",
+    "size": [
+     819,
+     763
+    ],
+    "ms_page": 3,
+    "ms_img": "L-S1-JUN02-06-ms.png",
+    "ms_size": [
+     702,
+     523
+    ]
+   },
+   {
+    "id": "L-S1-JUN02-07",
+    "q": 7,
+    "marks": 14,
+    "stem": "An ice cream seller believes that there is a relationship between the temperature on a summer day and the number of ice creams sold. Over a period of 10 days he records the temperature at 1p.m., t ° C, and the number of ice creams sold, c , in the next hour. The data he collects is summarised in the table below. t c [Use Σ t 2 = 3 025, Σ c 2 = 14 245, Σ ct = 6 526.]",
+    "subs": [
      {
       "part": "a",
       "marks": 7,
@@ -48133,24 +49154,20 @@
      }
     ],
     "shared": false,
-    "page": 2,
+    "page": 6,
     "pages": [
-     2,
-     3,
-     4,
-     5,
      6
     ],
-    "img": "L-S1-JUN02-02.png",
+    "img": "L-S1-JUN02-07.png",
     "size": [
      819,
-     3189
+     932
     ],
-    "ms_page": 1,
-    "ms_img": "L-S1-JUN02-02-ms.png",
+    "ms_page": 4,
+    "ms_img": "L-S1-JUN02-07-ms.png",
     "ms_size": [
      702,
-     535
+     405
     ]
    }
   ]
@@ -48200,7 +49217,7 @@
    {
     "id": "L-S1-NOV02-02",
     "q": 2,
-    "marks": 71,
+    "marks": 7,
     "stem": "There are 125 sixth-form students in a college, of whom 60 are studying only arts subjects, 40 only science subjects and the rest a mixture of both. Three students are selected at random, without replacement . Find the probability that",
     "subs": [
      {
@@ -48211,8 +49228,32 @@
      {
       "part": "b",
       "marks": 3,
-      "text": "exactly one of the three students is studying only science subjects. 3. The events A and B are independent such that P( A ) = 0.25 and P( B ) = 0.30. Find"
-     },
+      "text": "exactly one of the three students is studying only science subjects."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-S1-NOV02-02.png",
+    "size": [
+     819,
+     253
+    ],
+    "ms_page": 1,
+    "ms_img": "L-S1-NOV02-02-ms.png",
+    "ms_size": [
+     695,
+     172
+    ]
+   },
+   {
+    "id": "L-S1-NOV02-03",
+    "q": 3,
+    "marks": 8,
+    "stem": "The events A and B are independent such that P( A ) = 0.25 and P( B ) = 0.30. Find",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -48226,8 +49267,33 @@
      {
       "part": "c",
       "marks": 4,
-      "text": "P( A  B ′ ). 4. Strips of metal are cut to length L cm, where L ∼ N( µ , 0.5 2 )."
-     },
+      "text": "P( A  B ′ )."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-S1-NOV02-03.png",
+    "size": [
+     819,
+     265
+    ],
+    "ms_page": 1,
+    "ms_img": "L-S1-NOV02-03-ms.png",
+    "ms_size": [
+     695,
+     266
+    ]
+   },
+   {
+    "id": "L-S1-NOV02-04",
+    "q": 4,
+    "marks": 11,
+    "stem": "Strips of metal are cut to length L cm, where L ∼ N( µ , 0.5 2 ).",
+    "subs": [
      {
       "part": "a",
       "marks": 5,
@@ -48241,8 +49307,32 @@
      {
       "part": "c",
       "marks": 2,
-      "text": "Find the probability that both strips cannot be used. 5. An agricultural researcher collected data, in appropriate units, on the annual rainfall x and the annual yield of wheat y at 8 randomly selected places. The data were coded using s = x – 6 and t = y – 20 and the following summations were obtained. Σ s = 48.5, Σ t = 65.0, Σ s 2 = 402.11, Σ t 2 = 701.80, Σ st = 523.23"
-     },
+      "text": "Find the probability that both strips cannot be used."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-S1-NOV02-04.png",
+    "size": [
+     819,
+     294
+    ],
+    "ms_page": 2,
+    "ms_img": "L-S1-NOV02-04-ms.png",
+    "ms_size": [
+     704,
+     483
+    ]
+   },
+   {
+    "id": "L-S1-NOV02-05",
+    "q": 5,
+    "marks": 12,
+    "stem": "An agricultural researcher collected data, in appropriate units, on the annual rainfall x and the annual yield of wheat y at 8 randomly selected places. The data were coded using s = x – 6 and t = y – 20 and the following summations were obtained. Σ s = 48.5, Σ t = 65.0, Σ s 2 = 402.11, Σ t 2 = 701.80, Σ st = 523.23",
+    "subs": [
      {
       "part": "a",
       "marks": 7,
@@ -48256,8 +49346,33 @@
      {
       "part": "c",
       "marks": 2,
-      "text": "Write down the value of the product moment correlation coefficient between x and y . Give a justification for your answer. N13318A 6. The discrete random variable X has the following probability distribution. x − 2 − 1 P( X = x ) α 0.2 0.1 0.2 β"
-     },
+      "text": "Write down the value of the product moment correlation coefficient between x and y . Give a justification for your answer. N13318A"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-S1-NOV02-05.png",
+    "size": [
+     819,
+     478
+    ],
+    "ms_page": 2,
+    "ms_img": "L-S1-NOV02-05-ms.png",
+    "ms_size": [
+     704,
+     286
+    ]
+   },
+   {
+    "id": "L-S1-NOV02-06",
+    "q": 6,
+    "marks": 15,
+    "stem": "The discrete random variable X has the following probability distribution. x − 2 − 1 P( X = x ) α 0.2 0.1 0.2 β",
+    "subs": [
      {
       "part": "a",
       "marks": 6,
@@ -48281,8 +49396,33 @@
      {
       "part": "e",
       "marks": 2,
-      "text": "Var (2 X + 6). N13318A 7. The following stem and leaf diagram shows the aptitude scores x obtained by all the applicants for a particular job. Aptitude score 3  1 means 31 1 2 9 (3) 2 4 6 8 9 (5) 1 3 3 5 6 7 9 (7) 0 1 3 3 3 5 6 8 8 9 (10) 1 2 2 2 4 5 5 5 6 8 8 8 8 9 (14) 0 1 2 3 5 8 8 9 (8) 0 1 2 (3)"
-     },
+      "text": "Var (2 X + 6). N13318A"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-S1-NOV02-06.png",
+    "size": [
+     819,
+     455
+    ],
+    "ms_page": 3,
+    "ms_img": "L-S1-NOV02-06-ms.png",
+    "ms_size": [
+     704,
+     221
+    ]
+   },
+   {
+    "id": "L-S1-NOV02-07",
+    "q": 7,
+    "marks": 18,
+    "stem": "The following stem and leaf diagram shows the aptitude scores x obtained by all the applicants for a particular job. Aptitude score 3  1 means 31 1 2 9 (3) 2 4 6 8 9 (5) 1 3 3 5 6 7 9 (7) 0 1 3 3 3 5 6 8 8 9 (10) 1 2 2 2 4 5 5 5 6 8 8 8 8 9 (14) 0 1 2 3 5 8 8 9 (8) 0 1 2 (3)",
+    "subs": [
      {
       "part": "a",
       "marks": 1,
@@ -48310,23 +49450,20 @@
      }
     ],
     "shared": false,
-    "page": 2,
+    "page": 5,
     "pages": [
-     2,
-     3,
-     4,
      5
     ],
-    "img": "L-S1-NOV02-02.png",
+    "img": "L-S1-NOV02-07.png",
     "size": [
      819,
-     2594
+     832
     ],
-    "ms_page": 1,
-    "ms_img": "L-S1-NOV02-02-ms.png",
+    "ms_page": 3,
+    "ms_img": "L-S1-NOV02-07-ms.png",
     "ms_size": [
-     695,
-     378
+     704,
+     394
     ]
    }
   ]
@@ -48371,7 +49508,7 @@
    {
     "id": "L-S1-JAN03-02",
     "q": 2,
-    "marks": 71,
+    "marks": 9,
     "stem": "A car dealer offers purchasers a three year warranty on a new car. He sells two models, the Zippy and the Nifty. For the first 50 cars sold of each model the number of claims under the warranty is shown in the table below. Claim No claim Zippy Nifty One of the purchasers is chosen at random. Let A be the event that no claim is made by the purchaser under the warranty and B the event that the car purchased is a Nifty.",
     "subs": [
      {
@@ -48392,8 +49529,33 @@
      {
       "part": "d",
       "marks": 3,
-      "text": "Show that making a claim is not independent of the make of the car purchased. Comment on this result. N6894 3. A drinks machine dispenses coffee into cups. A sign on the machine indicates that each cup contains 50 ml of coffee. The machine actually dispenses a mean amount of 55 ml per cup and 10% of the cups contain less than the amount stated on the sign. Assuming that the amount of coffee dispensed into each cup is normally distributed find"
-     },
+      "text": "Show that making a claim is not independent of the make of the car purchased. Comment on this result. N6894"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-S1-JAN03-02.png",
+    "size": [
+     819,
+     600
+    ],
+    "ms_page": 1,
+    "ms_img": "L-S1-JAN03-02-ms.png",
+    "ms_size": [
+     704,
+     211
+    ]
+   },
+   {
+    "id": "L-S1-JAN03-03",
+    "q": 3,
+    "marks": 11,
+    "stem": "A drinks machine dispenses coffee into cups. A sign on the machine indicates that each cup contains 50 ml of coffee. The machine actually dispenses a mean amount of 55 ml per cup and 10% of the cups contain less than the amount stated on the sign. Assuming that the amount of coffee dispensed into each cup is normally distributed find",
+    "subs": [
      {
       "part": "a",
       "marks": 4,
@@ -48407,8 +49569,32 @@
      {
       "part": "c",
       "marks": 4,
-      "text": "find the new mean amount of coffee per cup. 4. A restaurant owner is concerned about the amount of time customers have to wait before being served. He collects data on the waiting times, to the nearest minute, of 20 customers. These data are listed below. 15, 14, 16, 15, 17, 16, 15, 14, 15, 16, 17, 16, 15, 14, 16, 17, 15, 25, 18,"
-     },
+      "text": "find the new mean amount of coffee per cup."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-S1-JAN03-03.png",
+    "size": [
+     819,
+     385
+    ],
+    "ms_page": 1,
+    "ms_img": "L-S1-JAN03-03-ms.png",
+    "ms_size": [
+     704,
+     359
+    ]
+   },
+   {
+    "id": "L-S1-JAN03-04",
+    "q": 4,
+    "marks": 16,
+    "stem": "A restaurant owner is concerned about the amount of time customers have to wait before being served. He collects data on the waiting times, to the nearest minute, of 20 customers. These data are listed below. 15, 14, 16, 15, 17, 16, 15, 14, 15, 16, 17, 16, 15, 14, 16, 17, 15, 25, 18,",
+    "subs": [
      {
       "part": "a",
       "marks": 5,
@@ -48427,8 +49613,33 @@
      {
       "part": "d",
       "marks": 2,
-      "text": "Comment on the skewness of these data. Justify your answer. N10623A This publication may only be reproduced in accordance with Edexcel copyright policy. Edexcel Foundation is a registered charity. ©2003 Edexcel 5. The discrete random variable X has probability function P( X = x ) = { k (2 – x ), x = 0, 1, 2, k ( x – 2), x = 3, 0, otherwise, where k is a positive constant."
-     },
+      "text": "Comment on the skewness of these data. Justify your answer. N10623A This publication may only be reproduced in accordance with Edexcel copyright policy. Edexcel Foundation is a registered charity. ©2003 Edexcel"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-S1-JAN03-04.png",
+    "size": [
+     819,
+     501
+    ],
+    "ms_page": 2,
+    "ms_img": "L-S1-JAN03-04-ms.png",
+    "ms_size": [
+     704,
+     311
+    ]
+   },
+   {
+    "id": "L-S1-JAN03-05",
+    "q": 5,
+    "marks": 16,
+    "stem": "The discrete random variable X has probability function P( X = x ) = { k (2 – x ), x = 0, 1, 2, k ( x – 2), x = 3, 0, otherwise, where k is a positive constant.",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -48457,8 +49668,33 @@
      {
       "part": "f",
       "marks": 3,
-      "text": "Find P(1.3 ≤ X 1 + X 2 ≤ 3.2). N6894 6. The chief executive of Rex cars wants to investigate the relationship between the number of new car sales and the amount of money spent on advertising. She collects data from company records on the number of new car sales, c , and the cost of advertising each year, p (£000). The data are shown in the table below. Number of new car sale, Cost of advertising (£000) , Year c p 1990 4240 120 1991 4380 126 1992 4420 132 1993 4440 134 1994 4430 137 1995 4520 144 1996 4590 148 1997 4660 150 1998 4700 153 1999 4790 158 1 ( c – 4000), draw a scatter diagram to"
-     },
+      "text": "Find P(1.3 ≤ X 1 + X 2 ≤ 3.2). N6894"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-S1-JAN03-05.png",
+    "size": [
+     819,
+     604
+    ],
+    "ms_page": 2,
+    "ms_img": "L-S1-JAN03-05-ms.png",
+    "ms_size": [
+     704,
+     400
+    ]
+   },
+   {
+    "id": "L-S1-JAN03-06",
+    "q": 6,
+    "marks": 19,
+    "stem": "The chief executive of Rex cars wants to investigate the relationship between the number of new car sales and the amount of money spent on advertising. She collects data from company records on the number of new car sales, c , and the cost of advertising each year, p (£000). The data are shown in the table below. Number of new car sale, Cost of advertising (£000) , Year c p 1990 4240 120 1991 4380 126 1992 4420 132 1993 4440 134 1994 4430 137 1995 4520 144 1996 4590 148 1997 4660 150 1998 4700 153 1999 4790 158 1 ( c – 4000), draw a scatter diagram to",
+    "subs": [
      {
       "part": "a",
       "marks": 5,
@@ -48486,23 +49722,20 @@
      }
     ],
     "shared": false,
-    "page": 2,
+    "page": 5,
     "pages": [
-     2,
-     3,
-     4,
      5
     ],
-    "img": "L-S1-JAN03-02.png",
+    "img": "L-S1-JAN03-06.png",
     "size": [
      819,
-     3015
+     912
     ],
-    "ms_page": 1,
-    "ms_img": "L-S1-JAN03-02-ms.png",
+    "ms_page": 3,
+    "ms_img": "L-S1-JAN03-06-ms.png",
     "ms_size": [
      704,
-     510
+     488
     ]
    }
   ]
@@ -57568,7 +58801,7 @@
    {
     "id": "L-S2-JUN01-04",
     "q": 4,
-    "marks": 55,
+    "marks": 12,
     "stem": "A company always sends letters by second class post unless they are marked first class. Over a long period of time it has been established that 20% of letters to be posted are marked first class. In a random selection of 10 letters to be posted, find the probability that the number marked first class is",
     "subs": [
      {
@@ -57589,8 +58822,26 @@
      {
       "part": "d",
       "marks": 1,
-      "text": "State an assumption about these 70 letters that is required in order to make the calculation in part ( c ) valid. 5 . The maintenance department of a college receives requests for replacement light bulbs at a rate of 2 per week. Find the probability that in a randomly chosen week the number of requests for replacement light bulbs is"
-     },
+      "text": "State an assumption about these 70 letters that is required in order to make the calculation in part ( c ) valid."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-S2-JUN01-04.png",
+    "size": [
+     819,
+     412
+    ]
+   },
+   {
+    "id": "L-S2-JUN01-05",
+    "q": 5,
+    "marks": 12,
+    "stem": "The maintenance department of a college receives requests for replacement light bulbs at a rate of 2 per week. Find the probability that in a randomly chosen week the number of requests for replacement light bulbs is",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -57609,8 +58860,27 @@
      {
       "part": "d",
       "marks": 5,
-      "text": "Stating your hypotheses clearly test, at the 5% level of significance, whether or not there is evidence that the rate of requests for replacement light bulbs has decreased. N6994 6. The continuous random variable X has cumulative distribution function F( x ) given by  ,0 x <  F( x ) = ( − x + x − ), ≤ x ≤  ,1 x >"
-     },
+      "text": "Stating your hypotheses clearly test, at the 5% level of significance, whether or not there is evidence that the rate of requests for replacement light bulbs has decreased. N6994"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-S2-JUN01-05.png",
+    "size": [
+     819,
+     526
+    ]
+   },
+   {
+    "id": "L-S2-JUN01-06",
+    "q": 6,
+    "marks": 14,
+    "stem": "The continuous random variable X has cumulative distribution function F( x ) given by  ,0 x <  F( x ) = ( − x + x − ), ≤ x ≤  ,1 x >",
+    "subs": [
      {
       "part": "a",
       "marks": 3,
@@ -57639,8 +58909,27 @@
      {
       "part": "f",
       "marks": 2,
-      "text": "Show that the median of X lies between the mode and the mean. N6894 7. In a computer game, a star moves across the screen, with constant speed, taking 1 s to travel from one side to the other. The player can stop the star by pressing a key. The object of the game is to stop the star in the middle of the screen by pressing the key exactly 0.5 s after the star first appears. Given that the player actually presses the key T s after the star first appears, a simple model of the game assumes that T is a continuous uniform random variable defined over the interval [0, 1]."
-     },
+      "text": "Show that the median of X lies between the mode and the mean. N6894"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-S2-JUN01-06.png",
+    "size": [
+     819,
+     475
+    ]
+   },
+   {
+    "id": "L-S2-JUN01-07",
+    "q": 7,
+    "marks": 17,
+    "stem": "In a computer game, a star moves across the screen, with constant speed, taking 1 s to travel from one side to the other. The player can stop the star by pressing a key. The object of the game is to stop the star in the middle of the screen by pressing the key exactly 0.5 s after the star first appears. Given that the player actually presses the key T s after the star first appears, a simple model of the game assumes that T is a continuous uniform random variable defined over the interval [0, 1].",
+    "subs": [
      {
       "part": "a",
       "marks": 1,
@@ -57678,16 +58967,14 @@
      }
     ],
     "shared": false,
-    "page": 3,
+    "page": 5,
     "pages": [
-     3,
-     4,
      5
     ],
-    "img": "L-S2-JUN01-04.png",
+    "img": "L-S2-JUN01-07.png",
     "size": [
      819,
-     2323
+     909
     ]
    }
   ]
@@ -57798,7 +59085,7 @@
    {
     "id": "L-S2-JAN02-04",
     "q": 4,
-    "marks": 54,
+    "marks": 11,
     "stem": "Jean catches a bus to work every morning. According to the timetable the bus is due at 8 a.m., but Jean knows that the bus can arrive at a random time between five minutes early and 9 minutes late. The random variable X represents the time, in minutes, after 7.55 a.m. when the bus arrives.",
     "subs": [
      {
@@ -57819,8 +59106,26 @@
      {
       "part": "d",
       "marks": 2,
-      "text": "Find the probability that Jean is late for work. 5 . An Internet service provider has a large number of users regularly connecting to its computers. On average only 3 users every hour fail to connect to the Internet at their first attempt."
-     },
+      "text": "Find the probability that Jean is late for work."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-S2-JAN02-04.png",
+    "size": [
+     819,
+     325
+    ]
+   },
+   {
+    "id": "L-S2-JAN02-05",
+    "q": 5,
+    "marks": 13,
+    "stem": "An Internet service provider has a large number of users regularly connecting to its computers. On average only 3 users every hour fail to connect to the Internet at their first attempt.",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -57839,8 +59144,27 @@
      {
       "part": "d",
       "marks": 6,
-      "text": "Using a suitable approximation, find the probability that 12 or more users fail to connect at their first attempt in a randomly chosen 8-hour period. N9111 6. The owner of a small restaurant decides to change the menu. A trade magazine claims that 40% of all diners choose organic foods when eating away from home. On a randomly chosen day there are 20 diners eating in the restaurant."
-     },
+      "text": "Using a suitable approximation, find the probability that 12 or more users fail to connect at their first attempt in a randomly chosen 8-hour period. N9111"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-S2-JAN02-05.png",
+    "size": [
+     819,
+     464
+    ]
+   },
+   {
+    "id": "L-S2-JAN02-06",
+    "q": 6,
+    "marks": 14,
+    "stem": "The owner of a small restaurant decides to change the menu. A trade magazine claims that 40% of all diners choose organic foods when eating away from home. On a randomly chosen day there are 20 diners eating in the restaurant.",
+    "subs": [
      {
       "part": "a",
       "marks": 2,
@@ -57859,8 +59183,26 @@
      {
       "part": "d",
       "marks": 5,
-      "text": "Test, at the 5% level of significance, whether or not there is reason to believe that the proportion of diners in her restaurant who prefer to eat organic foods is higher than the trade magazine’s claim. State your hypotheses clearly. 7. A continuous random variable X has cumulative distribution function F( x ) given by  ,0 x < ,0  F( x ) = kx + kx , ≤ x ≤ ,2  k , x > .2 1 ."
-     },
+      "text": "Test, at the 5% level of significance, whether or not there is reason to believe that the proportion of diners in her restaurant who prefer to eat organic foods is higher than the trade magazine’s claim. State your hypotheses clearly."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-S2-JAN02-06.png",
+    "size": [
+     819,
+     399
+    ]
+   },
+   {
+    "id": "L-S2-JAN02-07",
+    "q": 7,
+    "marks": 16,
+    "stem": "A continuous random variable X has cumulative distribution function F( x ) given by  ,0 x < ,0  F( x ) = kx + kx , ≤ x ≤ ,2  k , x > .2 1 .",
+    "subs": [
      {
       "part": "a",
       "marks": 1,
@@ -57898,15 +59240,14 @@
      }
     ],
     "shared": false,
-    "page": 3,
+    "page": 4,
     "pages": [
-     3,
      4
     ],
-    "img": "L-S2-JAN02-04.png",
+    "img": "L-S2-JAN02-07.png",
     "size": [
      819,
-     1725
+     535
     ]
    }
   ]
