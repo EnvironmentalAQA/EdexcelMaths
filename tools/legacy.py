@@ -171,6 +171,7 @@ def parse_qp(path):
                 if l["first"] != l["t"]:
                     rest = (rest + " " + l["t"][len(l["first"]):]).strip()
                 n = int(m.group(1))
+                rest = re.sub(r"^\.\s*", "", rest)            # "5 ." set as two pieces
                 letter = m.group(3)
                 pr = PART.match(rest) if not letter else None
                 if pr and is_letter(pr.group(1), cur if cur and n == cur["q"] else None):
@@ -178,7 +179,7 @@ def parse_qp(path):
                 ok = not DOTS.match(rest) or rest == ""
                 if LAYOUT == "aqa" and rest and not letter:
                     ok = ok and len(rest) > 2 and rest[0].isupper() and l["x"] < W * 0.12
-                if ok and qx is not None and abs(l["x"] - qx) > 12:
+                if ok and qx is not None and abs(l["x"] - qx) > 12 and not (l["bold"] and l["t"] == f"{n}."):
                     ok = False
                 if ok and cur and n == cur["q"] and not letter and rest == "":
                     cur["labels"].append((pn, number_box(page, l, n)))
@@ -279,6 +280,8 @@ def dotted_blanks(page, y0, y1):
                 if re.fullmatch(r"[\s.…_·]{4,}", t) or re.fullmatch(r"\d\s*[.…_]{6,}", t) or re.fullmatch(r"\[?Extra space\]?", t, re.I) \
                         or re.fullmatch(r"(Answer|answer)\s*[=:]?\s*[.…_]{6,}", t):
                     out.append((r.x0 - 1, r.y0 - 1, r.x1 + 1, r.y1 + 1))
+    if rot is not None:          # sideways pages are mark-scheme tables: no answer lines to paint out, and their rules must stay
+        return out
     W, H = page.rect.width, page.rect.height
     for d in page.get_drawings():
         r = d["rect"]
@@ -342,6 +345,13 @@ def right_edge(page, ys, ye):
     return max(W - 40, min(W - 8, max([v for v in x if v <= W], default=0) + 6))
 
 
+def text_edge(page, ys, ye):
+    """Right edge of a question: a few papers print text or "(4)" past the usual margin (the "Leave blank" column is not text)."""
+    W = page.rect.width
+    return max([W - 40] + [l["x1"] + 3 for l in body(page, lines_of(page)) if ys <= l["y"] < ye and l["x1"] < W - 15
+                           and (l["x"] < W * 0.6 or re.search(r"[\])]$", l["t"]))])
+
+
 def left_edge(page, ys, ye):
     return max(6, min([l["x"] - 6 for l in lines_of(page) if ys <= l["y"] < ye] + [26]))
 
@@ -351,7 +361,7 @@ def render(doc, regs, path, zoom=1.5, labels=None, ms=False):
     for pn, ys, ye in regs:
         page = doc[pn]
         W = page.rect.width
-        x0, x1 = left_edge(page, ys, ye) if ms else 26, right_edge(page, ys, ye) if ms else W - 40
+        x0, x1 = left_edge(page, ys, ye) if ms else 26, right_edge(page, ys, ye) if ms else text_edge(page, ys, ye)
         pix = page.get_pixmap(clip=pymupdf.Rect(x0, ys, x1, ye), matrix=pymupdf.Matrix(zoom, zoom), colorspace=pymupdf.csGRAY)
         img = Image.open(io.BytesIO(pix.tobytes("png"))).convert("L")
         dr = ImageDraw.Draw(img)
@@ -426,7 +436,7 @@ def print_regions(doc, regs, labels, ms=False):
     for pn, ys, ye in regs:
         page = doc[pn]
         here = [(x, y, w, h, "txt", None) for (lp, (x, y, w, h)) in labels if lp == pn and ys - 2 <= y < ye]
-        out.append(print_region(page, left_edge(page, ys, ye) if ms else 30, right_edge(page, ys, ye) if ms else page.rect.width - 40, ys, ye, here, dotted_blanks(page, ys, ye)))
+        out.append(print_region(page, left_edge(page, ys, ye) if ms else 30, right_edge(page, ys, ye) if ms else text_edge(page, ys, ye), ys, ye, here, dotted_blanks(page, ys, ye)))
     return out
 
 
