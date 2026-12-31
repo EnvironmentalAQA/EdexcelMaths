@@ -91,10 +91,16 @@ def lines_of(page):
     return out
 
 
+def strong(l):
+    """A printed question number: bold "7." at the left margin (not a table cell or an axis tick)."""
+    return l["bold"] and re.match(r"\d{1,2}\s?\.(\s|$)", l["t"]) and l["x"] < l["W"] * 0.13
+
+
 def body(page, ls):
     H = page.rect.height
     W = page.rect.width
-    return [l for l in ls if H * 0.058 < l["y"] < H * 0.945 and not NOISE.search(l["t"]) and
+    top = min([H * 0.058] + [l["y"] - 5 for l in ls if strong(l) and l["y"] > H * 0.03])
+    return [l for l in ls if top < l["y"] < H * 0.945 and not NOISE.search(l["t"]) and
             not (re.fullmatch(r"\d{1,2}", l["t"]) and l["x"] > W * 0.15)]
 
 
@@ -136,13 +142,21 @@ def is_letter(c, cur):
 
 
 def parse_qp(path):
+    """Read with bold "7." labels only; where that finds fewer questions, with any left-hand number."""
+    sure, loose = read_qp(path, True), read_qp(path, False)
+    return sure if len(sure[1]) >= len(loose[1]) else loose
+
+
+def read_qp(path, sure):
     doc = pymupdf.open(path)
     qs, cur, part, qx = [], None, None, None
     ended = False
     pending, pre_text, pre_pages = None, "", {}
     ctx, ctx_src = None, None
     shared = False      # a long shared scenario after a heading: shown again with every later question until the next heading
-    for pn in range(1, len(doc)):
+    nums = [sum(1 for l in lines_of(p) if strong(l)) for p in doc]
+    sure = sure and sum(nums) >= 4
+    for pn in range(0 if sure and nums[0] and any(re.match(r"1\s?\.", l["t"]) for l in lines_of(doc[0]) if strong(l)) else 1, len(doc)):
         if ended:
             break
         page = doc[pn]
@@ -180,6 +194,8 @@ def parse_qp(path):
                 if LAYOUT == "aqa" and rest and not letter:
                     ok = ok and len(rest) > 2 and rest[0].isupper() and l["x"] < W * 0.12
                 if ok and qx is not None and abs(l["x"] - qx) > 12 and not (l["bold"] and l["t"] == f"{n}."):
+                    ok = False
+                if sure and not strong(l) and not (cur and n == cur["q"] and letter):
                     ok = False
                 if ok and cur and n == cur["q"] and not letter and rest == "":
                     cur["labels"].append((pn, number_box(page, l, n)))
@@ -295,6 +311,34 @@ def dotted_blanks(page, y0, y1):
     return out
 
 
+def cut_line(page, y):
+    """Where to cut above a question whose label is at y: normally y - 5, higher when a tall matrix, fraction or diagram
+    beside the label rises above it."""
+    H, W = page.rect.height, page.rect.width
+    top = max(38, y - 70)
+    if y - top < 8:
+        return y - 5
+    pix = page.get_pixmap(clip=pymupdf.Rect(W * 0.085, top, W * 0.87, y), matrix=pymupdf.Matrix(2, 2), colorspace=pymupdf.csGRAY)
+    a = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.stride)[:, :pix.width] < 150
+    a = a[:, a.mean(axis=0) < 0.6]
+    ink = a.any(axis=1) & (a.mean(axis=1) < 0.7)        # a page-frame rule is not part of the question
+    k = max(0, min(len(ink) - 1, int((y - 5 - top) * 2)))
+    if not ink[k:].any():
+        return y - 5
+    rows = [l for l in lines_of(page) if top - 12 < l["y"] < y - 5 and l["x"] < W * 0.87]
+    ink = np.concatenate([np.zeros(12, bool), ink]); k += 12; top -= 6
+    for gap in (12, 3):
+        run = 0
+        for i in range(k, -1, -1):
+            run = 0 if ink[i] else run + 1
+            if run == gap:
+                c = top + (i + gap - 3) / 2
+                if not any(l["y1"] > c + 3 and (len(l["t"]) > 25 or re.search(r"\(\d+\)$|[Tt]otal|continued|blank|^Q\d|_{4}", l["t"])) for l in rows):
+                    return c
+                break
+    return y - 5
+
+
 def regions(doc, q):
     out = regions(doc, q["ctx"]) if q.get("ctx") else []
     p0, y0 = q["start"]
@@ -304,9 +348,9 @@ def regions(doc, q):
         H = page.rect.height
         if pn not in q["pages"] and pn != p1:
             continue
-        ys = (y0 - 5) if pn == p0 else H * 0.058
+        ys = cut_line(page, y0) if pn == p0 else H * 0.058
         if pn == p1 and y1 is not None:
-            ye = y1 - 5
+            ye = cut_line(page, y1)
         else:
             last = max((l["y1"] for l in body(page, lines_of(page)) if l["y"] >= ys), default=None)
             drw = [d["rect"].y1 for d in page.get_drawings() if d["rect"].y0 >= ys and d["rect"].y1 < H * 0.94 and d["rect"].width < page.rect.width * 0.85]
@@ -319,11 +363,18 @@ def regions(doc, q):
     return out
 
 
+def ink_rows(a):
+    """Rows with something printed on them, not counting the rule beside the "Leave blank" margin."""
+    w = a.shape[1]
+    dark = a[:, int(w * 0.01):int(w * 0.99)] < 215
+    rule = dark.mean(axis=0) > 0.8
+    rule[:int(w * 0.85)] = False
+    return dark[:, ~rule].any(axis=1)
+
+
 def squeeze_img(img, keep_px):
     a = np.asarray(img)
-    h, w = a.shape
-    band = a[:, int(w * 0.01):int(w * 0.99)]
-    blank = ~(band < 215).any(axis=1)
+    blank = ~ink_rows(a)
     keep, run = [], 0
     for y, b in enumerate(blank):
         run = run + 1 if b else 0
@@ -406,7 +457,7 @@ def print_region(page, x0, x1, y0, y1, labels, blanks, zoom=2.0, keep_pt=16):
         out.append([round(lx - x0, 2), round(ly - y0, 2), round(lw, 2), round(lh, 2), kind, part])
     a = np.asarray(img)
     w = a.shape[1]
-    blank = ~(a[:, int(w * 0.01):int(w * 0.99)] < 215).any(axis=1)
+    blank = ~ink_rows(a)
     for l in out:
         r0, r1 = int(l[1] * zoom), int((l[1] + l[3]) * zoom) + 1
         blank[max(0, r0):r1] = False

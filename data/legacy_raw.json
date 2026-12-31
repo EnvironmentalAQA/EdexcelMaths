@@ -32,7 +32,7 @@
     "img": "L-C1-JAN05-01.png",
     "size": [
      794,
-     207
+     209
     ]
    },
    {
@@ -171,7 +171,7 @@
     "img": "L-C1-JAN05-06.png",
     "size": [
      794,
-     747
+     737
     ]
    },
    {
@@ -205,7 +205,7 @@
     "img": "L-C1-JAN05-07.png",
     "size": [
      794,
-     431
+     434
     ]
    },
    {
@@ -346,7 +346,7 @@
     "img": "L-C1-JUN05-01.png",
     "size": [
      795,
-     249
+     238
     ],
     "ms_page": 2,
     "ms_img": "L-C1-JUN05-01-ms.png",
@@ -380,7 +380,7 @@
     "img": "L-C1-JUN05-02.png",
     "size": [
      795,
-     186
+     192
     ],
     "ms_page": 2,
     "ms_img": "L-C1-JUN05-02-ms.png",
@@ -414,7 +414,7 @@
     "img": "L-C1-JUN05-03.png",
     "size": [
      795,
-     287
+     288
     ],
     "ms_page": 3,
     "ms_img": "L-C1-JUN05-03-ms.png",
@@ -517,7 +517,7 @@
     "img": "L-C1-JUN05-06.png",
     "size": [
      795,
-     273
+     260
     ],
     "ms_page": 5,
     "ms_img": "L-C1-JUN05-06-ms.png",
@@ -551,7 +551,7 @@
     "img": "L-C1-JUN05-07.png",
     "size": [
      795,
-     178
+     186
     ],
     "ms_page": 6,
     "ms_img": "L-C1-JUN05-07-ms.png",
@@ -591,7 +591,7 @@
     "img": "L-C1-JUN05-08.png",
     "size": [
      795,
-     473
+     474
     ],
     "ms_page": 7,
     "ms_img": "L-C1-JUN05-08-ms.png",
@@ -681,7 +681,7 @@
     "img": "L-C1-JUN05-10.png",
     "size": [
      795,
-     476
+     478
     ],
     "ms_page": 9,
     "ms_img": "L-C1-JUN05-10-ms.png",
@@ -1100,7 +1100,7 @@
     "img": "L-C1-JUN06-01.png",
     "size": [
      795,
-     142
+     145
     ],
     "ms_page": 2,
     "ms_img": "L-C1-JUN06-01-ms.png",
@@ -1265,7 +1265,7 @@
     "img": "L-C1-JUN06-06.png",
     "size": [
      795,
-     147
+     149
     ],
     "ms_page": 7,
     "ms_img": "L-C1-JUN06-06-ms.png",
@@ -1852,7 +1852,7 @@
     "img": "L-C1-JUN07-01.png",
     "size": [
      795,
-     178
+     167
     ],
     "ms_page": 2,
     "ms_img": "L-C1-JUN07-01-ms.png",
@@ -1887,7 +1887,7 @@
     "img": "L-C1-JUN07-02.png",
     "size": [
      795,
-     236
+     242
     ],
     "ms_page": 3,
     "ms_img": "L-C1-JUN07-02-ms.png",
@@ -1926,7 +1926,7 @@
     "img": "L-C1-JUN07-03.png",
     "size": [
      795,
-     245
+     246
     ],
     "ms_page": 4,
     "ms_img": "L-C1-JUN07-03-ms.png",
@@ -2185,7 +2185,7 @@
     "img": "L-C1-JUN07-10.png",
     "size": [
      795,
-     372
+     374
     ],
     "ms_page": 11,
     "ms_img": "L-C1-JUN07-10-ms.png",
@@ -2265,7 +2265,7 @@
     "img": "L-C1-JAN08-01.png",
     "size": [
      795,
-     180
+     175
     ],
     "ms_page": 2,
     "ms_img": "L-C1-JAN08-01-ms.png",
@@ -2299,7 +2299,7 @@
     "img": "L-C1-JAN08-02.png",
     "size": [
      795,
-     203
+     209
     ],
     "ms_page": 3,
     "ms_img": "L-C1-JAN08-02-ms.png",
@@ -2550,7 +2550,7 @@
     "img": "L-C1-JAN08-09.png",
     "size": [
      795,
-     340
+     342
     ],
     "ms_page": 10,
     "ms_img": "L-C1-JAN08-09-ms.png",
@@ -2669,7 +2669,7 @@
     "img": "L-C1-JUN08-01.png",
     "size": [
      795,
-     140
+     142
     ],
     "ms_page": 2,
     "ms_img": "L-C1-JUN08-01-ms.png",
@@ -2841,7 +2841,7 @@
     "img": "L-C1-JUN08-06.png",
     "size": [
      795,
-     826
+     827
     ],
     "ms_page": 7,
     "ms_img": "L-C1-JUN08-06-ms.png",
@@ -3005,13 +3005,12 @@
     "page": 14,
     "pages": [
      14,
-     15,
-     16
+     15
     ],
     "img": "L-C1-JUN08-10.png",
     "size": [
      795,
-     847
+     799
     ],
     "ms_page": 11,
     "ms_img": "L-C1-JUN08-10-ms.png",
@@ -3046,7 +3045,7 @@
     "img": "L-C1-JUN08-11.png",
     "size": [
      795,
-     334
+     350
     ],
     "ms_page": 12,
     "ms_img": "L-C1-JUN08-11-ms.png",
@@ -3091,7 +3090,7 @@
     "img": "L-C1-JAN09-01.png",
     "size": [
      795,
-     244
+     241
     ],
     "ms_page": 2,
     "ms_img": "L-C1-JAN09-01-ms.png",
@@ -3120,7 +3119,7 @@
     "img": "L-C1-JAN09-02.png",
     "size": [
      795,
-     140
+     143
     ],
     "ms_page": 3,
     "ms_img": "L-C1-JAN09-02-ms.png",
@@ -3149,7 +3148,7 @@
     "img": "L-C1-JAN09-03.png",
     "size": [
      795,
-     140
+     142
     ],
     "ms_page": 4,
     "ms_img": "L-C1-JAN09-03-ms.png",
@@ -3208,13 +3207,12 @@
     "page": 6,
     "pages": [
      6,
-     7,
-     8
+     7
     ],
     "img": "L-C1-JAN09-05.png",
     "size": [
      795,
-     988
+     939
     ],
     "ms_page": 6,
     "ms_img": "L-C1-JAN09-05-ms.png",
@@ -3248,7 +3246,7 @@
     "img": "L-C1-JAN09-06.png",
     "size": [
      795,
-     204
+     221
     ],
     "ms_page": 7,
     "ms_img": "L-C1-JAN09-06-ms.png",
@@ -3362,13 +3360,12 @@
     "page": 12,
     "pages": [
      12,
-     13,
-     14
+     13
     ],
     "img": "L-C1-JAN09-09.png",
     "size": [
      795,
-     576
+     539
     ],
     "ms_page": 10,
     "ms_img": "L-C1-JAN09-09-ms.png",
@@ -3413,7 +3410,7 @@
     "img": "L-C1-JAN09-10.png",
     "size": [
      795,
-     568
+     572
     ],
     "ms_page": 11,
     "ms_img": "L-C1-JAN09-10-ms.png",
@@ -3904,7 +3901,7 @@
     "img": "L-C1-JAN10-01.png",
     "size": [
      795,
-     140
+     142
     ],
     "ms_page": 3,
     "ms_img": "L-C1-JAN10-01-ms.png",
@@ -3939,7 +3936,7 @@
     "img": "L-C1-JAN10-02.png",
     "size": [
      795,
-     236
+     238
     ],
     "ms_page": 4,
     "ms_img": "L-C1-JAN10-02-ms.png",
@@ -3974,7 +3971,7 @@
     "img": "L-C1-JAN10-03.png",
     "size": [
      795,
-     254
+     235
     ],
     "ms_page": 5,
     "ms_img": "L-C1-JAN10-03-ms.png",
@@ -4003,7 +4000,7 @@
     "img": "L-C1-JAN10-04.png",
     "size": [
      795,
-     99
+     104
     ],
     "ms_page": 6,
     "ms_img": "L-C1-JAN10-04-ms.png",
@@ -4684,7 +4681,7 @@
     "img": "L-C1-JAN11-01.png",
     "size": [
      794,
-     1083
+     212
     ],
     "ms_page": 4,
     "ms_img": "L-C1-JAN11-01-ms.png",
@@ -4713,7 +4710,7 @@
     "img": "L-C1-JAN11-02.png",
     "size": [
      794,
-     1101
+     224
     ],
     "ms_page": 5,
     "ms_img": "L-C1-JAN11-02-ms.png",
@@ -4743,7 +4740,7 @@
     "img": "L-C1-JAN11-03.png",
     "size": [
      794,
-     1133
+     209
     ],
     "ms_page": 6,
     "ms_img": "L-C1-JAN11-03-ms.png",
@@ -4777,7 +4774,7 @@
     "img": "L-C1-JAN11-04.png",
     "size": [
      794,
-     1088
+     314
     ],
     "ms_page": 7,
     "ms_img": "L-C1-JAN11-04-ms.png",
@@ -4812,7 +4809,7 @@
     "img": "L-C1-JAN11-05.png",
     "size": [
      794,
-     1834
+     819
     ],
     "ms_page": 8,
     "ms_img": "L-C1-JAN11-05-ms.png",
@@ -4852,7 +4849,7 @@
     "img": "L-C1-JAN11-06.png",
     "size": [
      794,
-     1140
+     340
     ],
     "ms_page": 9,
     "ms_img": "L-C1-JAN11-06-ms.png",
@@ -4882,7 +4879,7 @@
     "img": "L-C1-JAN11-07.png",
     "size": [
      794,
-     1123
+     230
     ],
     "ms_page": 10,
     "ms_img": "L-C1-JAN11-07-ms.png",
@@ -4917,7 +4914,7 @@
     "img": "L-C1-JAN11-08.png",
     "size": [
      794,
-     1105
+     276
     ],
     "ms_page": 10,
     "ms_img": "L-C1-JAN11-08-ms.png",
@@ -4967,7 +4964,7 @@
     "img": "L-C1-JAN11-09.png",
     "size": [
      794,
-     2177
+     582
     ],
     "ms_page": 11,
     "ms_img": "L-C1-JAN11-09-ms.png",
@@ -5001,7 +4998,7 @@
     "img": "L-C1-JAN11-10.png",
     "size": [
      794,
-     898
+     770
     ],
     "ms_page": 12,
     "ms_img": "L-C1-JAN11-10-ms.png",
@@ -5041,7 +5038,7 @@
     "img": "L-C1-JAN11-11.png",
     "size": [
      794,
-     2124
+     465
     ],
     "ms_page": 12,
     "ms_img": "L-C1-JAN11-11-ms.png",
@@ -5086,7 +5083,7 @@
     "img": "L-C1-JUN11-01.png",
     "size": [
      794,
-     1133
+     281
     ],
     "ms_page": 4,
     "ms_img": "L-C1-JUN11-01-ms.png",
@@ -5120,7 +5117,7 @@
     "img": "L-C1-JUN11-02.png",
     "size": [
      794,
-     1092
+     178
     ],
     "ms_page": 5,
     "ms_img": "L-C1-JUN11-02-ms.png",
@@ -5149,7 +5146,7 @@
     "img": "L-C1-JUN11-03.png",
     "size": [
      794,
-     1093
+     175
     ],
     "ms_page": 6,
     "ms_img": "L-C1-JUN11-03-ms.png",
@@ -5178,7 +5175,7 @@
     "img": "L-C1-JUN11-04.png",
     "size": [
      794,
-     1089
+     113
     ],
     "ms_page": 7,
     "ms_img": "L-C1-JUN11-04-ms.png",
@@ -5217,7 +5214,7 @@
     "img": "L-C1-JUN11-05.png",
     "size": [
      794,
-     1083
+     405
     ],
     "ms_page": 8,
     "ms_img": "L-C1-JUN11-05-ms.png",
@@ -5251,7 +5248,7 @@
     "img": "L-C1-JUN11-06.png",
     "size": [
      794,
-     1086
+     251
     ],
     "ms_page": 9,
     "ms_img": "L-C1-JUN11-06-ms.png",
@@ -5290,7 +5287,7 @@
     "img": "L-C1-JUN11-07.png",
     "size": [
      794,
-     1098
+     298
     ],
     "ms_page": 10,
     "ms_img": "L-C1-JUN11-07-ms.png",
@@ -5330,7 +5327,7 @@
     "img": "L-C1-JUN11-08.png",
     "size": [
      794,
-     706
+     696
     ],
     "ms_page": 11,
     "ms_img": "L-C1-JUN11-08-ms.png",
@@ -5370,7 +5367,7 @@
     "img": "L-C1-JUN11-09.png",
     "size": [
      794,
-     2200
+     595
     ],
     "ms_page": 12,
     "ms_img": "L-C1-JUN11-09-ms.png",
@@ -5415,7 +5412,7 @@
     "img": "L-C1-JUN11-10.png",
     "size": [
      794,
-     1476
+     550
     ],
     "ms_page": 13,
     "ms_img": "L-C1-JUN11-10-ms.png",
@@ -5459,7 +5456,7 @@
     "img": "L-C1-JAN12-01.png",
     "size": [
      794,
-     1084
+     193
     ],
     "ms_page": 6,
     "ms_img": "L-C1-JAN12-01-ms.png",
@@ -5493,7 +5490,7 @@
     "img": "L-C1-JAN12-02.png",
     "size": [
      794,
-     1077
+     273
     ],
     "ms_page": 7,
     "ms_img": "L-C1-JAN12-02-ms.png",
@@ -5527,7 +5524,7 @@
     "img": "L-C1-JAN12-03.png",
     "size": [
      794,
-     1093
+     171
     ],
     "ms_page": 8,
     "ms_img": "L-C1-JAN12-03-ms.png",
@@ -5566,7 +5563,7 @@
     "img": "L-C1-JAN12-04.png",
     "size": [
      794,
-     1080
+     394
     ],
     "ms_page": 9,
     "ms_img": "L-C1-JAN12-04-ms.png",
@@ -5600,7 +5597,7 @@
     "img": "L-C1-JAN12-05.png",
     "size": [
      794,
-     1091
+     196
     ],
     "ms_page": 10,
     "ms_img": "L-C1-JAN12-05-ms.png",
@@ -5640,7 +5637,7 @@
     "img": "L-C1-JAN12-06.png",
     "size": [
      794,
-     2207
+     822
     ],
     "ms_page": 11,
     "ms_img": "L-C1-JAN12-06-ms.png",
@@ -5669,7 +5666,7 @@
     "img": "L-C1-JAN12-07.png",
     "size": [
      794,
-     1075
+     156
     ],
     "ms_page": 12,
     "ms_img": "L-C1-JAN12-07-ms.png",
@@ -5714,7 +5711,7 @@
     "img": "L-C1-JAN12-08.png",
     "size": [
      794,
-     2200
+     543
     ],
     "ms_page": 13,
     "ms_img": "L-C1-JAN12-08-ms.png",
@@ -5754,7 +5751,7 @@
     "img": "L-C1-JAN12-09.png",
     "size": [
      794,
-     2187
+     558
     ],
     "ms_page": 14,
     "ms_img": "L-C1-JAN12-09-ms.png",
@@ -5794,7 +5791,7 @@
     "img": "L-C1-JAN12-10.png",
     "size": [
      794,
-     2132
+     955
     ],
     "ms_page": 15,
     "ms_img": "L-C1-JAN12-10-ms.png",
@@ -5867,7 +5864,7 @@
     "img": "L-C1-JUN12-02.png",
     "size": [
      794,
-     200
+     204
     ],
     "ms_page": 7,
     "ms_img": "L-C1-JUN12-02-ms.png",
@@ -5896,7 +5893,7 @@
     "img": "L-C1-JUN12-03.png",
     "size": [
      794,
-     56
+     60
     ],
     "ms_page": 8,
     "ms_img": "L-C1-JUN12-03-ms.png",
@@ -5930,7 +5927,7 @@
     "img": "L-C1-JUN12-04.png",
     "size": [
      794,
-     161
+     167
     ],
     "ms_page": 9,
     "ms_img": "L-C1-JUN12-04-ms.png",
@@ -6088,7 +6085,7 @@
     "img": "L-C1-JUN12-08.png",
     "size": [
      794,
-     917
+     918
     ],
     "ms_page": 14,
     "ms_img": "L-C1-JUN12-08-ms.png",
@@ -6217,7 +6214,7 @@
     "img": "L-C1-JAN13-01.png",
     "size": [
      794,
-     138
+     140
     ],
     "ms_page": 5,
     "ms_img": "L-C1-JAN13-01-ms.png",
@@ -6458,7 +6455,7 @@
     "img": "L-C1-JAN13-08.png",
     "size": [
      794,
-     106
+     112
     ],
     "ms_page": 12,
     "ms_img": "L-C1-JAN13-08-ms.png",
@@ -6527,7 +6524,7 @@
     "img": "L-C1-JAN13-10.png",
     "size": [
      794,
-     325
+     327
     ],
     "ms_page": 14,
     "ms_img": "L-C1-JAN13-10-ms.png",
@@ -6636,7 +6633,7 @@
     "img": "L-C1-JUN13-02.png",
     "size": [
      794,
-     295
+     283
     ],
     "ms_page": 7,
     "ms_img": "L-C1-JUN13-02-ms.png",
@@ -6670,7 +6667,7 @@
     "img": "L-C1-JUN13-03.png",
     "size": [
      794,
-     152
+     158
     ],
     "ms_page": 8,
     "ms_img": "L-C1-JUN13-03-ms.png",
@@ -7005,13 +7002,12 @@
     "shared": false,
     "page": 2,
     "pages": [
-     2,
-     3
+     2
     ],
     "img": "L-C1-JUN14-01.png",
     "size": [
      794,
-     264
+     224
     ],
     "ms_page": 8,
     "ms_img": "L-C1-JUN14-01-ms.png",
@@ -7045,7 +7041,7 @@
     "img": "L-C1-JUN14-02.png",
     "size": [
      794,
-     192
+     198
     ],
     "ms_page": 9,
     "ms_img": "L-C1-JUN14-02-ms.png",
@@ -7192,7 +7188,7 @@
     "img": "L-C1-JUN14-06.png",
     "size": [
      794,
-     183
+     185
     ],
     "ms_page": 13,
     "ms_img": "L-C1-JUN14-06-ms.png",
@@ -10023,7 +10019,7 @@
     "img": "L-C2-JUN06-01.png",
     "size": [
      795,
-     210
+     198
     ],
     "ms_page": 2,
     "ms_img": "L-C2-JUN06-01-ms.png",
@@ -10052,7 +10048,7 @@
     "img": "L-C2-JUN06-02.png",
     "size": [
      795,
-     157
+     166
     ],
     "ms_page": 3,
     "ms_img": "L-C2-JUN06-02-ms.png",
@@ -11211,7 +11207,7 @@
     "img": "L-C2-JAN08-02.png",
     "size": [
      795,
-     304
+     294
     ],
     "ms_page": 2,
     "ms_img": "L-C2-JAN08-02-ms.png",
@@ -11245,7 +11241,7 @@
     "img": "L-C2-JAN08-03.png",
     "size": [
      795,
-     163
+     170
     ],
     "ms_page": 3,
     "ms_img": "L-C2-JAN08-03-ms.png",
@@ -11350,7 +11346,7 @@
     "ms_img": "L-C2-JAN08-06-ms.png",
     "ms_size": [
      729,
-     893
+     890
     ]
    },
    {
@@ -11430,7 +11426,7 @@
     "ms_img": "L-C2-JAN08-08-ms.png",
     "ms_size": [
      729,
-     838
+     748
     ]
    },
    {
@@ -13303,7 +13299,7 @@
     "img": "L-C2-JAN11-01.png",
     "size": [
      794,
-     1098
+     296
     ],
     "ms_page": 4,
     "ms_img": "L-C2-JAN11-01-ms.png",
@@ -13337,7 +13333,7 @@
     "img": "L-C2-JAN11-02.png",
     "size": [
      794,
-     1093
+     176
     ],
     "ms_page": 5,
     "ms_img": "L-C2-JAN11-02-ms.png",
@@ -13376,7 +13372,7 @@
     "img": "L-C2-JAN11-03.png",
     "size": [
      794,
-     1077
+     274
     ],
     "ms_page": 6,
     "ms_img": "L-C2-JAN11-03-ms.png",
@@ -13411,7 +13407,7 @@
     "img": "L-C2-JAN11-04.png",
     "size": [
      794,
-     2207
+     749
     ],
     "ms_page": 7,
     "ms_img": "L-C2-JAN11-04-ms.png",
@@ -13445,7 +13441,7 @@
     "img": "L-C2-JAN11-05.png",
     "size": [
      794,
-     1086
+     265
     ],
     "ms_page": 8,
     "ms_img": "L-C2-JAN11-05-ms.png",
@@ -13485,7 +13481,7 @@
     "img": "L-C2-JAN11-06.png",
     "size": [
      794,
-     2194
+     901
     ],
     "ms_page": 9,
     "ms_img": "L-C2-JAN11-06-ms.png",
@@ -13515,13 +13511,12 @@
     "page": 10,
     "pages": [
      10,
-     11,
-     12
+     11
     ],
     "img": "L-C2-JAN11-07.png",
     "size": [
      794,
-     2241
+     475
     ],
     "ms_page": 11,
     "ms_img": "L-C2-JAN11-07-ms.png",
@@ -13600,7 +13595,7 @@
     "img": "L-C2-JAN11-09.png",
     "size": [
      794,
-     2212
+     435
     ],
     "ms_page": 14,
     "ms_img": "L-C2-JAN11-09-ms.png",
@@ -13640,7 +13635,7 @@
     "img": "L-C2-JAN11-10.png",
     "size": [
      794,
-     2132
+     417
     ],
     "ms_page": 16,
     "ms_img": "L-C2-JAN11-10-ms.png",
@@ -13689,7 +13684,7 @@
     "img": "L-C2-JUN11-01.png",
     "size": [
      794,
-     1095
+     233
     ],
     "ms_page": 4,
     "ms_img": "L-C2-JUN11-01-ms.png",
@@ -13723,7 +13718,7 @@
     "img": "L-C2-JUN11-02.png",
     "size": [
      794,
-     1087
+     255
     ],
     "ms_page": 5,
     "ms_img": "L-C2-JUN11-02-ms.png",
@@ -13757,7 +13752,7 @@
     "img": "L-C2-JUN11-03.png",
     "size": [
      794,
-     1084
+     196
     ],
     "ms_page": 6,
     "ms_img": "L-C2-JUN11-03-ms.png",
@@ -13796,7 +13791,7 @@
     "img": "L-C2-JUN11-04.png",
     "size": [
      794,
-     1090
+     310
     ],
     "ms_page": 7,
     "ms_img": "L-C2-JUN11-04-ms.png",
@@ -13836,7 +13831,7 @@
     "img": "L-C2-JUN11-05.png",
     "size": [
      794,
-     2188
+     722
     ],
     "ms_page": 8,
     "ms_img": "L-C2-JUN11-05-ms.png",
@@ -13881,7 +13876,7 @@
     "img": "L-C2-JUN11-06.png",
     "size": [
      794,
-     2211
+     431
     ],
     "ms_page": 9,
     "ms_img": "L-C2-JUN11-06-ms.png",
@@ -13916,7 +13911,7 @@
     "img": "L-C2-JUN11-07.png",
     "size": [
      794,
-     2208
+     367
     ],
     "ms_page": 11,
     "ms_img": "L-C2-JUN11-07-ms.png",
@@ -13956,7 +13951,7 @@
     "img": "L-C2-JUN11-08.png",
     "size": [
      794,
-     2170
+     689
     ],
     "ms_page": 14,
     "ms_img": "L-C2-JUN11-08-ms.png",
@@ -13991,7 +13986,7 @@
     "img": "L-C2-JUN11-09.png",
     "size": [
      794,
-     2142
+     637
     ],
     "ms_page": 15,
     "ms_img": "L-C2-JUN11-09-ms.png",
@@ -14041,7 +14036,7 @@
     "img": "L-C2-JAN12-01.png",
     "size": [
      794,
-     1128
+     330
     ],
     "ms_page": 7,
     "ms_img": "L-C2-JAN12-01-ms.png",
@@ -14070,7 +14065,7 @@
     "img": "L-C2-JAN12-02.png",
     "size": [
      794,
-     1068
+     89
     ],
     "ms_page": 8,
     "ms_img": "L-C2-JAN12-02-ms.png",
@@ -14104,7 +14099,7 @@
     "img": "L-C2-JAN12-03.png",
     "size": [
      794,
-     1095
+     259
     ],
     "ms_page": 9,
     "ms_img": "L-C2-JAN12-03-ms.png",
@@ -14133,13 +14128,12 @@
     "shared": false,
     "page": 5,
     "pages": [
-     5,
-     6
+     5
     ],
     "img": "L-C2-JAN12-04.png",
     "size": [
      794,
-     1092
+     230
     ],
     "ms_page": 10,
     "ms_img": "L-C2-JAN12-04-ms.png",
@@ -14173,7 +14167,7 @@
     "img": "L-C2-JAN12-05.png",
     "size": [
      794,
-     1091
+     265
     ],
     "ms_page": 11,
     "ms_img": "L-C2-JAN12-05-ms.png",
@@ -14213,7 +14207,7 @@
     "img": "L-C2-JAN12-06.png",
     "size": [
      794,
-     2193
+     874
     ],
     "ms_page": 12,
     "ms_img": "L-C2-JAN12-06-ms.png",
@@ -14263,7 +14257,7 @@
     "img": "L-C2-JAN12-07.png",
     "size": [
      794,
-     2199
+     805
     ],
     "ms_page": 13,
     "ms_img": "L-C2-JAN12-07-ms.png",
@@ -14309,7 +14303,7 @@
     "img": "L-C2-JAN12-08.png",
     "size": [
      794,
-     2249
+     857
     ],
     "ms_page": 14,
     "ms_img": "L-C2-JAN12-08-ms.png",
@@ -14339,7 +14333,7 @@
     "img": "L-C2-JAN12-09.png",
     "size": [
      794,
-     1225
+     727
     ],
     "ms_page": 15,
     "ms_img": "L-C2-JAN12-09-ms.png",
@@ -14757,7 +14751,7 @@
     "img": "L-C2-JAN13-02.png",
     "size": [
      794,
-     262
+     263
     ],
     "ms_page": 7,
     "ms_img": "L-C2-JAN13-02-ms.png",
@@ -14989,7 +14983,7 @@
     "img": "L-C2-JAN13-08.png",
     "size": [
      794,
-     365
+     369
     ],
     "ms_page": 13,
     "ms_img": "L-C2-JAN13-08-ms.png",
@@ -15147,13 +15141,12 @@
     "page": 4,
     "pages": [
      4,
-     5,
-     6
+     5
     ],
     "img": "L-C2-JUN13-03.png",
     "size": [
      794,
-     486
+     450
     ],
     "ms_page": 8,
     "ms_img": "L-C2-JUN13-03-ms.png",
@@ -15193,7 +15186,7 @@
     "img": "L-C2-JUN13-04.png",
     "size": [
      794,
-     1069
+     1074
     ],
     "ms_page": 9,
     "ms_img": "L-C2-JUN13-04-ms.png",
@@ -17568,7 +17561,7 @@
     "img": "L-C3-JAN06-02.png",
     "size": [
      795,
-     200
+     192
     ],
     "ms_page": 3,
     "ms_img": "L-C3-JAN06-02-ms.png",
@@ -17597,7 +17590,7 @@
     "img": "L-C3-JAN06-03.png",
     "size": [
      795,
-     120
+     123
     ],
     "ms_page": 4,
     "ms_img": "L-C3-JAN06-03-ms.png",
@@ -17839,7 +17832,7 @@
     "img": "L-C3-JUN06-01.png",
     "size": [
      795,
-     168
+     173
     ],
     "ms_page": 2,
     "ms_img": "L-C3-JUN06-01-ms.png",
@@ -18117,7 +18110,7 @@
     "img": "L-C3-JUN06-08.png",
     "size": [
      795,
-     435
+     436
     ],
     "ms_page": 7,
     "ms_img": "L-C3-JUN06-08-ms.png",
@@ -18485,7 +18478,7 @@
     "img": "L-C3-JUN07-01.png",
     "size": [
      795,
-     200
+     196
     ],
     "ms_page": 2,
     "ms_img": "L-C3-JUN07-01-ms.png",
@@ -18519,7 +18512,7 @@
     "img": "L-C3-JUN07-02.png",
     "size": [
      795,
-     182
+     185
     ],
     "ms_page": 3,
     "ms_img": "L-C3-JUN07-02-ms.png",
@@ -19421,7 +19414,7 @@
     "img": "L-C3-JAN09-01.png",
     "size": [
      795,
-     203
+     205
     ],
     "ms_page": 3,
     "ms_img": "L-C3-JAN09-01-ms.png",
@@ -19455,7 +19448,7 @@
     "img": "L-C3-JAN09-02.png",
     "size": [
      795,
-     180
+     181
     ],
     "ms_page": 4,
     "ms_img": "L-C3-JAN09-02-ms.png",
@@ -19490,7 +19483,7 @@
     "img": "L-C3-JAN09-03.png",
     "size": [
      795,
-     701
+     695
     ],
     "ms_page": 5,
     "ms_img": "L-C3-JAN09-03-ms.png",
@@ -19519,7 +19512,7 @@
     "img": "L-C3-JAN09-04.png",
     "size": [
      795,
-     109
+     114
     ],
     "ms_page": 6,
     "ms_img": "L-C3-JAN09-04-ms.png",
@@ -20123,7 +20116,7 @@
     "img": "L-C3-JAN10-03.png",
     "size": [
      795,
-     244
+     237
     ],
     "ms_page": 5,
     "ms_img": "L-C3-JAN10-03-ms.png",
@@ -20152,7 +20145,7 @@
     "img": "L-C3-JAN10-04.png",
     "size": [
      795,
-     162
+     168
     ],
     "ms_page": 6,
     "ms_img": "L-C3-JAN10-04-ms.png",
@@ -20252,7 +20245,7 @@
     "img": "L-C3-JAN10-07.png",
     "size": [
      795,
-     413
+     415
     ],
     "ms_page": 9,
     "ms_img": "L-C3-JAN10-07-ms.png",
@@ -20707,7 +20700,7 @@
     "img": "L-C3-JAN11-01.png",
     "size": [
      794,
-     1080
+     307
     ],
     "ms_page": 4,
     "ms_img": "L-C3-JAN11-01-ms.png",
@@ -20747,7 +20740,7 @@
     "img": "L-C3-JAN11-02.png",
     "size": [
      794,
-     2204
+     536
     ],
     "ms_page": 5,
     "ms_img": "L-C3-JAN11-02-ms.png",
@@ -20776,7 +20769,7 @@
     "img": "L-C3-JAN11-03.png",
     "size": [
      794,
-     1101
+     147
     ],
     "ms_page": 6,
     "ms_img": "L-C3-JAN11-03-ms.png",
@@ -20816,7 +20809,7 @@
     "img": "L-C3-JAN11-04.png",
     "size": [
      794,
-     2180
+     553
     ],
     "ms_page": 7,
     "ms_img": "L-C3-JAN11-04-ms.png",
@@ -20866,7 +20859,7 @@
     "img": "L-C3-JAN11-05.png",
     "size": [
      794,
-     2145
+     1097
     ],
     "ms_page": 8,
     "ms_img": "L-C3-JAN11-05-ms.png",
@@ -20921,7 +20914,7 @@
     "img": "L-C3-JAN11-06.png",
     "size": [
      794,
-     2206
+     1167
     ],
     "ms_page": 10,
     "ms_img": "L-C3-JAN11-06-ms.png",
@@ -20955,7 +20948,7 @@
     "img": "L-C3-JAN11-07.png",
     "size": [
      794,
-     1090
+     337
     ],
     "ms_page": 12,
     "ms_img": "L-C3-JAN11-07-ms.png",
@@ -20995,7 +20988,7 @@
     "img": "L-C3-JAN11-08.png",
     "size": [
      794,
-     2154
+     584
     ],
     "ms_page": 13,
     "ms_img": "L-C3-JAN11-08-ms.png",
@@ -21039,7 +21032,7 @@
     "img": "L-C3-JUN11-01.png",
     "size": [
      794,
-     1093
+     176
     ],
     "ms_page": 4,
     "ms_img": "L-C3-JUN11-01-ms.png",
@@ -21078,7 +21071,7 @@
     "img": "L-C3-JUN11-02.png",
     "size": [
      794,
-     1076
+     367
     ],
     "ms_page": 4,
     "ms_img": "L-C3-JUN11-02-ms.png",
@@ -21112,7 +21105,7 @@
     "img": "L-C3-JUN11-03.png",
     "size": [
      794,
-     581
+     575
     ],
     "ms_page": 5,
     "ms_img": "L-C3-JUN11-03-ms.png",
@@ -21156,7 +21149,7 @@
     "img": "L-C3-JUN11-04.png",
     "size": [
      794,
-     1104
+     418
     ],
     "ms_page": 5,
     "ms_img": "L-C3-JUN11-04-ms.png",
@@ -21195,7 +21188,7 @@
     "img": "L-C3-JUN11-05.png",
     "size": [
      794,
-     1093
+     385
     ],
     "ms_page": 6,
     "ms_img": "L-C3-JUN11-05-ms.png",
@@ -21231,7 +21224,7 @@
     "img": "L-C3-JUN11-06.png",
     "size": [
      794,
-     2241
+     430
     ],
     "ms_page": 7,
     "ms_img": "L-C3-JUN11-06-ms.png",
@@ -21266,7 +21259,7 @@
     "img": "L-C3-JUN11-07.png",
     "size": [
      794,
-     2184
+     353
     ],
     "ms_page": 8,
     "ms_img": "L-C3-JUN11-07-ms.png",
@@ -21306,7 +21299,7 @@
     "img": "L-C3-JUN11-08.png",
     "size": [
      794,
-     2138
+     512
     ],
     "ms_page": 9,
     "ms_img": "L-C3-JUN11-08-ms.png",
@@ -21350,7 +21343,7 @@
     "img": "L-C3-JAN12-01.png",
     "size": [
      794,
-     1093
+     176
     ],
     "ms_page": 6,
     "ms_img": "L-C3-JAN12-01-ms.png",
@@ -21384,7 +21377,7 @@
     "img": "L-C3-JAN12-02.png",
     "size": [
      794,
-     644
+     639
     ],
     "ms_page": 7,
     "ms_img": "L-C3-JAN12-02-ms.png",
@@ -21413,13 +21406,12 @@
     "shared": false,
     "page": 4,
     "pages": [
-     4,
-     5
+     4
     ],
     "img": "L-C3-JAN12-03.png",
     "size": [
      794,
-     1137
+     239
     ],
     "ms_page": 7,
     "ms_img": "L-C3-JAN12-03-ms.png",
@@ -21448,7 +21440,7 @@
     "img": "L-C3-JAN12-04.png",
     "size": [
      794,
-     1063
+     124
     ],
     "ms_page": 9,
     "ms_img": "L-C3-JAN12-04-ms.png",
@@ -21477,7 +21469,7 @@
     "img": "L-C3-JAN12-05.png",
     "size": [
      794,
-     1101
+     149
     ],
     "ms_page": 10,
     "ms_img": "L-C3-JAN12-05-ms.png",
@@ -21522,7 +21514,7 @@
     "img": "L-C3-JAN12-06.png",
     "size": [
      794,
-     2182
+     588
     ],
     "ms_page": 12,
     "ms_img": "L-C3-JAN12-06-ms.png",
@@ -21567,7 +21559,7 @@
     "img": "L-C3-JAN12-07.png",
     "size": [
      794,
-     2215
+     498
     ],
     "ms_page": 13,
     "ms_img": "L-C3-JAN12-07-ms.png",
@@ -21607,7 +21599,7 @@
     "img": "L-C3-JAN12-08.png",
     "size": [
      794,
-     2142
+     514
     ],
     "ms_page": 14,
     "ms_img": "L-C3-JAN12-08-ms.png",
@@ -23301,7 +23293,7 @@
     "img": "L-C3-JUN16-01.png",
     "size": [
      794,
-     300
+     296
     ],
     "ms_page": 8,
     "ms_img": "L-C3-JUN16-01-ms.png",
@@ -23335,7 +23327,7 @@
     "img": "L-C3-JUN16-02.png",
     "size": [
      794,
-     179
+     182
     ],
     "ms_page": 9,
     "ms_img": "L-C3-JUN16-02-ms.png",
@@ -23446,7 +23438,7 @@
     "img": "L-C3-JUN16-05.png",
     "size": [
      794,
-     460
+     455
     ],
     "ms_page": 13,
     "ms_img": "L-C3-JUN16-05-ms.png",
@@ -23482,7 +23474,7 @@
     "img": "L-C3-JUN16-06.png",
     "size": [
      794,
-     387
+     390
     ],
     "ms_page": 15,
     "ms_img": "L-C3-JUN16-06-ms.png",
@@ -23516,7 +23508,7 @@
     "img": "L-C3-JUN16-07.png",
     "size": [
      794,
-     207
+     209
     ],
     "ms_page": 17,
     "ms_img": "L-C3-JUN16-07-ms.png",
@@ -23631,7 +23623,7 @@
     "img": "L-C3-JUN17-01.png",
     "size": [
      794,
-     200
+     203
     ],
     "ms_page": 6,
     "ms_img": "L-C3-JUN17-01-ms.png",
@@ -25282,7 +25274,7 @@
     "img": "L-C4-JAN07-03.png",
     "size": [
      795,
-     316
+     308
     ],
     "ms_page": 6,
     "ms_img": "L-C4-JAN07-03-ms.png",
@@ -25321,7 +25313,7 @@
     "img": "L-C4-JAN07-04.png",
     "size": [
      795,
-     281
+     284
     ],
     "ms_page": 9,
     "ms_img": "L-C4-JAN07-04-ms.png",
@@ -25390,7 +25382,7 @@
     "img": "L-C4-JAN07-06.png",
     "size": [
      795,
-     158
+     159
     ],
     "ms_page": 13,
     "ms_img": "L-C4-JAN07-06-ms.png",
@@ -25481,7 +25473,7 @@
     "img": "L-C4-JAN07-08.png",
     "size": [
      795,
-     628
+     630
     ],
     "ms_page": 20,
     "ms_img": "L-C4-JAN07-08-ms.png",
@@ -26235,7 +26227,7 @@
     "img": "L-C4-JUN08-04.png",
     "size": [
      795,
-     233
+     224
     ],
     "ms_page": 5,
     "ms_img": "L-C4-JUN08-04-ms.png",
@@ -26269,7 +26261,7 @@
     "img": "L-C4-JUN08-05.png",
     "size": [
      795,
-     183
+     189
     ],
     "ms_page": 6,
     "ms_img": "L-C4-JUN08-05-ms.png",
@@ -26349,7 +26341,7 @@
     "img": "L-C4-JUN08-07.png",
     "size": [
      795,
-     221
+     222
     ],
     "ms_page": 9,
     "ms_img": "L-C4-JUN08-07-ms.png",
@@ -26713,7 +26705,7 @@
     "img": "L-C4-JUN09-01.png",
     "size": [
      795,
-     120
+     122
     ],
     "ms_page": 2,
     "ms_img": "L-C4-JUN09-01-ms.png",
@@ -26748,13 +26740,12 @@
     "page": 3,
     "pages": [
      3,
-     4,
-     5
+     4
     ],
     "img": "L-C4-JUN09-02.png",
     "size": [
      795,
-     997
+     964
     ],
     "ms_page": 3,
     "ms_img": "L-C4-JUN09-02-ms.png",
@@ -26789,7 +26780,7 @@
     "img": "L-C4-JUN09-03.png",
     "size": [
      795,
-     295
+     297
     ],
     "ms_page": 4,
     "ms_img": "L-C4-JUN09-03-ms.png",
@@ -26899,7 +26890,7 @@
     "img": "L-C4-JUN09-06.png",
     "size": [
      795,
-     632
+     634
     ],
     "ms_page": 7,
     "ms_img": "L-C4-JUN09-06-ms.png",
@@ -26989,7 +26980,7 @@
     "img": "L-C4-JUN09-08.png",
     "size": [
      795,
-     904
+     906
     ],
     "ms_page": 9,
     "ms_img": "L-C4-JUN09-08-ms.png",
@@ -27208,7 +27199,7 @@
     "img": "L-C4-JAN10-05.png",
     "size": [
      795,
-     288
+     291
     ],
     "ms_page": 7,
     "ms_img": "L-C4-JAN10-05-ms.png",
@@ -27446,7 +27437,7 @@
     "img": "L-C4-JUN10-04.png",
     "size": [
      795,
-     381
+     375
     ],
     "ms_page": 6,
     "ms_img": "L-C4-JUN10-04-ms.png",
@@ -27480,7 +27471,7 @@
     "img": "L-C4-JUN10-05.png",
     "size": [
      795,
-     230
+     233
     ],
     "ms_page": 7,
     "ms_img": "L-C4-JUN10-05-ms.png",
@@ -27509,13 +27500,12 @@
     "shared": false,
     "page": 9,
     "pages": [
-     9,
-     10
+     9
     ],
     "img": "L-C4-JUN10-06.png",
     "size": [
      795,
-     222
+     170
     ],
     "ms_page": 8,
     "ms_img": "L-C4-JUN10-06-ms.png",
@@ -27555,7 +27545,7 @@
     "img": "L-C4-JUN10-07.png",
     "size": [
      795,
-     500
+     522
     ],
     "ms_page": 9,
     "ms_img": "L-C4-JUN10-07-ms.png",
@@ -27629,7 +27619,7 @@
     "img": "L-C4-JAN11-01.png",
     "size": [
      794,
-     1101
+     155
     ],
     "ms_page": 4,
     "ms_img": "L-C4-JAN11-01-ms.png",
@@ -27659,7 +27649,7 @@
     "img": "L-C4-JAN11-02.png",
     "size": [
      794,
-     1143
+     247
     ],
     "ms_page": 4,
     "ms_img": "L-C4-JAN11-02-ms.png",
@@ -27699,7 +27689,7 @@
     "img": "L-C4-JAN11-03.png",
     "size": [
      794,
-     2172
+     427
     ],
     "ms_page": 5,
     "ms_img": "L-C4-JAN11-03-ms.png",
@@ -27744,7 +27734,7 @@
     "img": "L-C4-JAN11-04.png",
     "size": [
      794,
-     2203
+     458
     ],
     "ms_page": 6,
     "ms_img": "L-C4-JAN11-04-ms.png",
@@ -27784,7 +27774,7 @@
     "img": "L-C4-JAN11-05.png",
     "size": [
      794,
-     2203
+     513
     ],
     "ms_page": 7,
     "ms_img": "L-C4-JAN11-05-ms.png",
@@ -27824,7 +27814,7 @@
     "img": "L-C4-JAN11-06.png",
     "size": [
      794,
-     2189
+     736
     ],
     "ms_page": 8,
     "ms_img": "L-C4-JAN11-06-ms.png",
@@ -27864,7 +27854,7 @@
     "img": "L-C4-JAN11-07.png",
     "size": [
      794,
-     2134
+     607
     ],
     "ms_page": 9,
     "ms_img": "L-C4-JAN11-07-ms.png",
@@ -27903,7 +27893,7 @@
     "img": "L-C4-JUN11-01.png",
     "size": [
      794,
-     1079
+     132
     ],
     "ms_page": 4,
     "ms_img": "L-C4-JUN11-01-ms.png",
@@ -27932,7 +27922,7 @@
     "img": "L-C4-JUN11-02.png",
     "size": [
      794,
-     1100
+     160
     ],
     "ms_page": 5,
     "ms_img": "L-C4-JUN11-02-ms.png",
@@ -27966,7 +27956,7 @@
     "img": "L-C4-JUN11-03.png",
     "size": [
      794,
-     1092
+     558
     ],
     "ms_page": 6,
     "ms_img": "L-C4-JUN11-03-ms.png",
@@ -28011,7 +28001,7 @@
     "img": "L-C4-JUN11-04.png",
     "size": [
      794,
-     2058
+     1005
     ],
     "ms_page": 7,
     "ms_img": "L-C4-JUN11-04-ms.png",
@@ -28040,7 +28030,7 @@
     "img": "L-C4-JUN11-05.png",
     "size": [
      794,
-     1091
+     145
     ],
     "ms_page": 8,
     "ms_img": "L-C4-JUN11-05-ms.png",
@@ -28085,7 +28075,7 @@
     "img": "L-C4-JUN11-06.png",
     "size": [
      794,
-     2191
+     617
     ],
     "ms_page": 9,
     "ms_img": "L-C4-JUN11-06-ms.png",
@@ -28125,7 +28115,7 @@
     "img": "L-C4-JUN11-07.png",
     "size": [
      794,
-     2213
+     917
     ],
     "ms_page": 10,
     "ms_img": "L-C4-JUN11-07-ms.png",
@@ -28159,7 +28149,7 @@
     "img": "L-C4-JUN11-08.png",
     "size": [
      794,
-     1086
+     249
     ],
     "ms_page": 11,
     "ms_img": "L-C4-JUN11-08-ms.png",
@@ -28198,13 +28188,12 @@
     "shared": false,
     "page": 2,
     "pages": [
-     2,
-     3
+     2
     ],
     "img": "L-C4-JAN12-01.png",
     "size": [
      794,
-     1141
+     218
     ],
     "ms_page": 6,
     "ms_img": "L-C4-JAN12-01-ms.png",
@@ -28238,7 +28227,7 @@
     "img": "L-C4-JAN12-02.png",
     "size": [
      794,
-     1081
+     136
     ],
     "ms_page": 8,
     "ms_img": "L-C4-JAN12-02-ms.png",
@@ -28278,7 +28267,7 @@
     "img": "L-C4-JAN12-03.png",
     "size": [
      794,
-     2199
+     500
     ],
     "ms_page": 9,
     "ms_img": "L-C4-JAN12-03-ms.png",
@@ -28307,7 +28296,7 @@
     "img": "L-C4-JAN12-04.png",
     "size": [
      794,
-     1081
+     629
     ],
     "ms_page": 11,
     "ms_img": "L-C4-JAN12-04-ms.png",
@@ -28342,7 +28331,7 @@
     "img": "L-C4-JAN12-05.png",
     "size": [
      794,
-     2197
+     668
     ],
     "ms_page": 12,
     "ms_img": "L-C4-JAN12-05-ms.png",
@@ -28387,7 +28376,7 @@
     "img": "L-C4-JAN12-06.png",
     "size": [
      794,
-     2197
+     1108
     ],
     "ms_page": 14,
     "ms_img": "L-C4-JAN12-06-ms.png",
@@ -28443,7 +28432,7 @@
     "img": "L-C4-JAN12-07.png",
     "size": [
      794,
-     2246
+     701
     ],
     "ms_page": 16,
     "ms_img": "L-C4-JAN12-07-ms.png",
@@ -28483,7 +28472,7 @@
     "img": "L-C4-JAN12-08.png",
     "size": [
      794,
-     2135
+     662
     ],
     "ms_page": 19,
     "ms_img": "L-C4-JAN12-08-ms.png",
@@ -28527,7 +28516,7 @@
     "img": "L-C4-JUN12-01.png",
     "size": [
      794,
-     275
+     279
     ],
     "ms_page": 6,
     "ms_img": "L-C4-JUN12-01-ms.png",
@@ -28607,7 +28596,7 @@
     "img": "L-C4-JUN12-03.png",
     "size": [
      794,
-     412
+     417
     ],
     "ms_page": 8,
     "ms_img": "L-C4-JUN12-03-ms.png",
@@ -29633,13 +29622,12 @@
     "page": 12,
     "pages": [
      12,
-     13,
-     14
+     13
     ],
     "img": "L-C4-JUN14-07.png",
     "size": [
      794,
-     909
+     857
     ],
     "ms_page": 18,
     "ms_img": "L-C4-JUN14-07-ms.png",
@@ -29694,7 +29682,7 @@
     "img": "L-C4-JUN14-08.png",
     "size": [
      794,
-     961
+     980
     ],
     "ms_page": 21,
     "ms_img": "L-C4-JUN14-08-ms.png",
@@ -37615,7 +37603,7 @@
     "img": "L-M1-JAN11-01.png",
     "size": [
      794,
-     1090
+     318
     ],
     "ms_page": 4,
     "ms_img": "L-M1-JAN11-01-ms.png",
@@ -37654,7 +37642,7 @@
     "img": "L-M1-JAN11-02.png",
     "size": [
      794,
-     1099
+     300
     ],
     "ms_page": 5,
     "ms_img": "L-M1-JAN11-02-ms.png",
@@ -37689,7 +37677,7 @@
     "img": "L-M1-JAN11-03.png",
     "size": [
      794,
-     2203
+     625
     ],
     "ms_page": 6,
     "ms_img": "L-M1-JAN11-03-ms.png",
@@ -37729,7 +37717,7 @@
     "img": "L-M1-JAN11-04.png",
     "size": [
      794,
-     2210
+     371
     ],
     "ms_page": 7,
     "ms_img": "L-M1-JAN11-04-ms.png",
@@ -37764,7 +37752,7 @@
     "img": "L-M1-JAN11-05.png",
     "size": [
      794,
-     1448
+     398
     ],
     "ms_page": 8,
     "ms_img": "L-M1-JAN11-05-ms.png",
@@ -37804,7 +37792,7 @@
     "img": "L-M1-JAN11-06.png",
     "size": [
      794,
-     2142
+     1049
     ],
     "ms_page": 9,
     "ms_img": "L-M1-JAN11-06-ms.png",
@@ -37844,7 +37832,7 @@
     "img": "L-M1-JAN11-07.png",
     "size": [
      794,
-     1239
+     940
     ],
     "ms_page": 10,
     "ms_img": "L-M1-JAN11-07-ms.png",
@@ -37888,7 +37876,7 @@
     "img": "L-M1-JUN11-01.png",
     "size": [
      794,
-     1083
+     196
     ],
     "ms_page": 4,
     "ms_img": "L-M1-JUN11-01-ms.png",
@@ -37922,7 +37910,7 @@
     "img": "L-M1-JUN11-02.png",
     "size": [
      794,
-     1086
+     254
     ],
     "ms_page": 4,
     "ms_img": "L-M1-JUN11-02-ms.png",
@@ -37952,7 +37940,7 @@
     "img": "L-M1-JUN11-03.png",
     "size": [
      794,
-     2212
+     613
     ],
     "ms_page": 5,
     "ms_img": "L-M1-JUN11-03-ms.png",
@@ -37997,7 +37985,7 @@
     "img": "L-M1-JUN11-04.png",
     "size": [
      794,
-     1483
+     443
     ],
     "ms_page": 5,
     "ms_img": "L-M1-JUN11-04-ms.png",
@@ -38032,7 +38020,7 @@
     "img": "L-M1-JUN11-05.png",
     "size": [
      794,
-     2194
+     477
     ],
     "ms_page": 6,
     "ms_img": "L-M1-JUN11-05-ms.png",
@@ -38072,7 +38060,7 @@
     "img": "L-M1-JUN11-06.png",
     "size": [
      794,
-     2202
+     807
     ],
     "ms_page": 6,
     "ms_img": "L-M1-JUN11-06-ms.png",
@@ -38112,7 +38100,7 @@
     "img": "L-M1-JUN11-07.png",
     "size": [
      794,
-     2154
+     791
     ],
     "ms_page": 7,
     "ms_img": "L-M1-JUN11-07-ms.png",
@@ -38156,7 +38144,7 @@
     "img": "L-M1-JAN12-01.png",
     "size": [
      794,
-     1077
+     278
     ],
     "ms_page": 6,
     "ms_img": "L-M1-JAN12-01-ms.png",
@@ -38190,7 +38178,7 @@
     "img": "L-M1-JAN12-02.png",
     "size": [
      794,
-     1089
+     320
     ],
     "ms_page": 7,
     "ms_img": "L-M1-JAN12-02-ms.png",
@@ -38229,7 +38217,7 @@
     "img": "L-M1-JAN12-03.png",
     "size": [
      794,
-     1103
+     478
     ],
     "ms_page": 8,
     "ms_img": "L-M1-JAN12-03-ms.png",
@@ -38264,7 +38252,7 @@
     "img": "L-M1-JAN12-04.png",
     "size": [
      794,
-     2193
+     534
     ],
     "ms_page": 9,
     "ms_img": "L-M1-JAN12-04-ms.png",
@@ -38304,7 +38292,7 @@
     "img": "L-M1-JAN12-05.png",
     "size": [
      794,
-     2213
+     410
     ],
     "ms_page": 10,
     "ms_img": "L-M1-JAN12-05-ms.png",
@@ -38354,7 +38342,7 @@
     "img": "L-M1-JAN12-06.png",
     "size": [
      794,
-     2203
+     516
     ],
     "ms_page": 11,
     "ms_img": "L-M1-JAN12-06-ms.png",
@@ -38399,7 +38387,7 @@
     "img": "L-M1-JAN12-07.png",
     "size": [
      794,
-     2212
+     637
     ],
     "ms_page": 12,
     "ms_img": "L-M1-JAN12-07-ms.png",
@@ -38439,7 +38427,7 @@
     "img": "L-M1-JAN12-08.png",
     "size": [
      794,
-     2152
+     730
     ],
     "ms_page": 13,
     "ms_img": "L-M1-JAN12-08-ms.png",
@@ -41259,7 +41247,7 @@
     "img": "L-M2-JUN02-01.png",
     "size": [
      819,
-     255
+     256
     ],
     "ms_page": 1,
     "ms_img": "L-M2-JUN02-01-ms.png",
@@ -41294,7 +41282,7 @@
     "img": "L-M2-JUN02-02.png",
     "size": [
      819,
-     381
+     383
     ],
     "ms_page": 1,
     "ms_img": "L-M2-JUN02-02-ms.png",
@@ -41329,7 +41317,7 @@
     "img": "L-M2-JUN02-03.png",
     "size": [
      819,
-     575
+     559
     ],
     "ms_page": 1,
     "ms_img": "L-M2-JUN02-03-ms.png",
@@ -41364,7 +41352,7 @@
     "img": "L-M2-JUN02-04.png",
     "size": [
      819,
-     728
+     731
     ],
     "ms_page": 2,
     "ms_img": "L-M2-JUN02-04-ms.png",
@@ -45070,7 +45058,7 @@
     "img": "L-M2-JAN11-01.png",
     "size": [
      794,
-     1083
+     277
     ],
     "ms_page": 4,
     "ms_img": "L-M2-JAN11-01-ms.png",
@@ -45099,7 +45087,7 @@
     "img": "L-M2-JAN11-02.png",
     "size": [
      794,
-     1095
+     117
     ],
     "ms_page": 4,
     "ms_img": "L-M2-JAN11-02-ms.png",
@@ -45139,7 +45127,7 @@
     "img": "L-M2-JAN11-03.png",
     "size": [
      794,
-     2207
+     390
     ],
     "ms_page": 4,
     "ms_img": "L-M2-JAN11-03-ms.png",
@@ -45176,7 +45164,7 @@
     "img": "L-M2-JAN11-04.png",
     "size": [
      794,
-     4447
+     887
     ],
     "ms_page": 5,
     "ms_img": "L-M2-JAN11-04-ms.png",
@@ -45211,7 +45199,7 @@
     "img": "L-M2-JAN11-05.png",
     "size": [
      794,
-     2222
+     919
     ],
     "ms_page": 6,
     "ms_img": "L-M2-JAN11-05-ms.png",
@@ -45261,7 +45249,7 @@
     "img": "L-M2-JAN11-06.png",
     "size": [
      794,
-     2207
+     1018
     ],
     "ms_page": 7,
     "ms_img": "L-M2-JAN11-06-ms.png",
@@ -45291,7 +45279,7 @@
     "img": "L-M2-JAN11-07.png",
     "size": [
      794,
-     2216
+     560
     ],
     "ms_page": 8,
     "ms_img": "L-M2-JAN11-07-ms.png",
@@ -45326,7 +45314,7 @@
     "img": "L-M2-JAN11-08.png",
     "size": [
      794,
-     2220
+     412
     ],
     "ms_page": 9,
     "ms_img": "L-M2-JAN11-08-ms.png",
@@ -45365,7 +45353,7 @@
     "img": "L-M2-JUN11-01.png",
     "size": [
      794,
-     1095
+     177
     ],
     "ms_page": 4,
     "ms_img": "L-M2-JUN11-01-ms.png",
@@ -45394,7 +45382,7 @@
     "img": "L-M2-JUN11-02.png",
     "size": [
      794,
-     1098
+     180
     ],
     "ms_page": 4,
     "ms_img": "L-M2-JUN11-02-ms.png",
@@ -45433,7 +45421,7 @@
     "img": "L-M2-JUN11-03.png",
     "size": [
      794,
-     1083
+     280
     ],
     "ms_page": 5,
     "ms_img": "L-M2-JUN11-03-ms.png",
@@ -45468,7 +45456,7 @@
     "img": "L-M2-JUN11-04.png",
     "size": [
      794,
-     2221
+     550
     ],
     "ms_page": 6,
     "ms_img": "L-M2-JUN11-04-ms.png",
@@ -45503,7 +45491,7 @@
     "img": "L-M2-JUN11-05.png",
     "size": [
      794,
-     2198
+     672
     ],
     "ms_page": 7,
     "ms_img": "L-M2-JUN11-05-ms.png",
@@ -45543,7 +45531,7 @@
     "img": "L-M2-JUN11-06.png",
     "size": [
      794,
-     2216
+     369
     ],
     "ms_page": 8,
     "ms_img": "L-M2-JUN11-06-ms.png",
@@ -45583,7 +45571,7 @@
     "img": "L-M2-JUN11-07.png",
     "size": [
      794,
-     2219
+     940
     ],
     "ms_page": 9,
     "ms_img": "L-M2-JUN11-07-ms.png",
@@ -45623,7 +45611,7 @@
     "img": "L-M2-JUN11-08.png",
     "size": [
      794,
-     2210
+     570
     ],
     "ms_page": 10,
     "ms_img": "L-M2-JUN11-08-ms.png",
@@ -45663,7 +45651,7 @@
     "img": "L-M2-JAN12-01.png",
     "size": [
      794,
-     1121
+     152
     ],
     "ms_page": 6,
     "ms_img": "L-M2-JAN12-01-ms.png",
@@ -45702,7 +45690,7 @@
     "img": "L-M2-JAN12-02.png",
     "size": [
      794,
-     1077
+     336
     ],
     "ms_page": 6,
     "ms_img": "L-M2-JAN12-02-ms.png",
@@ -45737,7 +45725,7 @@
     "img": "L-M2-JAN12-03.png",
     "size": [
      794,
-     2219
+     420
     ],
     "ms_page": 7,
     "ms_img": "L-M2-JAN12-03-ms.png",
@@ -45772,7 +45760,7 @@
     "img": "L-M2-JAN12-04.png",
     "size": [
      794,
-     2215
+     562
     ],
     "ms_page": 8,
     "ms_img": "L-M2-JAN12-04-ms.png",
@@ -45807,7 +45795,7 @@
     "img": "L-M2-JAN12-05.png",
     "size": [
      794,
-     2225
+     669
     ],
     "ms_page": 8,
     "ms_img": "L-M2-JAN12-05-ms.png",
@@ -45847,7 +45835,7 @@
     "img": "L-M2-JAN12-06.png",
     "size": [
      794,
-     2208
+     531
     ],
     "ms_page": 9,
     "ms_img": "L-M2-JAN12-06-ms.png",
@@ -45887,7 +45875,7 @@
     "img": "L-M2-JAN12-07.png",
     "size": [
      794,
-     2198
+     712
     ],
     "ms_page": 10,
     "ms_img": "L-M2-JAN12-07-ms.png",
@@ -50354,7 +50342,7 @@
     ],
     "img": "L-S1-JAN04-01.png",
     "size": [
-     819,
+     826,
      488
     ],
     "ms_page": 1,
@@ -50389,7 +50377,7 @@
     ],
     "img": "L-S1-JAN04-02.png",
     "size": [
-     819,
+     821,
      224
     ],
     "ms_page": 2,
@@ -50438,8 +50426,8 @@
     ],
     "img": "L-S1-JAN04-03.png",
     "size": [
-     819,
-     478
+     821,
+     461
     ],
     "ms_page": 3,
     "ms_img": "L-S1-JAN04-03-ms.png",
@@ -50473,8 +50461,8 @@
     ],
     "img": "L-S1-JAN04-04.png",
     "size": [
-     819,
-     479
+     821,
+     482
     ],
     "ms_page": 4,
     "ms_img": "L-S1-JAN04-04-ms.png",
@@ -50517,7 +50505,7 @@
     ],
     "img": "L-S1-JAN04-05.png",
     "size": [
-     819,
+     826,
      520
     ],
     "ms_page": 5,
@@ -50561,7 +50549,7 @@
     ],
     "img": "L-S1-JAN04-06.png",
     "size": [
-     819,
+     826,
      365
     ],
     "ms_page": 8,
@@ -53774,7 +53762,7 @@
     "img": "L-S1-JAN09-02.png",
     "size": [
      795,
-     437
+     439
     ],
     "ms_page": 3,
     "ms_img": "L-S1-JAN09-02-ms.png",
@@ -55060,7 +55048,7 @@
     "img": "L-S1-JAN11-01.png",
     "size": [
      794,
-     2223
+     506
     ],
     "ms_page": 4,
     "ms_img": "L-S1-JAN11-01-ms.png",
@@ -55094,7 +55082,7 @@
     "img": "L-S1-JAN11-02.png",
     "size": [
      794,
-     1104
+     419
     ],
     "ms_page": 5,
     "ms_img": "L-S1-JAN11-02-ms.png",
@@ -55134,7 +55122,7 @@
     "img": "L-S1-JAN11-03.png",
     "size": [
      794,
-     2181
+     1180
     ],
     "ms_page": 6,
     "ms_img": "L-S1-JAN11-03-ms.png",
@@ -55168,7 +55156,7 @@
     "img": "L-S1-JAN11-04.png",
     "size": [
      794,
-     1090
+     317
     ],
     "ms_page": 7,
     "ms_img": "L-S1-JAN11-04-ms.png",
@@ -55208,7 +55196,7 @@
     "img": "L-S1-JAN11-05.png",
     "size": [
      794,
-     2206
+     790
     ],
     "ms_page": 8,
     "ms_img": "L-S1-JAN11-05-ms.png",
@@ -55268,7 +55256,7 @@
     "img": "L-S1-JAN11-06.png",
     "size": [
      794,
-     2194
+     834
     ],
     "ms_page": 9,
     "ms_img": "L-S1-JAN11-06-ms.png",
@@ -55323,7 +55311,7 @@
     "img": "L-S1-JAN11-07.png",
     "size": [
      794,
-     2203
+     1161
     ],
     "ms_page": 11,
     "ms_img": "L-S1-JAN11-07-ms.png",
@@ -55363,7 +55351,7 @@
     "img": "L-S1-JAN11-08.png",
     "size": [
      794,
-     2138
+     536
     ],
     "ms_page": 13,
     "ms_img": "L-S1-JAN11-08-ms.png",
@@ -55423,7 +55411,7 @@
     "img": "L-S1-JUN11-01.png",
     "size": [
      794,
-     2201
+     661
     ],
     "ms_page": 4,
     "ms_img": "L-S1-JUN11-01-ms.png",
@@ -55457,7 +55445,7 @@
     "img": "L-S1-JUN11-02.png",
     "size": [
      794,
-     1096
+     178
     ],
     "ms_page": 5,
     "ms_img": "L-S1-JUN11-02-ms.png",
@@ -55491,7 +55479,7 @@
     "img": "L-S1-JUN11-03.png",
     "size": [
      794,
-     1085
+     462
     ],
     "ms_page": 6,
     "ms_img": "L-S1-JUN11-03-ms.png",
@@ -55525,7 +55513,7 @@
     "img": "L-S1-JUN11-04.png",
     "size": [
      794,
-     1080
+     330
     ],
     "ms_page": 7,
     "ms_img": "L-S1-JUN11-04-ms.png",
@@ -55575,7 +55563,7 @@
     "img": "L-S1-JUN11-05.png",
     "size": [
      794,
-     2213
+     915
     ],
     "ms_page": 8,
     "ms_img": "L-S1-JUN11-05-ms.png",
@@ -55625,7 +55613,7 @@
     "img": "L-S1-JUN11-06.png",
     "size": [
      794,
-     2184
+     697
     ],
     "ms_page": 9,
     "ms_img": "L-S1-JUN11-06-ms.png",
@@ -55675,7 +55663,7 @@
     "img": "L-S1-JUN11-07.png",
     "size": [
      794,
-     2190
+     683
     ],
     "ms_page": 11,
     "ms_img": "L-S1-JUN11-07-ms.png",
@@ -55735,7 +55723,7 @@
     "img": "L-S1-JUN11-08.png",
     "size": [
      794,
-     2145
+     812
     ],
     "ms_page": 12,
     "ms_img": "L-S1-JUN11-08-ms.png",
@@ -55780,7 +55768,7 @@
     "img": "L-S1-JAN12-01.png",
     "size": [
      794,
-     2173
+     1193
     ],
     "ms_page": 6,
     "ms_img": "L-S1-JAN12-01-ms.png",
@@ -55824,7 +55812,7 @@
     "img": "L-S1-JAN12-02.png",
     "size": [
      794,
-     1081
+     338
     ],
     "ms_page": 7,
     "ms_img": "L-S1-JAN12-02-ms.png",
@@ -55874,7 +55862,7 @@
     "img": "L-S1-JAN12-03.png",
     "size": [
      794,
-     2215
+     645
     ],
     "ms_page": 9,
     "ms_img": "L-S1-JAN12-03-ms.png",
@@ -55924,7 +55912,7 @@
     "img": "L-S1-JAN12-04.png",
     "size": [
      794,
-     2206
+     832
     ],
     "ms_page": 10,
     "ms_img": "L-S1-JAN12-04-ms.png",
@@ -55979,7 +55967,7 @@
     "img": "L-S1-JAN12-05.png",
     "size": [
      794,
-     2206
+     729
     ],
     "ms_page": 11,
     "ms_img": "L-S1-JAN12-05-ms.png",
@@ -56029,7 +56017,7 @@
     "img": "L-S1-JAN12-06.png",
     "size": [
      794,
-     2205
+     721
     ],
     "ms_page": 13,
     "ms_img": "L-S1-JAN12-06-ms.png",
@@ -56069,7 +56057,7 @@
     "img": "L-S1-JAN12-07.png",
     "size": [
      794,
-     2148
+     458
     ],
     "ms_page": 14,
     "ms_img": "L-S1-JAN12-07-ms.png",
@@ -56217,7 +56205,7 @@
     "img": "L-S1-JUN12-03.png",
     "size": [
      794,
-     1087
+     1308
     ],
     "ms_page": 8,
     "ms_img": "L-S1-JUN12-03-ms.png",
@@ -56259,16 +56247,15 @@
      }
     ],
     "shared": false,
-    "page": 5,
+    "page": 6,
     "pages": [
-     5,
      6,
      7
     ],
     "img": "L-S1-JUN12-04.png",
     "size": [
      794,
-     1241
+     995
     ],
     "ms_page": 9,
     "ms_img": "L-S1-JUN12-04-ms.png",
@@ -63508,7 +63495,7 @@
     "img": "L-S2-JAN11-01.png",
     "size": [
      794,
-     1092
+     462
     ],
     "ms_page": 4,
     "ms_img": "L-S2-JAN11-01-ms.png",
@@ -63537,7 +63524,7 @@
     "img": "L-S2-JAN11-02.png",
     "size": [
      794,
-     1107
+     159
     ],
     "ms_page": 5,
     "ms_img": "L-S2-JAN11-02-ms.png",
@@ -63587,7 +63574,7 @@
     "img": "L-S2-JAN11-03.png",
     "size": [
      794,
-     2222
+     487
     ],
     "ms_page": 6,
     "ms_img": "L-S2-JAN11-03-ms.png",
@@ -63616,7 +63603,7 @@
     "img": "L-S2-JAN11-04.png",
     "size": [
      794,
-     1098
+     180
     ],
     "ms_page": 7,
     "ms_img": "L-S2-JAN11-04-ms.png",
@@ -63666,7 +63653,7 @@
     "img": "L-S2-JAN11-05.png",
     "size": [
      794,
-     2195
+     768
     ],
     "ms_page": 8,
     "ms_img": "L-S2-JAN11-05-ms.png",
@@ -63716,7 +63703,7 @@
     "img": "L-S2-JAN11-06.png",
     "size": [
      794,
-     2207
+     597
     ],
     "ms_page": 10,
     "ms_img": "L-S2-JAN11-06-ms.png",
@@ -63761,7 +63748,7 @@
     "img": "L-S2-JAN11-07.png",
     "size": [
      794,
-     2220
+     578
     ],
     "ms_page": 12,
     "ms_img": "L-S2-JAN11-07-ms.png",
@@ -63805,7 +63792,7 @@
     "img": "L-S2-JUN11-01.png",
     "size": [
      794,
-     1083
+     278
     ],
     "ms_page": 4,
     "ms_img": "L-S2-JUN11-01-ms.png",
@@ -63845,7 +63832,7 @@
     "img": "L-S2-JUN11-02.png",
     "size": [
      794,
-     2201
+     479
     ],
     "ms_page": 5,
     "ms_img": "L-S2-JUN11-02-ms.png",
@@ -63890,7 +63877,7 @@
     "img": "L-S2-JUN11-03.png",
     "size": [
      794,
-     2213
+     880
     ],
     "ms_page": 6,
     "ms_img": "L-S2-JUN11-03-ms.png",
@@ -63929,7 +63916,7 @@
     "img": "L-S2-JUN11-04.png",
     "size": [
      794,
-     1101
+     434
     ],
     "ms_page": 7,
     "ms_img": "L-S2-JUN11-04-ms.png",
@@ -63969,7 +63956,7 @@
     "img": "L-S2-JUN11-05.png",
     "size": [
      794,
-     2207
+     395
     ],
     "ms_page": 7,
     "ms_img": "L-S2-JUN11-05-ms.png",
@@ -64004,7 +63991,7 @@
     "img": "L-S2-JUN11-06.png",
     "size": [
      794,
-     2201
+     477
     ],
     "ms_page": 9,
     "ms_img": "L-S2-JUN11-06-ms.png",
@@ -64069,7 +64056,7 @@
     "img": "L-S2-JUN11-07.png",
     "size": [
      794,
-     2223
+     953
     ],
     "ms_page": 10,
     "ms_img": "L-S2-JUN11-07-ms.png",
@@ -64123,7 +64110,7 @@
     "img": "L-S2-JAN12-01.png",
     "size": [
      794,
-     1089
+     396
     ],
     "ms_page": 6,
     "ms_img": "L-S2-JAN12-01-ms.png",
@@ -64152,7 +64139,7 @@
     "img": "L-S2-JAN12-02.png",
     "size": [
      794,
-     1080
+     219
     ],
     "ms_page": 7,
     "ms_img": "L-S2-JAN12-02-ms.png",
@@ -64196,7 +64183,7 @@
     "img": "L-S2-JAN12-03.png",
     "size": [
      794,
-     1110
+     421
     ],
     "ms_page": 8,
     "ms_img": "L-S2-JAN12-03-ms.png",
@@ -64246,7 +64233,7 @@
     "img": "L-S2-JAN12-04.png",
     "size": [
      794,
-     2195
+     558
     ],
     "ms_page": 9,
     "ms_img": "L-S2-JAN12-04-ms.png",
@@ -64281,7 +64268,7 @@
     "img": "L-S2-JAN12-05.png",
     "size": [
      794,
-     2215
+     404
     ],
     "ms_page": 10,
     "ms_img": "L-S2-JAN12-05-ms.png",
@@ -64336,7 +64323,7 @@
     "img": "L-S2-JAN12-06.png",
     "size": [
      794,
-     2197
+     712
     ],
     "ms_page": 11,
     "ms_img": "L-S2-JAN12-06-ms.png",
@@ -64376,7 +64363,7 @@
     "img": "L-S2-JAN12-07.png",
     "size": [
      794,
-     2195
+     556
     ],
     "ms_page": 12,
     "ms_img": "L-S2-JAN12-07-ms.png",
